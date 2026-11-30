@@ -13,18 +13,19 @@ const PUBLISHED_VIDEOS = new Set([
   '/media/source-vault-tutorial.mp4',
   '/media/news-desk-tutorial.mp4',
   '/media/conflict-atlas-tutorial.mp4',
+  '/media/knowledge-hub-promo.mp4',
 ])
 
 /**
  * A short tutorial video in a gold card: title, one-line summary and the player.
  * Videos live in /public/media (720p MP4 + WebP poster); nothing loads until the visitor presses play.
  */
-export default function VideoGuide({ src, poster, title, duration, children, id = 'video-guide' }) {
+export default function VideoGuide({ src, poster, title, duration, children, id = 'video-guide', kicker = 'Video guide' }) {
   if (!PUBLISHED_VIDEOS.has(src)) return null
   return (
     <section className="vg-card" id={id} aria-labelledby={`${id}-title`}>
       <div className="vg-copy">
-        <p className="vg-kicker">Video guide{duration ? ` · ${duration}` : ''}</p>
+        <p className="vg-kicker">{kicker}{duration ? ` · ${duration}` : ''}</p>
         <h3 id={`${id}-title`}>{title}</h3>
         {children ? <p>{children}</p> : null}
       </div>

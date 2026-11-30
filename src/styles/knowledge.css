@@ -1727,6 +1727,15 @@
   background: radial-gradient(circle, rgb(242 213 107 / 22%), transparent 70%);
 }
 
+/* ---------------------------------------------------------------- promo video */
+.kh-promo {
+  padding-top: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.kh-promo .vg-card {
+  margin-bottom: 0;
+}
+
 /* ---------------------------------------------------------------- sadaqah jariyah */
 .kh-jariyah {
   padding-top: clamp(1.8rem, 4vw, 2.6rem);

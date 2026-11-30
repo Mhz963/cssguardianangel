@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import '../../styles/knowledge.css'
 import Icon from '../../knowledge/Icon.jsx'
+import VideoGuide from '../../components/VideoGuide.jsx'
 import { Avatar, Badges, ItemCard } from '../../knowledge/KnowledgeParts.jsx'
 import { KINDS, SUBJECT_OPTIONS, fetchFeed, fetchHubStats, fetchMyLikes, setLike, subjectLabel } from '../../knowledge/knowledgeClient.js'
 
@@ -179,6 +180,20 @@ export default function KnowledgeHubPage({ authUser }) {
           </dl>
         </div>
       </section>
+
+      <div className="container kh-promo">
+        <VideoGuide
+          id="kh-promo"
+          kicker="Watch"
+          src="/media/knowledge-hub-promo.mp4"
+          poster="/media/knowledge-hub-promo-poster.webp"
+          title="The heirs of the Prophets: share what you know as Sadqah Jaariyah"
+          duration="1 min"
+        >
+          Knowledge was never meant to be sold. See how one set of notes, one lecture or one solved paper you share here keeps
+          teaching CSS Jawans across Pakistan, and keeps rewarding you.
+        </VideoGuide>
+      </div>
 
       <section className="container kh-jariyah" aria-labelledby="kh-jariyah-title">
         <div className="kh-jariyah-card">
