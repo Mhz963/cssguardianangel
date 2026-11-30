@@ -71,6 +71,11 @@ export const SEO_BY_PATH = {
     description:
       'Sign in to access Subject Locker, Strategy Builder, Performance Analysis, Timer, Calendar, PDF reports, and AI Examiner — free for every CSS Jawan.',
   },
+  '/knowledge-hub': {
+    title: 'Guardian Knowledge Hub | Free CSS Notes, Lectures and Slides',
+    description:
+      'Free CSS notes, subject-wise lectures, slides, mind maps and videos shared by CSS qualifiers and aspirants. Download, learn, and share your own knowledge with every CSS Jawan.',
+  },
   '/guardian-portfolio': {
     title: 'Guardian Portfolio | Free Freelance Profiles for CSS Jawans',
     description:
@@ -168,6 +173,16 @@ export const resolveRouteSeo = (pathname) => {
         : 'CSS English Preparation | Guardian English Lab',
       description:
         'Free CSS English (Precis & Composition) practice: grammar, punctuation, sentence correction, pairs of words, synonyms and antonyms, vocabulary and FPSC past paper questions with instant feedback.',
+    }
+  }
+
+  if (pathname.startsWith('/knowledge-hub/')) {
+    if (pathname === '/knowledge-hub/share') {
+      return { title: 'Share Your Knowledge | Guardian Knowledge Hub', description: 'Share your CSS notes, lectures, slides and videos with every CSS Jawan, free.' }
+    }
+    return {
+      title: 'Guardian Knowledge Hub | Free CSS Notes and Lectures',
+      description: 'A free CSS resource shared by the Guardian Angel community: notes, lectures, slides and videos for every CSS subject.',
     }
   }
 

@@ -9618,3 +9618,59 @@ main:focus {
   font-size: 0.9rem;
   color: var(--text-secondary);
 }
+
+/* Navbar: "Share Knowledge" pill (Guardian Knowledge Hub). */
+.nav-links > a.nav-share-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgb(242 213 107 / 60%);
+  color: #f2d56b;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-links > a.nav-share-tab:hover,
+.nav-links > a.nav-share-tab.nav-active {
+  background: rgb(242 213 107 / 14%);
+  box-shadow: 0 0 18px rgb(242 213 107 / 25%);
+  color: #f2d56b;
+}
+
+.nav-share-icon {
+  font-size: 0.85em;
+}
+
+@media (max-width: 720px) {
+  .nav-links > a.nav-share-tab {
+    display: flex;
+    justify-content: flex-start;
+    padding: 1rem 0.15rem;
+    border: 0;
+    border-bottom: 1px solid rgb(255 255 255 / 8%);
+    border-radius: 0;
+    color: #f2d56b;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .nav-links > a.nav-share-tab:hover,
+  .nav-links > a.nav-share-tab.nav-active {
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+/* Mid-width desktops: the pill shrinks to its icon so the navbar never overflows. */
+@media (min-width: 721px) and (max-width: 1180px) {
+  .nav-links > a.nav-share-tab {
+    padding: 0.32rem 0.6rem;
+  }
+
+  .nav-share-label {
+    display: none;
+  }
+}

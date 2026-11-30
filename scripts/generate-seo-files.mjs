@@ -28,6 +28,7 @@ const pages = [
   ['/guardian-english/past-papers', 'monthly', '0.7'],
   ['/guardian-conflict-atlas', 'daily', '0.8'],
   ['/guardian-study-planner', 'monthly', '0.7'],
+  ['/knowledge-hub', 'daily', '0.9'],
   ['/guardian-portfolio', 'weekly', '0.7'],
   ['/guardian-portfolio/browse', 'daily', '0.6'],
   ['/guardian-portfolio/example', 'monthly', '0.4'],

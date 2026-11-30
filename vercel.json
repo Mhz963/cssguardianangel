@@ -11,6 +11,10 @@
   },
   "rewrites": [
     {
+      "source": "/share/k/:id",
+      "destination": "/api/knowledge-share?id=:id"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }

@@ -16,6 +16,7 @@ import {
   Routes,
   useLocation,
   useNavigate,
+  useParams,
 } from 'react-router-dom'
 import './App.css'
 import './styles/refresh.css'
@@ -56,6 +57,10 @@ const ConflictAtlasPage = lazy(() => import('./pages/ConflictAtlasPage.jsx'))
 const PortfolioLanding = lazy(() => import('./pages/portfolio/PortfolioLanding.jsx'))
 const PortfolioBrowse = lazy(() => import('./pages/portfolio/PortfolioBrowse.jsx'))
 const PortfolioExample = lazy(() => import('./pages/portfolio/PortfolioExample.jsx'))
+const KnowledgeHubPage = lazy(() => import('./pages/knowledge/KnowledgeHubPage.jsx'))
+const KnowledgeSharePage = lazy(() => import('./pages/knowledge/KnowledgeSharePage.jsx'))
+const KnowledgeItemPage = lazy(() => import('./pages/knowledge/KnowledgeItemPage.jsx'))
+const KnowledgeContributorPage = lazy(() => import('./pages/knowledge/KnowledgeContributorPage.jsx'))
 
 const GOOGLE_PLAY_APP_URL = 'https://play.google.com/store/apps/details?id=com.cssguardianangel.app'
 const FACEBOOK_PAGE_URL = 'https://www.facebook.com/profile.php?id=61572039072912'
@@ -426,6 +431,7 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
     },
     { label: 'Blogs', to: '/blogs' },
     { label: 'About Guardian Angel', to: '/about-guardian-angel' },
+    { label: 'Share Knowledge', to: '/knowledge-hub', className: 'nav-share-tab', icon: 'sprout' },
   ]
 
   const handleThemeToggle = () => {
@@ -526,10 +532,18 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
                 <NavLink
                   key={item.label}
                   to={item.to}
-                  className={({ isActive }) => (isActive ? 'nav-active' : '')}
+                  end={item.to === '/'}
+                  className={({ isActive }) => [item.className, isActive ? 'nav-active' : ''].filter(Boolean).join(' ')}
+                  title={item.icon ? item.label : undefined}
+                  aria-label={item.icon ? item.label : undefined}
                   onClick={closeMobileMenu}
                 >
-                {renderNavLabel(item.label)}
+                  {item.icon ? (
+                    <svg className="nav-share-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-5 3-8 8-8 0 5-3 8-8 8z" />
+                    </svg>
+                  ) : null}
+                  {item.icon ? <span className="nav-share-label">{item.label}</span> : renderNavLabel(item.label)}
                 </NavLink>
               ),
             )}
@@ -1141,6 +1155,11 @@ const upsertLinkTag = (rel, href) => {
 }
 
 
+function ShareLinkRedirect() {
+  const { id } = useParams()
+  return <Navigate to={`/knowledge-hub/${id}`} replace />
+}
+
 function LegacyKeyDocumentsRedirect() {
   const { search } = useLocation()
   return <Navigate to={`/source-vault${search}`} replace />
@@ -1158,7 +1177,7 @@ const KNOWN_ROUTES = new Set([
   '/source-vault', '/css-past-papers/topic-wise', '/guardian-test-centre', '/key-documents', '/constitution-of-pakistan', '/guardian-news-desk', '/about-guardian-angel', '/privacy-policy', '/terms', '/delete-account', '/blogs', '/blog', '/signin',
   '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/admin',
 ])
-const KNOWN_ROUTE_PREFIXES = ['/blogs/', '/blog/', '/css-syllabus/', '/p/', '/guardian-english']
+const KNOWN_ROUTE_PREFIXES = ['/blogs/', '/blog/', '/css-syllabus/', '/p/', '/guardian-english', '/knowledge-hub']
 
 function isKnownRoute(pathname) {
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
@@ -1570,6 +1589,47 @@ function App() {
               />
             }
           />
+          <Route
+            path="/knowledge-hub"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <KnowledgeHubPage authUser={authUser} />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/knowledge-hub/share"
+            element={
+              !isAuthReady ? null : authUser ? (
+                <Suspense fallback={<PageLoader />}>
+                  <KnowledgeSharePage authUser={authUser} />
+                </Suspense>
+              ) : (
+                <Navigate
+                  to="/signin"
+                  replace
+                  state={{ from: '/knowledge-hub/share', message: 'Sign in to share your knowledge with every CSS Jawan.' }}
+                />
+              )
+            }
+          />
+          <Route
+            path="/knowledge-hub/contributor/:userId"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <KnowledgeContributorPage authUser={authUser} />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/knowledge-hub/:id"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <KnowledgeItemPage authUser={authUser} />
+              </Suspense>
+            }
+          />
+          <Route path="/share/k/:id" element={<ShareLinkRedirect />} />
           <Route
             path="/guardian-portfolio"
             element={
