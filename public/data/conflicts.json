@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:02:15.319Z",
+ "updatedAt": "2026-12-04T20:52:00.611Z",
  "listRevision": 1389334303,
  "sources": [
   {
@@ -240,40 +240,11 @@
     {
      "label": "List of ongoing armed conflicts",
      "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
-    },
-    {
-     "label": "Google News",
-     "url": "https://news.google.com/"
     }
    ],
    "sides": [],
-   "news": [
-    {
-     "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3lwQlVUVXlHN3V3M1VQaHdZYXk2ai1kMkw5Y0hySjdPam56UUMtZTRLeloxWDZxNzJYVkJwb0tJU0VacC0tRThVUXdEeE9HQkZZNU55bXhNOXpGUmFPT0M3Znk0ZEV6b0FwNTZhWHJGVGxKSDVybWthNDJHOW04TXlaRTdnRTRuT3hqbUgwWjJwLUxNSHlrS0R6aDcyYWJWZXhWX09mY09JSXlhSXotZTZaWGdCVHFKOU1xYWE0WE1nVW9X?oc=5",
-     "source": "ICRC",
-     "date": "2026-12-01"
-    },
-    {
-     "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00WmxwSV9jNXZtSUVOamNZTVhyTm9PS3lCZXYwZFdCaHMycmNFZVJDc3VfUHBNNHp2VVZNaHRUVGdTUzh1TFNKWk54Y2NRNTBZc296bVhjVQ?oc=5",
-     "source": "UN News",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "In the Democratic Republic of Congo, veteran rebel leader Thomas Lubanga launches a new offensive",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQjhIeTB3cmg4cE5EblJsYTNsVkNPTU80ai1leXlEY01UMWM3Z2l0MDhCVkFvSlBXTTRydExJUkZVczNfb3lUeEtpMnFqSFJIQ2JGMkpSR3NjbE40SDZjdVJtNDNiUnVGUFNSdVYyaEhVM2QxNzlDU0ZGLVIyYUxKT1VtanlfYVVfS0Y2RnFWMnF1MWRZNGpCeEZuZU5qaEp0YVg3cnlNcnlBWUhEcnVHVWVPUjdPRGRJbTlnZGhhbk80VGVjUjdBdkJJU1RwVy1uNzlPV2JiTGRuTWFWYmZmZnNJRlMxaXo5QXh5WU1rSFpqa2pla1A2RzU4bWFFUmdkb3RleQ?oc=5",
-     "source": "Le Monde.fr",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "West and Central Africa: Latest Events at a glance (23–30 November 2026)",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGtWYnZtSXAyc2EyMi1IenZKNTc5b1djX3AxZXZ6Rm5tb2FFakRpaUZ1RTBVUDNoWkg1dTZva1BFMHZWZEU3NmxzVWw1YmZhaTRNQXlWUDFKU0V4NWtaOHdNN1BkUFc5ZjZnYk9BeWZ1SVJ3a29ZYjV3QlczMDlYM1NyeDltZGJZMks3Y3dGX0FhcTlIanVrMkFjbXFwdHhIOTZBWWFva2J1UjE1VFFrWjVLMUJBZ2xKaHRZ?oc=5",
-     "source": "ReliefWeb",
-     "date": "2026-12-01"
-    }
-   ],
-   "newsVia": "Google News"
+   "news": [],
+   "newsVia": "GDELT news search"
   },
   {
    "id": "somali-civil-war",
@@ -550,8 +521,8 @@
    ],
    "news": [
     {
-     "title": "Houthi movement (Ansar Allah) | Yemen, Religion, History, Conflict with Saudi Arabia, Goals, Maps",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkc1djRkdJREFHMlQ0UmxkQ3VDbXdvUmY2SXpsTjh0eXBMMWJuUEZRZG9vejBSYlhwNlU1SUVNS3ZEVUZhSWVvOF95RlpPUUJxa01TbmpXeEltUXNy?oc=5",
+     "title": "Yemen - Civil War, Arab Spring, Conflict",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oRy1hYzVCdkhnOXczVE9Lek5tVnZRSVFPRVc2aXlpVVVXRFJ6TndPcUxOMVRTVTdkUFlrUnZQd28tczhXZGhJbTI0eEFMQ3A1YURHN0lfMHBtVGxRcV9CaVJfZ1lvYi1DcDlz?oc=5",
      "source": "Britannica",
      "date": "2026-11-29"
     },
@@ -562,16 +533,16 @@
      "date": "2026-11-29"
     },
     {
-     "title": "Yemen - Civil War, Arab Spring, Conflict",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oRy1hYzVCdkhnOXczVE9Lek5tVnZRSVFPRVc2aXlpVVVXRFJ6TndPcUxOMVRTVTdkUFlrUnZQd28tczhXZGhJbTI0eEFMQ3A1YURHN0lfMHBtVGxRcV9CaVJfZ1lvYi1DcDlz?oc=5",
-     "source": "Britannica",
-     "date": "2026-11-29"
-    },
-    {
      "title": "Iran War Spreads to Red Sea and Caspian, Gulf Quiet as US Forgoes Strikes",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVOFBSWVhzVG5kSEI5SVlscW9HNHg5QUZsTHQ3V0d5eFlFV1Y0cEFsa0U0d2VqUV9uNGd1VUFkbjZJV0VnY2sxQ3RCUTJaMHBmUXpYbjByWkRna2p4S2tfd1NmN3RQU3ZMOFoyeldsQ2hhU3RuYlBfQ3hxMVRnV0Q0UGh5X0NvM2xidmdpaVZWaGttOUI3ZzFLb1FWRUhfaHozSlVn?oc=5",
      "source": "EnergyNow.com",
-     "date": "2026-12-01"
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Yemen crisis",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzb2hFdnA2VFZneFNyVFN5eDY5dm82Z21nbFVPTFNSTk9HNEpDSTdveHpuSjlBcWNzYWNvLWl6RDMybnhXTVVWVw?oc=5",
+     "source": "Dawn",
+     "date": "2026-11-29"
     }
    ],
    "newsVia": "Google News"
@@ -631,28 +602,28 @@
    ],
    "news": [
     {
-     "title": "Russo-Ukrainian War - Day 1742: First bridge across the Dnieper that Russia has managed to destroy in five years",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmdDX1YzazJDUF9DcnROemcxZHpZeDJYOWpqN2NmRVZwNm56elhRcnlWVHAtYl83WC0ybVJnYndhR0V0ejVxb2F4NGZ2SVJVTFNzd3ZDQjgzd0c3UzNzcUZ0N09FcnhLZEpxTnVMOTVUZFRlNHkwMGRfYkJiX01QM19BemdLUHhhRnhKVHpscmx2eUhXYVVmSjdJeE9nV1p4cjhRVE42UnRXaEVGZEtybkI5T2VFRkdHdnlJLXlqRWIyTEJrclhmaWtXOUVFaXl0R293TGdR?oc=5",
-     "source": "Ejércitos",
-     "date": "2026-12-02"
-    },
-    {
      "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine’s support",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
      "source": "Euromaidan Press",
      "date": "2026-11-28"
     },
     {
+     "title": "Russo-Ukrainian War - Day 1742: First bridge across the Dnieper that Russia has managed to destroy in five years",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmdDX1YzazJDUF9DcnROemcxZHpZeDJYOWpqN2NmRVZwNm56elhRcnlWVHAtYl83WC0ybVJnYndhR0V0ejVxb2F4NGZ2SVJVTFNzd3ZDQjgzd0c3UzNzcUZ0N09FcnhLZEpxTnVMOTVUZFRlNHkwMGRfYkJiX01QM19BemdLUHhhRnhKVHpscmx2eUhXYVVmSjdJeE9nV1p4cjhRVE42UnRXaEVGZEtybkI5T2VFRkdHdnlJLXlqRWIyTEJrclhmaWtXOUVFaXl0R293TGdR?oc=5",
+     "source": "Ejércitos",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "We must oppose the spread of war",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzSi1BU2s5cWxXelZudlNfd3hIVnduUUFLTTNxUjVXY0NrNzliRjZYMXlRV0xFQ0ZqNVJYajlYREo3STQ1VDd1TmJnc1pKVDJ3cTdHNEEyQWJhaThlaU1pb0h6UWk2WnJo?oc=5",
+     "source": "The Critic",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Russo-Ukrainian War - Day 1741: Security guarantees for Ukraine have seen significant developments",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjFWU0lfOGxacWczdWNqd3VvSWtYMEhZQ3dDY003SVpUWHlGT21HcGlYeHJnSXdGY0xsVzRYZHNHdzFJOWZrTmtNS3VMemY0LVpENkZvMTZXZDZNMlNCOXZEeVRYQjhRNE9EWlFzWlhoQVdsSWRvdDNGeUZBNHZXaU9LZVFaTUNNQ0RsbEVGaTVBTDBUdWxWa1ZZLXBWU3ROYlR4WUhwUHBGWmZodHRlTlY4OHhYenM2RTIyUlBNbHA5eXM?oc=5",
      "source": "Ejércitos",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Russo-Ukrainian war, day 1736: Ukraine needs €115 billion for 2027",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR3ZvUlpvdjBtWW9WeFA3cnY0dWQxNEw4TEY0NXNoa2VfaDFUQWNfMnpMVTB4SkpKaWpBLS1FYXdrT1VlakxENlR1eHNhNVNqTVlCQ3hneUFyb1JRS1diLTF5c1laN2ZjdVF0dktRLTM3SXYyU1pBTURuTVBDa3pFbEFyaDQtMnlMOUoyWjBLc1VnQXo0WkhUQS1NU0xFR2Q4RVUySU80QQ?oc=5",
-     "source": "Euromaidan Press",
-     "date": "2026-11-26"
     }
    ],
    "newsVia": "Google News"
@@ -706,28 +677,28 @@
    "sides": [],
    "news": [
     {
-     "title": "The Iran war is squeezing the Gulf’s plans for life after oil",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTRBWWRZMTRZdVYwSlgxWVJIWDJCNVhvMm4wUUt3UEo4QlFuXzFWY0JsVFVKdEh2M3FmNVRUTW9QN2hOejlkV2k1SlhYamNuMzdiNmdWalhlaElJem5PU2F6eEYxSEdBa0FWT0pwV0ZlM08xUUlReU1Odm1tamFvRzRwUmVHSzhrenc?oc=5",
-     "source": "Chatham House",
-     "date": "2026-12-01"
-    },
-    {
-     "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
-     "source": "Axios",
+     "title": "European petrol prices near Iran war lows as refineries crank up production",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbG5wdlNhN1NkaWxjVTdsMEdvX1AwZkxJY2dkZGw1ZFZJdkJjOVY2cW1YY1F4Z3ZIUFc0bmJ6T3JVUFl0ampubG52NkZjdkFWcFgxbF94aGwzVUVrb1Q5UXh2b2ZidG5MNkQweXBKTWdfeV83YnZpV0FyMUFJdEJtY0ZyRm4?oc=5",
+     "source": "Financial Times",
      "date": "2026-11-30"
-    },
-    {
-     "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-11-28"
     },
     {
      "title": "TV tonight: how Trump’s Iran attack affected British armed forces",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdV9nYkJCaFVfRi01eWlVejZEeGJtdThXWnJ6SGhLUGI2MnJUcHcxRTltMHBDOEl3YmZvTTN2a2RyVDl6YlMwYW9MRDhpYmplWWZVSjQtUmlhZ3IxemR3bDdzTGlWSGFYZncza21ybFNlWjVqVUNTWGVlczZqc2ZYS25UY0I3U08xUFRNLUJEZVpKT2xuX0Y4aTJ0U3FpMG5yV0IzZjFjSExpcDFiYjVyTm42cG9HTHc?oc=5",
      "source": "The Guardian",
      "date": "2026-11-30"
+    },
+    {
+     "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
+     "source": "NPR",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -793,16 +764,16 @@
      "date": "2026-12-03"
     },
     {
-     "title": "Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZUTBMY1YyeVFkMjRscWlVR3AxTlpYQUJSdnBNTTM4czVDaW9kTjEtWkMyM0VIekloeGhNbmdEQ2RQWkpnLXFPcTFDSWd6b1BLYXlFVW03U1FJOE9M?oc=5",
-     "source": "BBC",
-     "date": "2026-12-01"
+     "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVuenhBQlQzZUNjanBHN1A4eElOakl4VWVCbnpHNjFpMkl1OUczU01FdkdYN1lxbllaQ0xTMTdYTDE0akVDRlI5Qjhac0lwdDJKdzF0WGdKaW1iREoxOExta19RVWhyNU9Hd2hKVEZvWmpfcU5GMVRSQnAtVWZrQ3ZqQkRKamxadk05YmdkazhGRGJBa28xYkNydVVQSzJ6dGpqUU5UOWk1WTROU3VpT2FXVDA5TmlHUHEyaE9JLUJxZzBsSG5HeDFlVFI5dw?oc=5",
+     "source": "France 24",
+     "date": "2026-11-29"
     },
     {
-     "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
-     "source": "The New York Times",
-     "date": "2026-11-29"
+     "title": "Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XYy1rQlloMVdXbks0bTBObUkxamMwNUo4QjZhV21nZWF0Y2JGbHJ6dXpMdGpUX0M4T3BYMU9QZENzb184RXppOHRaMmNKeHp0dlpmZGVaeVRyNlU?oc=5",
+     "source": "BBC",
+     "date": "2026-12-01"
     }
    ],
    "newsVia": "Google News"
@@ -857,22 +828,22 @@
    "sides": [],
    "news": [
     {
-     "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NGhsVHFnM2JENGd6b3BjM3RJMnJtMTZOc1ZDV0w4TXZGUlA3LXJ6RjdXM3V0anp5LUo3N0dvTUJKcHVRbkNwQkhuOVBmOGJZbWluNUZqaHZ2cVk?oc=5",
-     "source": "BBC",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Fighting intensifies between Ethiopian federal forces, Tigrayan troops near Eritrean border",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUdwaENHYUhoS3Y1WmlyVmdDLW91OVBYWExnMnRuVWJjSEh2enpWa2F5ZGJfRXlQLUhtMmZnWTUtZGp1M0RMUW5zMU5IVWVOZ191dGZFZkhpdjdBVUJTNFlja3dUNDRkc1hfamYzMjFYZWw1SjdzQnZDVkJyMGhETTNOYnl4SGZPUTU2UEtiT1NjdDVvaW81ejk1NmlFU0tlSms1UVMzMnp0NWNXdzBzQ1VVQzllRkY2UFhtcDNtVGRnWG9zY1QxQl93?oc=5",
-     "source": "Anadolu Ajansı",
-     "date": "2026-11-28"
-    },
-    {
      "title": "Russia Ukraine War Hits Libya; Frn Makes Gains In South Kivu; Ethiopia Eritrea Border War: Africa File, December 3, 2026",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDhYVEhZTmtnLUh6U2Z1UTFfSWJaZ3ZYWUdWdWVSSGxUS0tRSkNOZlVmRzFuMkdEaGNFc1YxVnZ2UTE5djlfWVRMN0J6OWlFVzRTRVUtbnVGOVBiT3B3ME5ZZmVTOWRwM2FkaWVHcmRuckpteEpqU3JyQW16Q09Rcml4eUlsb1hGMVJvaHRMR21XMDR4d0R1QlhuX0Z6cTFhNUFrdkFmMWJPUURUSGxMbG9vR2szS0hCTzNIVklZalFEZw?oc=5",
      "source": "Critical Threats",
      "date": "2026-12-03"
+    },
+    {
+     "title": "Preventing A Third Ethiopia–Eritrea War Through Regional Diplomacy And Dialogue",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFhDTEdibk1sQzlHaWZ0azF3R0VEQ1BQQXV6dEk0NVZxaDRhdW12YVJDRHZEVHAzLUw0bVpDSzYyRmR1Uk8tUXdpY2hGeElrLU14Y3hrQm5BbjBSYjZOa2k0SGl0dkhVOWw5bUNZazRVQkxMZnVSOFNFc2ktbXpMUUVkV1YwQ0l2ZGJJU3FCN2I4WW8wdWtNc3YtT01faW53ZnJobjhrMzRxRmM?oc=5",
+     "source": "The Organization for World Peace",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Ethiopia: Providing health care, clean water and essential support to people in the north",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzNpdmVhVUsyNWotZ3ZpRkM1ajFVNHA2eklMR1czN0NRcnozTU5hVXU2cXoyMlhrS29wcnFhS09DSjJpb1hlS1lrdHJtZ3hoTEp1eTFOYVFYblZHQTU0eGtTWTRWZ2ZCaXhWUjNxTFg5TFNYNDFvVm5obFdCbFF5TGZFVi1KWERCWHlYUXh1WVlFUzZTNGxwQVlrWWEwRnoxcGZNc3ZURmVTQ3Zw?oc=5",
+     "source": "ICRC",
+     "date": "2026-12-02"
     },
     {
      "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
@@ -928,28 +899,16 @@
    "sides": [],
    "news": [
     {
-     "title": "In Colombia’s Guaviare, ecotourism offers a new path beyond coca and conflict",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMko1TUxkdnVsS0FVeFBXUWxtNmg2ZVZvU3cycU1zZVJRcEFnazFNZUFfd0Zha0VfcUNLVlJ0M0hiWDIyMnlBOE9XWkFBQjJzQnVnZjgwc18zdVRsbHVOaTQxTUVibU1fQWN0Vm5fWV9XaVZvY3k4NFlFNnJYMUl2VDczTnVmZi1KZWd2LUl4Z1AwQmE4V0ZDQnRKdG9UOVFPbi1YTjh5YVVhZ1VJNVJN0gG0AUFVX3lxTE9RV21mQWI2ckdyd3BVeFVhTlppbnBiSVlXOHBLcW5jcTdDb0w1TUlFOGhxSmgwVTJfVDZPQVdsZzI2bDRRMFlnRGRyNjZ0WllOYW8wSG5ZTmh3RFEzYXZBNkszR3o5S0tpaXVzN19XM1IteUk1ZUVLQmVHZk8xSzMxaVZIQ3NlYmpFVFU3WUp3T1pfRHZ4UG9hOHZSdnJlTG95OEJTRW1HYXVVUURRempvNHlIeA?oc=5",
-     "source": "news - Mongabay",
-     "date": "2026-12-02"
+     "title": "Colombia’s ELN and FARC Dissidents Fight Over Power, Leaving Civilians Under Siege",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHh1anZpWXRhRWlUQUlzY2ttYm03TkRkOF85Vklra292ODgzV2pFLW1SLWVrRHJITEY1eUJZaWlKVkI4dVBKOHZZY1FCZk5aWkZQanVqLTc4dFFoN2FTcXktVXpSbTNtdDJ5WW83c1NtSWFqZ3g4ZjA5NzlaVmxqWTlZVzE0VlNDbWxNZk1NQzM5UHlmcFBEazZHNmtVNU00SU0xelFiVW9jeXFrdTlxa2RyN0tWNGFqUHR5Wg?oc=5",
+     "source": "LatinAmerican Post",
+     "date": "2026-11-30"
     },
     {
-     "title": "Colombia human rights update November 2026",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9peEFjTFFFNDIwTkdoRWlPcWpoMFV2bHdyOHBRUlhMQ3gtd2R3RTJ6SGd5YmdKd1dvaHMyd1FndFZlQUIyTHlSQVBhMkY2b0Jia1Aya291cmxvS2cxZGxYbmlVb3JLOUpuVlpzTWZhMmdvOGpOV0k4Z1h6Y2JNbFE?oc=5",
-     "source": "Justice For Colombia",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Colombia: second attack on Cali press in one month as explosion at Caracol Radio raises alarm over escalating violence",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWFyVzUyeFhQRnRPaXlhcjhLVG9aRVRTMDRmQWkteEhCcnJCbzA0dHBKTUhEU3Y2QkY3dFhOVFA1aGx4SW5vd0xhZ3FsYVF3QmxrbkU3dDRYd1k0VVhfZ2YtanRmZlhkUmwyNkEtclJWcW84bjhHeFhqLWxPZ0hRc2N3RnEyWTA4UHI1OGxqLUZvcmE0cUdINGljMHJWUmxmbk5fWGwtTl91UWl3bjlzejEzczlXUQ?oc=5",
-     "source": "RSF",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "A Decade On, a Divided Colombia Reflects on Peace with the FARC",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPclNZbTVYSnhja1dzdGp1T2UzaVJTUUlIa1lMY3ZhNHlaNkNpOUQzU1ZRbi0yX0hKTzVyTF9CQXMzckZHMEw2ZTBRZ3VpZjRIRjREdzR0QzE5cHkxQ3NZbjcyN0pyUlVGREw0TFRKMzhjWldENTdmbTJlbTI4bXB5LTduRjlKTENTcGphU1lUbWh3cHEySU0zT3VGQVVXWEdQSDI5M2xQZW9mRURS?oc=5",
-     "source": "International Crisis Group",
-     "date": "2026-12-03"
+     "title": "Langford man recalls former life as a journalist in Colombia",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd05UWFRxRXctaFNvS2ZTUmJoQ0dCOVZuWlFwMHEwMkVzOUpPVVBleVJzcy1SR3VSSy0ySzl6bkJodWFMQ2ZtWG5KSG42c090T1RDV21TcnZ1aENIR3hnSk4yM3VVTDBSZmxJNWVaVE1SaTQ2R3EycFdWNjZqVzQzTXJqNV84Tm05NDZNQ2FHbTlRVVBf?oc=5",
+     "source": "Victoria News",
+     "date": "2026-11-30"
     }
    ],
    "newsVia": "Google News"
@@ -1056,6 +1015,18 @@
    "sides": [],
    "news": [
     {
+     "title": "What are the root causes of conflict? - A volunteer’s voice from Ecuador | Nações Unidas",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkdJOGh2WlZGSXVjbmo5emdOUU5PZGNMYzEwN2NUYWNWaTFfcHp1a19NMHBTa29JZ1kxLUg4SmtsTWRqRVRwNzlCaGd1NEU0bWNVY2lUT3VNLUc2dGRoYVEwRTRQb2FqMTR0VWhkZHBrcUo0Z09vWmlmOFh2ZGJJSkZpNU5QQnQ4UUJSeHRGc1g2UVg2UGhTdkN3MHhLSEo1Rm4tNm94c0JkTG8?oc=5",
+     "source": "Welcome to the United Nations",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Ecuador’s Trump-Backed Dictator Is Using a 'War on Gangs' to Fuel Militarized Crony Capitalism",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX08zQ25zZXFBM01qeHdhcXJKcThzQlhmWkt2UjdVX0s5VVNmQjFfc1lmTm02cXJwVWJHdGFITUF1SGZhWmF6TUhCbi1CTDlEZkNlVzFtWEE3VWZsNWtPSTNsQjNvNG10UGNWc2l1NmFqcWdQYWM1TGstMFFxZ1VURVBLTm9OYTB2dXo5UWtoZGE5X19iVjNzd3l5WFJKLU4zdVlaSVUyb3IyMHdUNEE?oc=5",
+     "source": "Foreign Policy in Focus",
+     "date": "2026-12-04"
+    },
+    {
      "title": "New UN report, coordinated by UNESCO, underlines the role of a culture of peace in preventing conflict",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjQzOTdITzBldkYtS21QUWZHVUZhbzBVM1g1OGowRjUzVlFiRTRXWDlDLUdiLVhoTGNjOVN5R2JLbkRXcHo5aWs0SmRhUXFEb2hKT2VHVVNpQWZScHBoNnhoX0Nibl9ZMHZVMXBZNkZrUk9ZSFJHaTNhM3YtR0hxYTh1Vm5TbFpXeXhqbGNwRmp1cnE2Rzl6LWJJbnZjeXpkS0gxNkd1RHlGUVpFOEtqZjdyM0NWOUhN?oc=5",
      "source": "UNESCO",
@@ -1066,18 +1037,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVU4LXhPNk9SZTBVNjZtUmRlQ3dLZlhWWjJDX0JJWWVybHdwOEFtZkl2bFpvZldKQ1FsZVhVanZlSURvdkZycnh2MlFma2JlQXVpWXhPa2NHVU4xODNVc1cyRERSWnpaVXVoRnZYclRFcWpEeFpRbGVBaHVaRnVPcGhocTdrTk5RalFGaWllUllCSTRpcGY1OdIBngFBVV95cUxPdHZzdERDUnZpeTRyLXg5NzhGY00xS0c0dzJBd2U4QlJURmVQbk5QT0dWZm84ZVZaX2Y2ZFdGYWtrZTRMWHRyeU1WTnFFQmp5ejVHU2tEaElmMDIwYVEzbTdPMExGcGlWMFQ5R0t5UjJ6eTJmX01meGJEWmFWd1c3WkZha2k4RExmSDdpaG9hcHFCb0x0dkZuSlpXTndpUQ?oc=5",
      "source": "Al Jazeera",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Ecuador's Maria Fernanda Espinosa drops out of race to lead UN",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVh6eXVHNVc2QU9xMTZpOEZtNThLR3pXQXBvUGtGSHRBYy1TbmtVQjRZWldFX2l4bFJ1Z2dYcWkwMVNOUVlBQlRWVHczYmZyNFoyUDJ5cEt0bUU4RzlPODNIeTk3N19kN2VXYVZKRGVkOE82cGNXaGhSWmFyeVNqTUZjT3BIVzN4Q2NtSlVFbm5iVDN0RzV6SjZlSVp5N25VaV96OEUxd2liaF91WUE?oc=5",
-     "source": "France 24",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Are U.S. Marines Fighting an Illegal War in Ecuador?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUG4zMU16dnpISTgtSGNhTVhuQ3VqNFNNYlZmNTFWMXNkMzd5M2NzODF5LUROY05yMVpla3ljV0lTdGZkZVpwODNIdW5TMVBwMHMxQzAwdzVDZFQ4R1ZKR1IyMjNlclJrM0ZmQjQ5VHlPM3lJdmV4ZTIyS0s2OWx5M1kxTHF0WlRaQlZCSFVwc3FpSy02Z1E?oc=5",
-     "source": "The American Conservative",
-     "date": "2026-12-01"
     }
    ],
    "newsVia": "Google News"
@@ -1132,6 +1091,12 @@
    "sides": [],
    "news": [
     {
+     "title": "Overcoming two-fold challenges: Voices of persons with disabilities within Nigeria’s armed conflict",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm11SnRwXzNzS1NncVZZX0ZRV1F6UTI5RkdvSnVRUXdnRTRwOC16eVVUOThNM1MwUzVSUW5OVEFrWDVaSkhVLVMyeEp4cldpckp2VnlpMTJUOXdCcXNwRENNck9WOGs4TERSZGc2N3pvSXNBSXNNUUdoN1paU3hzRDlKNHg1TEJSdzl2ZkNXN2o4WjhYTXpOdjktclcxdzByMEdRODVtSQ?oc=5",
+     "source": "ICRC",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Suspected Boko Haram attack kills at least nine travellers in northeast Nigeria, police say",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONko1bk5hRFR2NUZlaDkwMlljYk01UExOZG9SS080WWtpaHFKUUxVdXp2Z05jRmtqdW9uNGtBTlpaZWsyRjNTQnRLd0YyeXFnNE1hN2ZDNXU5VWo3ODhxY3dMVDJtX0p1RHNRZEhzUXhpRUZYZXJFX21qTUM4S0FveklRcWo0WG93RzZudFJyZzJnc2ZaOVIwNUtEUFJyWVNkSXB4QmgySFhzMGktTU4wbkdYcno5akJBNTdzS21GbVhOWjZScHhmTg?oc=5",
      "source": "Reuters",
@@ -1147,12 +1112,6 @@
      "title": "Pastor’s Son, 15 Others Killed in Attack Near Military Barracks in Nigeria - International Christian Concern",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkg0R19GWTBRX3pRaThUU2dDWEw1UEZIYW1vZllyT2ZWTWtPczBxdXFHdTBtYmZCUGtDZnF1cFRuM012UzVZbWVueHJReUZ0RFRsNkNIamgydTh4QjFfR1NKQVo0OWhFMVBNLTdXVWNFMXgxTE1SNGQwei1iWFF0WFVfWVRaRWhSUmw5Z1RZSmtZS254NzYxVHlsZFZ0eFI0VXdPUDlIVlRqdFlT?oc=5",
      "source": "International Christian Concern",
-     "date": "2026-12-01"
-    },
-    {
-     "title": "Nigeria: gunmen attack three villages, burn about 200 homes",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjZkcVdaZlJfYmRwZHl4LWt0N0dwMVpQV3p4UjdmNVNvaUdZRDVTMHNRc0pxeFJnSGptWG1mQVhhamlWMHV4UzdnV2h3c0VqclFVV1dsTG5QSXhsYWdZNWRXaVpqRDVwdk9RRF9PWXkwTUFxb2xVV3ZMNTExRjEzbUNaUzRsUFQzY0djeEtNVFlrVHU5N3VBVW9scFFfZWhyekE3ekt4QjdFa3c3OUs0VXRoT1NtUQ?oc=5",
-     "source": "Around Prague",
      "date": "2026-12-01"
     }
    ],
@@ -1336,28 +1295,28 @@
    "sides": [],
    "news": [
     {
-     "title": "Swiss AXA XL executive killed in Cameroon elephant attack",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTDFUY1d4ckEzdHFEY0RBWlQ1cHpKRml0N1k1aGl6MmYtdV9XRU00SUpOZ3VzSExqdWZDWDNEV2tROGVsM1hOMXBXYnUtRXpzQ3lLc0VRcWNXMVNtbjl2Y0FVbGV4RWwyS2VQWEVwSFU2ZndsRGJ0NWNsYUtmLWRHTWVRX0EyU3lYSWZ3R3owZGo?oc=5",
-     "source": "ITIJ",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Lives shattered by Cameroon's civil war",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHp6d3lKMzV0RWJZWkptNWpvOC1VUWo2bjdMMWRTMng2bHVuNG0yYXVyNEVyRFpaN1pHUGVZUUtCRDU2NUxTY3BWdjU2bEc3LTRBMktVclBmcjBpWWcyaW9JZ0dzUTkxV3VVUG83bFpVUklqYXZaRWdzM0pKdFJ5c3dqekx4YnZKZ01iOThpRUtIUVpUUFRPVjhn?oc=5",
-     "source": "Genocide Watch",
-     "date": "2026-11-28"
-    },
-    {
      "title": "Who Will Be Left to Build the Future? Education, Language and Cameroon’s Displaced Children",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNai1OQ2h3TDB3NEJjVWQ5UXc1QmVOcTFFTzhveE9oUHNRYzRFMHV5S3hNSWp1TUxIZmtCbDRKblhweW8wOGtzQWV6TkxycWk3ZXNNUUNPWk1BVXo2QXMwRE9ZZUo4dExrM05NcGpNaG1qRDRYRDBzZXNJc2xpZFFia0NvbGtHSTMwSnItVU9HY0tHMU8tVUJKMTBlVHcxOXMzeGZmT3N0cFRKcVdka3RtZlBNV0Z1ZzJSSFVKT3BCZ3AwTEVt?oc=5",
      "source": "African Arguments",
      "date": "2026-12-01"
     },
     {
-     "title": "St Lucia hippo attack: Russian doctor killed in South African tourist town",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lTDJJb2g5WEh2LV9JMDktZEUtX3FvUG9DOWZ2UEZvTGNrbkhKTVAydktSNnR6TTA5TEYxWkY3aXJ3QjIzdy1ydlBDeHRReHppX3FfdEVqb1B6NU16UUE?oc=5",
-     "source": "BBC",
-     "date": "2026-11-30"
+     "title": "West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQ2ZNVXpsLVlRRHBxTmNhaWpTU1VZUmM1QkY0U3JicGEyOUh5Ump3UEU1WlZ4TENZbkZINFVnU1Nzd3dmQkk5U1NLdXdpT3JDY3RfSDB2RWpvR2NEbkc2WHdvWFF0XzhvZ0ZPNkY1MjQwNVNJZ3JPX3dNekJOeW5MbW1sU0ZtWTBORVdhSXlnaExoTFBzeXp1dzR6dVE3MjVReVRqYnBxSzRjRDlOUENweWpqbTFVRkNfc2NRVlpBaTNGZm9qZUcwZTFVRm9fV1paVHJhNS1zd3ZncEZNODlnR3ljTGpUNWMyUUVfT0czTURFeENlVXMwTHJlQXhVLWpheFlQNUppb00xdTFLZC1NSA?oc=5",
+     "source": "ReliefWeb",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "UN migration agency ends support for US deportees sent to Cameroon",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEo1a2xOTVlORFJIVnV6NzF1TTVnSFRaMXhPVjNDN0RnX3NxN3RXVG80d0VweHFLUFUyb1lsV19JdHl2S21MdzkxT1FZVGIzaHdhYmdtRVJoQ1YzVVp2aThvbnFIRkFfRFpVSC00c2lzUS1OeGkwYkVTSTg0SU9pbWRpR1JndVYydTJvanVDUXVGVTJwZDhDMTFKdG8ydFpYVk1PcTZ5SXd3elHSAbABQVVfeXFMT0xjWHpFM2JOZm05Ti00bWNDbGl4U1g2X0tqbnFaNW5oMEplTzBublpsTXFqWUR6LWJXT19MQkxwUUU0cTRkX3d6N0NrMmdSR2ZDVVJGWnFSaVFXd3RGNjdkbU0xM0ZrSm81UFpzYVhIcmxtdVBkQ2FhcFozeVZVT2tKNFdJOG9MLU1aZEp4MU9mWWtCbmxEVUROdndJdWdhZzJkeDgwRUlRVnFKVnlNdWs?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Nigeria - Bakassi, Dispute, Cameroon",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nWVVfOENNYW1rSGd5bkxnM1MzbzQ0bVR0OUgySS10MHNxelVWX3ZLU0NzSmJTZFZrR05ETHN2ZURfRTgwWVlFdUxGblBzLTdrT0dyS0JGY0g1TnFRQjFjSXpiQUlEdi11cGVJbmNrOXlxUHYz?oc=5",
+     "source": "Britannica",
+     "date": "2026-12-03"
     }
    ],
    "newsVia": "Google News"
@@ -1463,22 +1422,22 @@
      "date": "2026-12-04"
     },
     {
-     "title": "Laying the groundwork for Haiti's recovery before the crisis ends",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzJHby1jaHhiWjUyUnI5YmpXLTZFTEF0MXR3SllfcVlGOHdPYmwzbjI0OExVZkF6YklDT0gyTmRqRnFDNmlkX0RfalZVTVpKTGRvZ1JVbnktVlF4SG5Jc3VnUlFITThWT1BKdWI5STF6YlJKSVRsU0xrSC1VbEZXNW1yRjh0bk5RS1lWdl84cUFVd0tVdEFBOWRhS1Nvd21QVWFFRQ?oc=5",
-     "source": "World Bank Blogs",
+     "title": "Nayib Bukele turns Haiti's gang war into a campaign stage",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNclB6WEVKOVZFaUk3R3FPdlh2czdBYUNVc0xvQmNDUUVsZGpFRGtfRmdhSlZna2J6YVVMY1FlSHlsMUREODhYRDhLZC1SOWJ2LWc4dDhvWXNlOE1TbU16QmJZMXpWRGlNWGw2a0t5RU9LOFZ2Y2NLN2xGUENnSkVnUU42Z1ZzZlBqVFBqc0g0cUczbUd5NXRqdQ?oc=5",
+     "source": "IntelliNews",
      "date": "2026-12-03"
     },
     {
-     "title": "Haiti reopens main hospital after earlier attempts ended in gunfire",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEx3ODBucVYxWS10dEdGTnJkLTd1Q1ZJM2dzYXJwNjZueDlrTnEtei1NdDRVamY4ZXFqdHdGNXA5Q285T3hmcWVUMEJoc1ptM0pJSDhhd3hUT3lHY2Fyai1GREtfRmZLUU1QN2tSWVBieC11T21GOUNSWVRheVMzX3RoY1oya0FoMzk0Nm16VjNfNmlfTENlbE5SdFBlRUdOQVh3ZG9hS29KSzRCZ3RhMVdBR3dzdw?oc=5",
+     "title": "DW News. . El Salvador's gotten involved in Haiti's violent gang crisis, and they're not the only ones. DW's Mariel Müller explains why and what's ahead for civilians in the beleaguered Caribbean nation. \n\n#dwcurrentaffairs",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSTN2aEFPeXVneGt0YlBLSm9xbTF5SjBZakp1T24wckdjZXRyZjYtak03YzdUTUFmVzBXeWt1SEluOGRlQ2duLS1QWkppMmItLW5QVWt6LXVqcUxCWWx3Rm5JejRKanlpdGpyWklySjRCd2RMOEFJdWxWR01takVDNFAta3FZTWgxWHhJWno5UVBwVGY4ODByY1BVbWxYbFVNLUZUWXdyMDlGX19rRzhDb0duNVdnNlRzWTZIcnh6UEprMlo2eFFRNUlJXzFtSFU4Q3FhSkR3RWpvbVp0eFFxNGdn?oc=5",
+     "source": "Facebook",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
      "source": "Reuters",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Opinion | Bukele Has Outgrown El Salvador",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQThPUDhtdTl1dWlQeGdoSnpMY25fUDJXdURrb3VlU1ZDSy1LUEJXdjN3OE5PSDQtZjRjZjBGSUxINGthc1k1X0NwYjBNbmdfOURUMkRLcy1IVFVDeTFfVzFJcjlnTHN4RHh6SWE0LUhmaWppdHJYZmdMZjZKT0hCY2NfQzE?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-02"
+     "date": "2026-11-28"
     }
    ],
    "newsVia": "Google News"
@@ -1532,10 +1491,10 @@
    "sides": [],
    "news": [
     {
-     "title": "The Iran war is squeezing the Gulf’s plans for life after oil",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTRBWWRZMTRZdVYwSlgxWVJIWDJCNVhvMm4wUUt3UEo4QlFuXzFWY0JsVFVKdEh2M3FmNVRUTW9QN2hOejlkV2k1SlhYamNuMzdiNmdWalhlaElJem5PU2F6eEYxSEdBa0FWT0pwV0ZlM08xUUlReU1Odm1tamFvRzRwUmVHSzhrenc?oc=5",
-     "source": "Chatham House",
-     "date": "2026-12-01"
+     "title": "European petrol prices near Iran war lows as refineries crank up production",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbG5wdlNhN1NkaWxjVTdsMEdvX1AwZkxJY2dkZGw1ZFZJdkJjOVY2cW1YY1F4Z3ZIUFc0bmJ6T3JVUFl0ampubG52NkZjdkFWcFgxbF94aGwzVUVrb1Q5UXh2b2ZidG5MNkQweXBKTWdfeV83YnZpV0FyMUFJdEJtY0ZyRm4?oc=5",
+     "source": "Financial Times",
+     "date": "2026-11-30"
     },
     {
      "title": "TV tonight: how Trump’s Iran attack affected British armed forces",
@@ -1544,16 +1503,16 @@
      "date": "2026-11-30"
     },
     {
-     "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-02"
+     "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
+     "source": "NPR",
+     "date": "2026-12-04"
     },
     {
-     "title": "European petrol prices near Iran war lows as refineries crank up production",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbG5wdlNhN1NkaWxjVTdsMEdvX1AwZkxJY2dkZGw1ZFZJdkJjOVY2cW1YY1F4Z3ZIUFc0bmJ6T3JVUFl0ampubG52NkZjdkFWcFgxbF94aGwzVUVrb1Q5UXh2b2ZidG5MNkQweXBKTWdfeV83YnZpV0FyMUFJdEJtY0ZyRm4?oc=5",
-     "source": "Financial Times",
-     "date": "2026-11-30"
+     "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -1612,22 +1571,22 @@
      "date": "2026-11-30"
     },
     {
+     "title": "Turkey - Russia, Regional Affairs, Erdogan",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWko5cXlobWwzWWVkc0pZYXhOaGFIdWhyWmo5ckxrdHBGbGgxRWI4RG9yc0liT01ieDM3TW9jRGJMdDBlTWR1MDdiSTYxLXNHWHVsUjZhaWNQZlZBZ0RSMlo5ZGhKVTlsR19lVWR1cFpCUVZBRGFYaW9SLURrTnltbTVEanM0dVNEQUd3bkFuQy1FU25ZbktPT2ptZ01TRWNXT0wxbkl5WjI?oc=5",
+     "source": "Britannica",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Apparent Ukrainian drone crashes in Turkey, media reports",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzA2RHA1WmJBZ1lNSWhxY1ZzT0VjVndhZVI2Y291N3NnX1VuazRFN1FPcm5UTUk1RFBDU3hZU3ZIN3Z0Z01TUVpGelBjaXFDTzNUeWxKM3NzSGRPcnI5WmxZRUJSUkdUUUxISGczTDFycDVrcjVoVVNNd0twUmJodG9QZVprWkZVSUl4WmpR?oc=5",
+     "source": "The Kyiv Independent",
+     "date": "2026-11-29"
+    },
+    {
      "title": "Turkey summons Georgian envoy after football fans' pro-Palestine protest sparks clashes",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmpwYjlzVEJqWXBSMDhSREZtQk9RZjNRNHJzTXV1d3ZtNEVBSC05bHlGRkVkZ3F1SWFaLVFEbVVaS2s3d2puVEFpdm9wWnp3LWVUQmdxMTNIdVJXZThpWUhSSEdHQlpMblRmZFI3WXAzUnR2cUR5SDliQldJQWowLXJWemRLb0VENnhkeVdGWVBaS2NHYnBOYUZDNEd2MjREbTBiQVZEU0V6TTFvMmdpZEZMTDdkQUtjMHIzOHRHMW45YzUtY00ycA?oc=5",
-     "source": "France 24",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Turkey summons Georgia envoy over clashes at Besiktas match against Israeli club",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNelcyWWJvenk5ZWctM1g4T3VSd0s2RkVxNVlETnRNU3JUcGU5VHRlZFpwTzdPbzhlWkQwTFZabElxUUNnbjQ2YmxtbzFad083dHF4Zy1XeHNVOG1uSWJ1RUhDWVFxR1JyOUZqTllUeGNzc2FNV2JVTTlpXzlQTXBXdXVJZkY2UXVFcGdYei1iMFVoOHBPLWZKclJIMXJ0RHY0V1hqTHF1NENUQVZzeFZYZENORHNFT2NJamswa0hXZw?oc=5",
-     "source": "Al-Monitor",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Turkey, Saudi Arabia and Pakistan to discuss Yemen war",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSC0tc21RNzNWUlFZT1FBOElHSEp1YkRHZnIzZjJHRC1wY0I3Qzd4Z0RZZ05wajhPUWp3OHUwb0dzN1FqNkhEeExydXZMRWdOMUhXcUlId2N4UVZDd0d6dHJKVzRJd2lvVkRVMTFFVE80bEtmRS1jNmdZVDBLY1BiYl9wWGdiN0dxMkVOTlRhMk1yaGhSMkYwcHA5SdIBoAFBVV95cUxNRlE0R1czc29jaERMYTdUU1k1eU13aHFRR2hSSzBWVHVTRXFiQmJ6UzdUd1FULXZtNDZjeFB2bm5pLXAtZmtuTHd5NkRqQnhOcEVZUGU5d1NTNkoyZS1HcUVfV09HbWNzRXR1blJqU1RvYTJpMENDdkhXNlFCRkU4Zjl4eWNEeE1qbTRfVE1MbTIxemFvVEV1dmFoTUpMNm50?oc=5",
-     "source": "Turkish Minute",
-     "date": "2026-11-26"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU1WelIwbFRIZEdVU3ExZ05jbjNUS3E2UTFoX0g3RGVUa00yZUU1eGs4c2VrQXotTXc2U1ZPcFdZeGZobVlMLWptRENmR1FIWlV3dGlkQnFtQnA4S2VmZWNGNWVQbmQyMnRzaFh5N2xIeU02bGtCWm5kMV9MVHhKVVA1bFYwODVtMmRUWmxsbnJCeGhibmlYelRaa9IBmgFBVV95cUxPSU4tYWx5UnNHZHJ2dTZhUlRaZmhVdnlyd2FscEFlVnlyWWFLM3BqNTlfcW5xelEyY3hPTEoyYW01OUFhdE1mNFRzdUtmQVJkY181VVQ3VllyV1dST004V2dhZm1KN3B4TWlLbks1SDlDd1NkLWxONmN6OVZHeGdoUTdQRmtWMmhLbTNLaVlUeGZsSFZMQTVtekFB?oc=5",
+     "source": "Modern Ghana",
+     "date": "2026-11-28"
     }
    ],
    "newsVia": "Google News"
@@ -1672,9 +1631,21 @@
    "sides": [],
    "news": [
     {
+     "title": "The Guardian’s Cotton Capital podcast returns with new series The Long Shadow",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNclNRLWJIeFJkT1ZNVkdKenVYZjItZ2JLNU5aYUZDbmdjbTNhaVdzNjBRQnRTVTlfQ0JWNnk5d3RVMDB0WEd3Rnk1TFRFNjRNNU0yVkFfUktPM0RoWGFPbktwX1lWV2NpUmNOWnRYakpFOFVFU1hzbXVWd1c2WHlYcGhnUzdvRjVMZ190cnhWaFI4eV8wZUFIV1lOU1JjNjZ6clc3SFY5R3pQV1N3SVBKV18zWXhobnpLaGhnN3lzZ2dXdTdIcmdYTF9rMjd2Zw?oc=5",
+     "source": "The Guardian",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Cardi B’s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjQ1YWRrTk5EaXJTXzFYR2xkUEI4ajc3dmM0OW5laUZ0MTkzdTJsbXFmNkxyN0NROXJpMF9WTlp4RmhJUEJYNDgyQm1ic041R1dwRnZTZkNKd01aQ3pMNzVQNV9WT2NXdS1hbFYzWC03TEo1UXpPNzdzMnN5U3BBQnFqSzFhdVNEREg2SFYyanR3YmZYRDNYUmtEenlxV3loWDdF?oc=5",
      "source": "Rolling Stone",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Contrasting styles, same aim. Canada and Jamaica battle to be champions of Concacaf",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWmFXTHBFWHpYSVNmLU91OUpZMF9jWUVaMF9jWWtaTGswTEJMWnplRzRNMWFKS3lqcFRXODJiTEdfOFdsYVdSUEYzNGZyQkVHXzJLRXZZaldocU8tQzVLUTVPVERDMTUxMjlxaHNrYXEyOGNtTExVcUptSldvRW5CaTVwZjNBRmdsaVNYck9PNWdSbW1EUF9XQjNlSGw4M3k2NExwRzRjTDFzcmh6NzRGNENmd2ZCODdiMVhUYzBONFZVVVFadHczeg?oc=5",
+     "source": "Inside World Football",
      "date": "2026-12-04"
     },
     {
@@ -1682,18 +1653,6 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tX1liVkZqMmg5TUVwVzEtQ3MwYTlCbTBoLXNWeE5vMlR0Ml9STWtoTVJDci1BTkhEWXRYZ19QN2JrdGtWV1U0cEVfQzhMN0k?oc=5",
      "source": "懂球帝",
      "date": "2026-12-03"
-    },
-    {
-     "title": "How a faraway war can affect your pocket",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT1ZDb25jV2pMb0tTWV9CeHhzN0ZCNXktdnE4bTZ1R3NJOExsUjNPTmlnd0xRaEQzRWt5MDB4eWZoamdyZmVrMWdmd0FDbkRDMG9namhQQlVtWUtKWmlwSDBoZ1lQTFZpN2hkb2tyNzF4Rkh2QTloc2hzaTM2Q1lQbEpvTHA1SDVjV3Z2SVI4RjhTNGZDbmJHNzlTN3lvRWo1ZHR4RXctclZUeDVtN1M4bg?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "USWNT starting lineup vs. Jamaica in Concacaf W Championship",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVI3ZVZCRm9jekNzeWlLeGVkMDhfaVFSS2NxT1pkSUJCNGhya2xlTnRSSklhZXBqQUZPVVRVOW5nd0dTWi1hT0hrMmQxTE92NERSaWJRTHVCVzl5NTlScHpma0FCM1FxUTNBQ1p3VkNhMU9GMDZab0tSSTNrN2czV1dISDUzckk3ZXZPd1B0QWxtdV9yVEhSN2tPbnN3QkNrX3J3UTVrVGxYQ1lFN3VabUJlTC1qTVZRRHZkQ1dmUQ?oc=5",
-     "source": "USA Today",
-     "date": "2026-12-02"
     }
    ],
    "newsVia": "Google News"
@@ -1748,28 +1707,28 @@
    ],
    "news": [
     {
-     "title": "Winning over small businesses and navigating conflict: India roundtable",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlJiUFVFTmJYS1JjQ21HdXJaYV9tdHdxNEE5NEdTUXNNRkZtVlQxTERnaVFUa2RFdHJELUFXMWktRkUzd3NzMzB5a00xaVJWVUZYTENlT1RJX2JwZlV5V1dFYkxFVTRNNnhITG9YRnBBNjZxbGwwdGxRNWxadnZaYktvcFRER1dDUV9rQ2JIWkhON3N3ejAxT1ZkMi14V1VyaEppeEJ0cy1JcEtMT0Zuc19FZw?oc=5",
-     "source": "Global Trade Review (GTR)",
-     "date": "2026-11-30"
+     "title": "Kashmir Cannot Afford Another Lost Opportunity: Let Dialogue Prevail",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUdRRXZ3S2lMUjJiSjhrc2Z1NXk3cmtUY0p1V1lMajlUSzcwdlFSbFl3S1BoNTFPZGNGbWVfYVNaaGpCMFBRMThDU1dXTHVQYWNvand6NGdrNVU4TENkRmEyM2JXMUFuT3dFeU5IWDRiMWpaRnFFSzZzYnlUZllEV2M2OXJfZVRoZHc2cWNyend2c1ctWnJnNmE2SG9sbS1kSXR6eg?oc=5",
+     "source": "Pressenza - International Press Agency",
+     "date": "2026-12-02"
     },
     {
-     "title": "Why India and Pakistan Are Heading Toward a Major War",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVM3RjJTNENfS1ZTdy1LV0FsMzJ6QmZtTlNWQWxldWZKcE51SWlNZUdYYWpaa0ZhZ1pyMlFueVR0ZENPQWdLeE5zQWVDcjBWYjRLV29GR2M1ZVNhdE9UandaWjZWM0s5bUc5YlVGTDZBdVd5azlVLXBqZFFiVTRja1Ezc05DMG5jVlBHbzdGQnhEM2g5?oc=5",
-     "source": "Middle East Forum",
-     "date": "2026-11-27"
+     "title": "UAE withdrawal from Sudan Quad raises questions over peace process",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXVkSXlzeU9ZMlJyRHNnQjRKZ1liQjhiWWxlUWFPMDRUSkd5YTcxSHBOb09jZzNCdU9xMWVpV2VLVTV5SEJuRWhjMmZZSHN1MDQ0UG1tWE9QZ1FCclVLLW9xMTlvNzlVVDVfU1RIWDNGTUNOVUo2VEwyU0pBdGhBTXJ3UV96akQtZ21pNEo1dDltRXh3bTF3T3ZBdnRRRTh2bUdHYW9CamduMXBE0gGyAUFVX3lxTE1leXpycklqWUdrcEM5Mnd0ZnBhUE5TRVExSS1XZENObzFZWVZZLXQtb0k0WWlhWUJneWZaQWdRanhfSkwtWHMyT1k5UnpsZHptaGxHdHUwTGlLNzZxNzhHTWRrb0ZTNFdVQzlwUGtBQjl3NW9qc1RzcUlFNHM2WWJ5V0hSaUs4ajJtSnIzakhSWnVPS1gwS2l5cy1YdnhOS19uOWVRZWg2MUhtazVpNGtvVkE?oc=5",
+     "source": "Free Press Kashmir",
+     "date": "2026-12-03"
     },
     {
-     "title": "India and Pakistan have a new battlefield: Netflix",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzJ1VTFVblpVV25WUFI2Z28wUTFzWGVHQnRjRndNc1hVMm5tNjgwMVV2akE0emtfLUEteTJOMkRqRmlKWUNKUk5VQ1AxVEpTbUpvbV9EMVNYUi1xWHlERjEteVZWVFU4MFRVcU82QXROQUlZcHR1aUZtNE9RVS1Ua1VuNFVDSGw3dmEtTll3Q09CbDBxeW0zOGx30gGfAUFVX3lxTFB6VUdYT2lCczQtWDd3SEs0b0J6ZlhRVGh6eGJhdE9kSmZ5UUNfQ01mUEk0SWUzWTlOWjN1Q3VfdzB1aTVVay1YRGxZRjBQaXJNb25Feks1QjJXZS16Z3NBR05IU3FZZ09TcTJGMEE0djNUOXd0NUZBVnoxamtXQWRnOEYwMGdPUFNGVWRhazhMM0NOdlo3c3RUT185amk5dw?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-01"
+     "title": "Attack in Pakistan-administered Kashmir kills officer, wounds four: police",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUVZ1ZWlRNi1xdnR1U09fUVQxdFBMQ0ZNWXByU3NTZWtiYW9FaTFDXzNBOXJoUVIyVkt3aWQ2b05BLXRfY3RvR2thSjBpUTBNSkg1ZDQwRWozMmpCbWs4cDdLSzJ1YlVMZ1E2Qk5mbG92T0VHSDNMYWZ2N3VHVl80TEl6QVdLZi1hT3NsUUNHRDcwU0tocExjUW14UnhXM3RDQjA3U18yMjZoY2ctNUlmTHVEY1hVdWs4TkFZN1k2YnlqaHZTcDNza18xTmtJandC?oc=5",
+     "source": "The Star",
+     "date": "2026-12-02"
     },
     {
-     "title": "Timeline of the India-Pakistan Conflict",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxUF9Jdnd4RVpEZ2ZrTVo3VXpPU0tTb3c3NVQ5b28xckpUZm9PaXlWMGw0UDVsZkxGZFN6b1ZNTE5YNWNnd2hfUWkwVmZnSTRJcGEyU2FHQ0VWb2FSVXBzeXBoVmR2MWp3WXRPNDVadFpQQnJwbnFsNWlFY3o?oc=5",
-     "source": "Britannica",
-     "date": "2026-12-01"
+     "title": "LG Sinha Hands Government Jobs to 59 Terror Victim Families",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmJyYjR1MUJ0OXVaRGxjZmp0LTZVNEtsYUR1aWY0X3Rnc2hSNDcyOEpWQVVKUWJCbXZPcjczeFdPRm0wMUVqWWF5enZXczhiYU14RUdTRUxPeVNWUEVMdmQ1V1dYejRWNWNzY0NxQjZ4YmNVbDd1NWxpVkpHcTFLWld1Y2ZudmxlR3V6Q2JaTFcwc25vUFE?oc=5",
+     "source": "Kashmir Life",
+     "date": "2026-11-29"
     }
    ],
    "newsVia": "Google News"
@@ -1829,22 +1788,22 @@
      "date": "2026-11-30"
     },
     {
-     "title": "Why India and Pakistan Are Heading Toward a Major War",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVM3RjJTNENfS1ZTdy1LV0FsMzJ6QmZtTlNWQWxldWZKcE51SWlNZUdYYWpaa0ZhZ1pyMlFueVR0ZENPQWdLeE5zQWVDcjBWYjRLV29GR2M1ZVNhdE9UandaWjZWM0s5bUc5YlVGTDZBdVd5azlVLXBqZFFiVTRja1Ezc05DMG5jVlBHbzdGQnhEM2g5?oc=5",
-     "source": "Middle East Forum",
-     "date": "2026-11-27"
-    },
-    {
      "title": "India and Pakistan have a new battlefield: Netflix",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzJ1VTFVblpVV25WUFI2Z28wUTFzWGVHQnRjRndNc1hVMm5tNjgwMVV2akE0emtfLUEteTJOMkRqRmlKWUNKUk5VQ1AxVEpTbUpvbV9EMVNYUi1xWHlERjEteVZWVFU4MFRVcU82QXROQUlZcHR1aUZtNE9RVS1Ua1VuNFVDSGw3dmEtTll3Q09CbDBxeW0zOGx30gGfAUFVX3lxTFB6VUdYT2lCczQtWDd3SEs0b0J6ZlhRVGh6eGJhdE9kSmZ5UUNfQ01mUEk0SWUzWTlOWjN1Q3VfdzB1aTVVay1YRGxZRjBQaXJNb25Feks1QjJXZS16Z3NBR05IU3FZZ09TcTJGMEE0djNUOXd0NUZBVnoxamtXQWRnOEYwMGdPUFNGVWRhazhMM0NOdlo3c3RUT185amk5dw?oc=5",
      "source": "Al Jazeera",
      "date": "2026-12-01"
     },
     {
-     "title": "Timeline of the India-Pakistan Conflict",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxUF9Jdnd4RVpEZ2ZrTVo3VXpPU0tTb3c3NVQ5b28xckpUZm9PaXlWMGw0UDVsZkxGZFN6b1ZNTE5YNWNnd2hfUWkwVmZnSTRJcGEyU2FHQ0VWb2FSVXBzeXBoVmR2MWp3WXRPNDVadFpQQnJwbnFsNWlFY3o?oc=5",
-     "source": "Britannica",
-     "date": "2026-12-01"
+     "title": "India coach Gambhir under fire for attack on former players",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUU1NMElJT0ZmZ0UwOFRFVFp2RjZmeXJYMUUwVlhlbVI4X3NSUHg4UjdISmkzSjg3Q3I3UVZKUDg0RGtSODJuQkVrejU3UlFBa2xBU3FHSEIyQ2IyS25zS3FBaGRpa0oxd01URkJCQVNfZXpuSlY1a3R6T0NHMXdWU3JDSmJBMnUzeHRXVW1FT2hMV0Y5blJnRjhfWEpvaUgwZC1JN2tR?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "The price of India’s resilience to the Iran conflict",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkNKNEtjNFY3NVEtV29ndzdfMlNORndOSEpFd0oyNGlGakFZa3Y1QVF0aUlQazRPNERGd3NQeVdRTVJucEt4clNpSzhvLVJLX3EtRUs3Y3hkNnVsaFM2Mkxxc0R6elE3RFkyU0kyRUVxUGtxU3BnbWhNeVVWZ3BESEhqTE5fVGpFNG9oTS1zWU1TNDg?oc=5",
+     "source": "East Asia Forum",
+     "date": "2026-12-03"
     }
    ],
    "newsVia": "Google News"
@@ -1889,28 +1848,28 @@
    "sides": [],
    "news": [
     {
-     "title": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnRtQnRZOUNYQm9KNXoyMnRkZWNJUW9Rb2dLT2xfZWRLODFLdUpmTTZIZ2pwVmk0Vkw3c3E2aHFyV0h4WW5QemxXaUtwVU5xUlFZOXh5X0F6YUhuYTg3MGxOWHlFbWpVQzE4Z3BjUXcxeExjSEtnc1ZuR2txYWJnNWZ2ekF6b3I5b1dHNExCU2xsX0dZSG1JQVNYWm1FUHl6Rl9IZU5HcURiWVA2bDJmSV9Nb3hKOTZ6SUZLM0NoZXpHYl8zY2xDVjUxSGRyX3VLalE?oc=5",
-     "source": "Amnesty International",
+     "title": "Comprehensive steps needed to address Papua issues: Komnas HAM",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnRYaWlzRnN4YTZDYXhyRVRnWjNYVWFMMmhkVVU3ZHJuNVdBWFZJNG1VNC1mZHVfdjVLcWJDSmtQM3U0MXRKb3ZpS1pJcWt5VGxtejlIcFNEbmxaYkpYRlFCajB5eFdzTHd2U3g1RWNHd3h3bjZzVTBTSDFydXhCSkVqMVRselZNU0xsb3Z3bWtZM0t2aVgtMzFwV3owaVRsXzZsQkFR0gGmAUFVX3lxTE9KdFhpaXNGc3hhNkNheHJFVGdaM1hVYUwyaGRVVTdkcm41V0FYVkk0bVU0LWZkdV92NUtxYkNKa1AzdTQxdEpvdmlLWklxa3lUbG16OUhwU0RubFpiSlhGUUJqMHl4V3NMd3ZTeDVFY0d3eHduNnNVMFNIMXJ1eEJKRWoxVGx6Vk1TTGxvdndta1kzS3ZpWC0zMXBXejBpVGxfNmxCQVE?oc=5",
+     "source": "ANTARA News",
      "date": "2026-12-03"
     },
     {
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZk1zbXNaOS1uZE5sUGg5MUplNTFoT1B1RWpGZlZvX25pMk9yRk9xOGF6ZlVpMENYMjE3TFV3b3pvTWlaWTBZQWswZVMxUjFoTTNkVmJ0Y1lhZVUtZnlZdFV1TmJvRkdGc1FRTERCNG9ZV05id1BVVXFnUWNpSGFqZS1uT0tVbjhqdVFLSC1ESFFJMEdCZWJUSkNzUEE1cC05?oc=5",
-     "source": "The Guardian",
+     "title": "Defense Minister Sjafrie Reveals Papua Conflict Triggered by External Provocations",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcE5ZOTAtUlFwbGQtZnAzX2lDZGswWW9UbWdYM08wSWFDVHZrMUtIcGhuOXBSTDRDZzhlb3NFcW1WdHJOaldkUHc1dHREUUd1Ny1PemRNREdkbTNjUDdIeW5XT1JhUGlEQzdyWUpzTjQ3OWlubFhhMlNHT3JqWjRxMGJILTBrR2QtY21UZTVOSWdUbHFEeWs5SXREMmUzcDYxRmtCMG1vM1hkelNtZjJaVDZXMVM2azRt?oc=5",
+     "source": "Kompas.com",
      "date": "2026-12-03"
     },
     {
-     "title": "Indonesian police report at least 62 people killed in Papua unrest",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-02"
+     "title": "Why Papua Riots Turned So Deadly So Fast",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13Y3dqSk1Wa0s0NjNtbmU4bHNZNlBnOXlQeEtTVndIc251Tmcwb3BiNmh6WGRuR3hhaDk0UjQyVE1iblhhVGtibnFoOFFYcERvbmltTnBFR1NUMVJzS01DMXFLM0UwQQ?oc=5",
+     "source": "ИФЗ РАН",
+     "date": "2026-12-04"
     },
     {
-     "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPanVuRkhaUzVoSHcwMVMwNjAwT3ltRF9Db1pnSDhxX04wSFVVQ3hVWWJ1a3A2SXdjbzhiYzBwamZwX2pISXBOMDIwRjNidHNUQmwzMHZRM2NUWGtzVW5oOFFsUjJ5aFBzR25yV08xMUFOUW1LRXhmTGczeGZYRWlFd2xYdTlHRXFsRWE4OHlTdXRqTEg2RURScWFqdXBPOE4wYWlwaEpKeWpWV3Nqa29oQ2luaGxxcFFxNVRFUmE1VE1xd9IBxwFBVV95cUxPM016YXNPeU90SHM0dmN2NGJZdC03LV9EWDRhOWloX0hxWkVTUWN6YkxHa0VYWWN6cjRZaldQSHQ1S1FXXzgyeGNCWndWWlJWTGVEQ094ZlM3WFlUYzdEc1FVNFFRTlBzT0phN2YyMFBPWE9PNzN6dVJHSFAyMFNBOW5UY2I0OUJQVmZJME5MZV94OXh5RVFKQUFCOVdETzRuUUlMNk9EZVJKc2VwdWNjUTNlWW9Sa3BCSDRacFlOc05FTDlSNzBZ?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "2026-12-02"
+     "title": "Prabowo Urged to Intervene in Papua Conflict, Prevent Further Casualties",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHRDaWd1WjVuLXMwOW9rcHNGZlFoTFNTVVRfUnhZemxOeVVCa01kOGdSRENQdzlodjFjeTdvamgzUEJmQUtzOFNWaEhTRzN2TWJVQXBsVmdKbE8ySkxVZFVfaERkbXY2UmZNSEo5YVpPVTBVcHdIU0dJVUFXeXBVT3Nrd1NQdXdscG90SWt2NlF1S281c3AzQ3o2YV9iTU5Za25CSy1felFvQmtOUlV4azdQTG5jalR6cVhR?oc=5",
+     "source": "Kompas.com",
+     "date": "2026-12-03"
     }
    ],
    "newsVia": "Google News"
@@ -2043,15 +2002,15 @@
      "date": "2026-11-29"
     },
     {
-     "title": "Two Killed in Bangladesh Clashes as Political Tension Escalates",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWxhdXVBckQ3Z2p5dWVpam8ybUVaSHFXZHg5LVZVNGJRZ3RUOXF5bE5NUUx4WUFkNjh5X1p4MGp3Zzg2a2xKMHZ6a3dBejIwX2h6NFNSdkxBd3oxWjFaNWVicW9HbDFoV2NaclBHSmJKMEJ2UjN6MVZDbWl3THNLVzF4Y2xRMmc4UV81TDFuQUh3azVDZ2ttMWczRWk2ZU9yZHE1eGtNSFpDSmFWVjRSUFVaU24?oc=5",
-     "source": "Bloomberg",
-     "date": "2026-11-29"
-    },
-    {
      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0t4ZGRBMEtDRlZCaGcxalU5aWdjUEtlNmNBckhpVDZoU3Z5SUpWeVhrdHgycFZhVWx5d2pRbEtCcmlFV2oyN1FoRGxKQlFzQzIyb1c5X1lXR2RaWDlybnNkTDJsN19ZaXZIekRiendtVzFVWGs5cF9uUUlnZ20zWTh3b0ZWbUZDNWs3cTlwZGpmbEtfSGpZQ3J3aXJWc1RpODZwUzd1YktEd0MzQm54eXc5czbSAboBQVVfeXFMTXNsaF9rSnFoSWJRaTlHcUJ0aW55TTlSWUkyMmlqLUc1VWFhNXNMOEk1SDYzOThhSl9rWE5JNUxzMDdTX0ppeGV2UUlBWkVKczZKdXFVNTB4MjlUU2RwM2VIdXhLOW5seUJtV2xPZW4zaDVIb2x5Q2FVWVNoaEFNSUhrTjhqaWVHZk1jcTlxazZHUnpsYnJRdnF0NTVoRUxsYXdsSW1ueHBqSU43enhxSk9hUlhZY0VpZzZR?oc=5",
      "source": "Al Jazeera",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Two Killed in Bangladesh Clashes as Political Tension Escalates",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWxhdXVBckQ3Z2p5dWVpam8ybUVaSHFXZHg5LVZVNGJRZ3RUOXF5bE5NUUx4WUFkNjh5X1p4MGp3Zzg2a2xKMHZ6a3dBejIwX2h6NFNSdkxBd3oxWjFaNWVicW9HbDFoV2NaclBHSmJKMEJ2UjN6MVZDbWl3THNLVzF4Y2xRMmc4UV81TDFuQUh3azVDZ2ttMWczRWk2ZU9yZHE1eGtNSFpDSmFWVjRSUFVaU24?oc=5",
+     "source": "Bloomberg.com",
      "date": "2026-11-29"
     }
    ],
@@ -2113,16 +2072,16 @@
      "date": "2026-12-01"
     },
     {
-     "title": "Angola - Politics, Economy, Society",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQ08wTmpXeUhfcDlSZ0JUQzVva1h0V0NrMnhWaDVzdFZVYnpJRjhydm0xVFp5Tm1Za2FEM005OU5Nd3hCNTlWdHhicDhTUVVqUXhpZzVZa2NWUUIya2hHZ1g2M0lqbC1uN2lfWEQyYw?oc=5",
-     "source": "Britannica",
-     "date": "2026-12-01"
-    },
-    {
      "title": "From Be’eri to Angola: Remembering the Israeli architect who helped former enemies build a new life",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsSWxsRnpMQjltVmxKS3Y1akd2RVdhTVBrSzhlU3hyTUxweVY5cTRWdUhLTVJtcUNtazU3N2kxOE9ZSzBKcXJNQTZzR2FGeE9QNkF4Vzg0eDBvWWRVWU13RXFn?oc=5",
      "source": "Ynetnews",
      "date": "2026-12-04"
+    },
+    {
+     "title": "From class-war prisoner to acclaimed artist: Gary Tyler’s first solo museum exhibition",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41M2FlSFdfVUhaQXVUNmZ4Q0pwcDd5aHJRdE1QdFpORHBHWmVQd3l0WFF3eWxIcmpmRGw0U3VwNTlXOUIzVzI0TUp6XzgyMTkzRzJUV3hYWGlZRlIyVmc1Y0I4dHZ3dFRx?oc=5",
+     "source": "World Socialist Web Site",
+     "date": "2026-12-03"
     }
    ],
    "newsVia": "Google News"
@@ -2167,10 +2126,10 @@
    "sides": [],
    "news": [
     {
-     "title": "Papua New Guinea rejects Bougainville’s bid for independence",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdllzZ3ZUV0lNMVk0YzZOWWhvLXpwZUxYcFVaZ256QXRtbkFwTGdlZ0RwUTNkV3o1aEIyTWdsWDNrX1haUmVPZE0wVDZvMU5wSU45S3FpZ05xWE1fM0ZscGNqNnoxZWNMM2NiellPZmlVN01ubktyaWNLM21JdXRObzBBd1VGeGxrYXBCdS01MVJ4SlJseThDNHI4bkFxWEVoM1HSAacBQVVfeXFMTnB0NzJFX0N1eXFRenBaX3B1dlgwMWJJSkRHOGFWNzNqWkkwWWI2Q29jN05OY2h4c3R0OWVzV2xMT0liTmY5ZEZwOUdMYnRDWFpEZDM1c0c1RElTSHlEZlhucWN3WktqZnMzNms2MndXcVpoMTZLRnMtYU9Ec3BoOGlPZjBQS0ZLZ2x2WnZzWTdZTmtPQU5WZFFmaXhrZjQ3aFFYRlgzdDQ?oc=5",
+     "title": "Indonesian police report at least 62 people killed in Papua unrest",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
      "source": "Al Jazeera",
-     "date": "2026-12-02"
+     "date": "2026-12-04"
     },
     {
      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
@@ -2185,9 +2144,9 @@
      "date": "2026-12-03"
     },
     {
-     "title": "Six Killed In Arson And Clashes In Indonesia’s Papua",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yTkdZWEtNbUFsSnM2cWtnMmtzN3AyNDVkNTBsQThYckZMTDRuSXRVNGhKclpHWC14TElPbHhmNW56NkM1VDZuaHp1NER1ZWJydnQ0NzQ2aUEzREUteTBVNnpuREltajBpSmN3VERYVjlxUzVVdFlXekJkQ0Z6QQ?oc=5",
-     "source": "Arise News",
+     "title": "Papua New Guinea rejects Bougainville’s bid for independence",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdllzZ3ZUV0lNMVk0YzZOWWhvLXpwZUxYcFVaZ256QXRtbkFwTGdlZ0RwUTNkV3o1aEIyTWdsWDNrX1haUmVPZE0wVDZvMU5wSU45S3FpZ05xWE1fM0ZscGNqNnoxZWNMM2NiellPZmlVN01ubktyaWNLM21JdXRObzBBd1VGeGxrYXBCdS01MVJ4SlJseThDNHI4bkFxWEVoM1HSAacBQVVfeXFMTnB0NzJFX0N1eXFRenBaX3B1dlgwMWJJSkRHOGFWNzNqWkkwWWI2Q29jN05OY2h4c3R0OWVzV2xMT0liTmY5ZEZwOUdMYnRDWFpEZDM1c0c1RElTSHlEZlhucWN3WktqZnMzNms2MndXcVpoMTZLRnMtYU9Ec3BoOGlPZjBQS0ZLZ2x2WnZzWTdZTmtPQU5WZFFmaXhrZjQ3aFFYRlgzdDQ?oc=5",
+     "source": "Al Jazeera",
      "date": "2026-12-02"
     }
    ],
@@ -2246,10 +2205,10 @@
      "date": "2026-11-28"
     },
     {
-     "title": "#25Nov26 | Brazil: Extremist discourses and the many layers of gender-based violence",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2Q2LTloMVpTamo5STNYSWU5QUZ0ZlAtc1NuN0VYS3RQNkthZ1h3UDlIOVVmaWhoNTBlWW5qVEp0bDNQR1lNRE9Ra3ZwRmtER2s2TXBWZThpM25nNDJPbmhCREV5b1RPWmp3WkJKNXdXOFpjV2lQQng3R21qZWhESW9pLXA2b183bUhuQmVOcWhWaS1VaVl0LThUb2tmQW1qNFpobE05ck53OVNQUHdmNVBUTkVoY0Y4?oc=5",
-     "source": "La Via Campesina",
-     "date": "2026-11-30"
+     "title": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3Nha3JvdTN4ZnVGNlUtamhFcEZMa1BOcmsxN21PU3NwbE5Xb0lPelY2X0ZNOXozbWwzRFd1aUtSWGpuZkVSRTcyOXBwWGhHQ2NUYzNldVVOTEZnclVGSFdzeW5ZUkNkX0tuZXpfNU5qM3Izb3laR0xwQVdRSEFJamNVNjVVZ01TWGJWdDFSaExaWHZEcDdCTkkwUUxEQWk2bC1zaEhJczd0ZjQ3b0hlZldBNHVpWDg?oc=5",
+     "source": "The Guardian",
+     "date": "2026-12-03"
     },
     {
      "title": "Brazil Arrests Drug Trafficker Whose Résumé Includes the Ukraine War",
@@ -2258,10 +2217,10 @@
      "date": "2026-11-30"
     },
     {
-     "title": "After the Confederacy fell, its migrants helped industrialise Brazil",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVYwMG1WaFo1aXU2XzhubmxoWGNDOVVmV3ZEeEgzN0xzMlVCMXBSZ3VFeUNfZm5LSGRqZENfN28zdGpRZEhLUEVWZG0zVEtOaUxVZ2NkT0s2Q19TOHBORE1fbTVWR3laTHRIb3hycy15STFucnZhOUEzNjFlQmFUVkVBNnFzM3RhcDR4MDcwNGp5aDk5NWdPbzZkSHhpZUF3S1BhSDgxdy1WU0N0ZjVPZA?oc=5",
-     "source": "VoxDev",
-     "date": "2026-11-26"
+     "title": "Brazil’s new national policy on care and caregivers charts a course for possible reforms in other countries",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUEVNTXFFOHZWeEwtblJlN2RNWWhuNXlsQjVpZ3o0S2xud3FaWUZDTC15XzFaTGxoWk5HRDUyMDFmallsS1piSGxLTlY4Vlo0YXQzREF4eGVnMHNPU3pxcVRwRFl0V21yN2J3TjZJWVBxaVJSamJLRFNfc3UzaVFZdUttOUgzbEpZUGdLVU9aME1hY2hrdWVNNlVnVi00SzdzRFJsbFJaelpwVm9BRFFwdkdXeDZXVlV3WHJ6cnpzRUhacVZ1bWhiTmRPRmJ5SmNjWnY3WUdxbkY?oc=5",
+     "source": "The Conversation",
+     "date": "2026-12-01"
     }
    ],
    "newsVia": "Google News"
@@ -2309,28 +2268,16 @@
    "sides": [],
    "news": [
     {
-     "title": "Airbus A350-1000ULR Sets Extraordinary Nonstop Flight Distance Record",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjBnQ3lzSnJTMVppZTY5VjV5Z1lESmxOLWpVVkpqOFVFcjNkMWVWWUIwMENhZmE3SzdWV2ZKdldHbVhQQWxaVU5ZcjRPdm5kdTQ0eDhFcFhvVW9jOTU3M3gtN0hBZmlFYmI2MzhvMkwwd3I0UEc3VWs1WlJ5R3djLVlEVDJ4N3drTU5NMkNMLVV1bXF0Yk9SNDRxek5vT19zb3Vr?oc=5",
+     "title": "How Qantas Plans to Retire Its 737s Without Grounding Pilots",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0tUSW54WmJja0hXQUpWM0o0Rm9JMXdxOF9aYUQwaHFnRmVJZThQSE81OFBiUjFSRzJvdGpyUm1abEVkelB2VkVPQkhVTGhTbk9HMF9vRHlsdWdhNDE4RXFSTlEyTWJVRlhweDlhb212WlpVekk2a21zYlp4dlJrQWNTUjNENE5YYmwwR3J1NGxYZlBXTWIw?oc=5",
      "source": "Simple Flying",
-     "date": "2026-11-27"
+     "date": "2026-12-02"
     },
     {
      "title": "Federal Government Revokes Citizenship of Convicted ISIS Supporter",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlRUMlI3V3d6S0V5V29FcEdOZlZ6YlFtVmh0dzNmejE5YkpJeTluOWVXUEkwUjdQSjQyRUxoZUxsQ2V3bEExcnVNekJaV3E4X1owSHFZaHVzS1d6QVBPNHN6djJqSmJfZGdYWlJUbFBQb2xmaGtxdEk5NXVMaFM5T20wSHpfZ29LV3RhRTFNTTJRNEF2WWtfTi1TX3RGWnJOTEtodURUaDJLeWlZ?oc=5",
      "source": "blue News",
      "date": "2026-12-03"
-    },
-    {
-     "title": "French politician who stood up to Bush over invasion of Iraq is back to stop Le Pen",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbVB4SFZ3N2xVVWIxQnlYbl9lRzFXN2d1ME0wZGpFQlJGeVpBbmJ5TGMwTGUwaW9fQUZUQ0U4Wmw5bFVZMlhWSHBjbU5oQnFMQk1LaTYydWdDQ05Qal81SDEzNU5nd252djFzVmVMczhrYm84d0d0ODR6ZDR2OXN0TFZJbm1qV2RBZTE1SHVnWkdyUkprb3VQV2NiMjYyVVdfU0VDajJTUHo4X2dxZnFhRTdSMHF1SGxiSDg2cVEtMEZrd2QzdWtZWG5TQzVPcVBEd010RWoyaGhTUVFzU0ZjYXgyd0czTTNYZ1dlNTRhQmlkb0c0aUM0?oc=5",
-     "source": "The Tribune-Democrat",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "What’s behind Trump’s post about Iraq?",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnhvNVo1Mjd1U1lKaU1JWGdfUnAxV3NBSWdpb05WTUhBQXZkYUFTYVRpbndlckZQWDZGWWM2aGF5S3NFMEFIRDdUX25saldoMHBuTlI0Y0JoV2VuWER2cmlkcUJLR0ZZSDNxcUtFa19aUTdNMEZGUGVWelJxRE1iTVRya3pkblBqQmVVODc5WnFoZXFQTE10TzVMRENNNkR6WHNUMndJZVRsVi1VX1JtalRHZjUzZ1VsTjdUeU45WWp6RUJHS3JhLWpWZw?oc=5",
-     "source": "Action News Now",
-     "date": "2026-11-27"
     }
    ],
    "newsVia": "Google News"
@@ -2444,16 +2391,28 @@
    "sides": [],
    "news": [
     {
+     "title": "Archbishop demands end to killing in Cabo Delgado",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZm5JekxSM2U4RUdpWXB4MDcyRUFxZVc0bWVHbUV5MHJ2Xy1haWEyWkVsWWM2NXl2U0tHNFZQQkVaWnRVdGNYZVVTWkdZeG5xNEx6UV9tblhicnByVEV6SkE2ZlBtc1NRWlJ5M2xhSTdWWlhPLTctRFEwdUpJejBadlBvTnF3OTY2UzlDT1hjVGxhUDhiMllERlhkZEhWSnZ2a0E?oc=5",
+     "source": "Vatican News",
+     "date": "2026-12-04"
+    },
+    {
      "title": "Mozambique: India’s Gas Ambitions Meet Cabo Delgado’s Security Test",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnFOeG5nWHNfTkhfWEZYSWNOaHlSZ1JWOGhwbWlzdlpuSVowNXl1eFZTbEtHeE5PSDQtd2FxWGxJcURjZ0ZqWW5ZSUtIbkZCdmU2UFU2SkRuMFBadDBxWDhnaVY0aU1ydE53Y0huVlhRaFhPQkVlV0lzSTRIY2tNSUhsMVJkSkowczJWbTEyQjFtR3JmbEdFeXFfVnJPd25ZRGg1SA?oc=5",
      "source": "African Arguments",
      "date": "2026-12-01"
     },
     {
-     "title": "Exxon Clears Mozambique's Approval Hurdle as Murphy Bets on West Africa's Frontier",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVBobnk0dU9rWUFuZGdiajhaUjMtRUhIc292M1k2Q1g3OTlkZ1JDUl9QdWJVQXFhRUtQbTJ1aHBCaWMwUlpzUDBic2JaMXFkS0p6a09QVEhRSGVVUDZsTUU4UnFKbW5yQlNFSmRmemI1QmdYMkZQRDI0VlRRZ0tGSV9PY2ZaaS02NEpBNEprWkNjdnNVSVAwdmRWTGdfNWNURjdCSUwxekRUbndicHVNYW1wS092TlZ1LWphTm9n?oc=5",
-     "source": "IOL",
-     "date": "2026-11-27"
+     "title": "More Christians beheaded in Mozambique",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hYTFWWnRRRDlNdzZ3S1QtN01fR1QxY2UtN0FEdUd1Y2t6bmsxWTloRkNoVm5xcDQxWElndnY4RWN1LXk5bzdseUhTWVJGbkR6czdyTE0yYkh4U0JRaXQ2dUMzdFVwU2ZwY1F1TW5uZ0dwY3oxamZV?oc=5",
+     "source": "Church in Need",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "The bishop of Pemba denounces the beheading of at least two Christians in Cabo Delgado, Mozambique, for confessing their faith",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdUV2OURlcWdYVVMxU0s4cGRCRnczS0J4Rmp4WkdLa0txV1BrdmhyRUwtYmtvVm5IV29CclRGaUoyb3hkOFVwNHpERFFlY0pOYUFDeEJhRl9sTml2UHdZUGNzWjlsMEIxekt5bENuUnBPdm9HVmtNUnAwang3SjliR0gtb0dNdkc3NFBtZ3BUZXhCX1Q1VkhTd1VGNnBIaDBpUkkybGZhcDY1aEE0aUFxTDdNVnIwYW41OUJiX0tDaUQ3OUI1XzJ2UXhEUXBLRWZNbkc2cWh3ci16Tlc1NENxc2pPTmI0bVJocF9Xc19KalR5SWEtemRN?oc=5",
+     "source": "Infovaticana.com",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -2516,10 +2475,10 @@
      "date": "2026-12-04"
     },
     {
-     "title": "Nine Killed After Passenger Bus Plunges into Ravine in Honduras",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UN1U2dWVjMWRfUmJFRmtpNVNQM3poMWZUSHIzRWFfSm5oNzJ4SXZSZHZOV3ZKUkNzSTNhX1BMYmZtazNLQTRLa09WV095eVd6QUhjTEI2Nm10OUFsQWp1Z1QxZ1hQeUJON29rc1Y5ZXZxUEotOE01N21B?oc=5",
-     "source": "8AM Media",
-     "date": "2026-11-29"
+     "title": "Mexico Presses Moscow Over Citizens Lured Into Russia’s War Through Fake Job Offers",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOEJtR0l0RDJfRE1TZnNqZTBSLUtKdFNmYjdrbjZYS2s2Y0Y5MjJoaWdhRy1xeGJNVEd1T0t4VWVnVk9XYUw4VFFETWdNY2lTZmFHVm9oOFBmeS1ZUzhlTmFkUElJbnduMXg0THAzUk1fTWo2SC01YndyTHQ0MjZnLUZra0Q1MHppN3dzemRrM3cxNllRNUpFUWYyVGtGaUduSHA5dUhRMk14aXV0Unhqa3dfT250UjdEWVh5Q1BhWUR0OVZqNE12Rg?oc=5",
+     "source": "UNITED24 Media",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -2634,10 +2593,10 @@
    "sides": [],
    "news": [
     {
-     "title": "Tanker hits Iranian mine in Hormuz as war escalates",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUViRUYzTGVuX1lQX25WWjdfMFBqMkpwZnpQTkxsbTdiNWF4aUdlSVR6M2Jybmd3U0RKYUJ1ZWd2bGlnLXJVcG5hMVR1eHZlZHY3eldmY051bURZNlJmdmprbEx1LTZRUTktMGlIU0dkY1pQcllmYlpWdkxVb0RlQW5lN2c?oc=5",
+     "title": "Years-old video of Saudi building fire misrepresented as latest Houthi attack",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDdjNm1mVV8yZkx3cFE3WW5acHVoSjZPaVFHVFdOUkZGTGJsYVpSZko0aVoxR0pPdUZ6NF9JR3M5UmpEYlFMVEo5VnVObVVLT05BX0xEdkJQMGFrWTVlNl9MN2EybGhwV0lKYk85U3BiZ0ZYUWx0TV96c0l5TDQ4dlc4RQ?oc=5",
      "source": "Yahoo",
-     "date": "2026-12-03"
+     "date": "2026-11-30"
     },
     {
      "title": "Malaysia PM Defers Dhaka Visit, Cites Unrest, Attack On Muhammad Yunus' Home",
@@ -2772,27 +2731,27 @@
    ],
    "news": [
     {
+     "title": "Laos celebrates national day with major progress in development",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa05xTEdCdXpISDV5Rk9BcnRmSThzdFN1YWtWdnVrbTY4dXdVWGxmU3lsUWtmaW90Zlltb3lMc1lIUlRpZVNlZXVlUFl0a0l3R09RZnBYUzlqSXdzakNSUzU3MUFxQXZXSk1YZUxvb09xcnN3VFFremlteFR6SkJXZ1U1TEh5bjN3YU1YaG1HT2ZWVjRweTZHQmliMA?oc=5",
+     "source": "Morning Star | The People’s Daily",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Top Links 1302 Selling VW to China. Battery explosion. Graduating Laos & a king’s self-portrait.",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnT3RYaVk0X0IyN0Q3REt6SWVqUWpPVTR3YkRvaXdOZ1FvYkZ3cWlkQzZFZkgtcFpmd1hjM1BZeVpOcHlUN0J6ZGVNZWRIaFpsQmtpUFFrZ3NsaFh3YWNvYlBrVmtmNWUxcFp3T0pOcTBrVUJaX3c?oc=5",
      "source": "Chartbook | Adam Tooze",
      "date": "2026-12-01"
     },
     {
-     "title": "Laos: Unexploded bombs still pose potent danger",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDNqYmMxQU5FRVI0ZDFNd05Ja2liY3BrRjRyUU80cVZaYm5udFRoTURENnhiTU1wSmhzbWJQT3Jqd1p6WVduZDRlSVBKcUcwWW5OOElDZGNtaUdFbkxSbkRacW1jTWx3ZDdoWWZDMV80dHhhRVRtMkhjSVBXVl9UU29IMFpwZw?oc=5",
-     "source": "DW.com",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Laos celebrates national day with major progress in development",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGZQN096YnZlNHBjYUNmeVgyejVlZm55VEdPNFExVEJmelMwTjVuNElYbHpZSUpYN180Q1JXd2tEdzVjTTRabXpIMHRVUHF6MGhfY0VhNTdfOFhScnFrU21pQ1NLLVE2ckJ5YWZXUTJPZ0ZHaGt4N0kxbUNVRVE3TEtXNXZTLXdvZmZicEtqMEZaeHNvaGhtWjlabEpqY3Fkb2U3RQ?oc=5",
-     "source": "Friends of Socialist China",
-     "date": "2026-12-02"
+     "title": "China-Laos railway passes 82mn passenger trips milestone",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWpELWJCRE1hTXM1Vk40RThSZGtkck53SEcxWUIyS3hiNmNSVkxxajI0QWJ6VkdXcE51bFZOQUJxNEtkWG03SFFjV09FaVNKNWVPNnFSb01yNWhuTURGM3FnMTRnbTljcUtqY3NlOGRnc3dyNUFaMFpzVk9yeW50aHBoZEJOdzBScU92UF9BOThFWWxLT3cw?oc=5",
+     "source": "IntelliNews",
+     "date": "2026-12-03"
     },
     {
      "title": "Cambodia vows help for citizens forced to fight in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDl0MGRQQkZVelJSNWJjb0hrX3JBSnB5bHJtR1pUZmhDa0VyblotNk14R2dFS0FIdG9tY05RUzJWbWZDVjBkRkpWX1ZVdXNzMVpsa0xkQkYtbUZKV2owTl9MQUM4eXJnRldrQnZhU3hQNnJGb3dDN3o2SGNOeXREcDRkUTcwZGdNakp1U1VlZEx4YUhmdkhJYlFna0hqY1ZWaXJSUGhHeXFRaFQwOGdj?oc=5",
-     "source": "The Standard (HK)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1ZsNDAyVl8yLVhKRmNtNXlURFFHZEpJbnpaSTJCZjUyOGtwZFFpSkFxck9BSWxxTl9tUWotUm8zY3BNVEZtNjhrRkt6d1pRN0I1V0lOVEdkS0VweWZPMkNqTEZPWktFYV8wemRWZVQxcDI2NWNQOERUaURyVVBBencwSzJ0cjZJbm5Va2I4VUt5T2FxclZUNG5TSDdaZ2Z3UF8zRVl3aEVuSGxjWGo3RHh2SFLSAbQBQVVfeXFMTldWbDQwMlZfMi1YSkZjbTV5VERRR2RKSW56WkkyQmY1MjhrcGRRaUpBcXJPQUlscU5fbVFqLVJvM2NwTVRGbTY4a0ZLendaUTdCNVdJTlRHZEtFcHlmTzJDakxGT1pLRWFfMHpkVmVUMXAyNjVjUDhEVGlEclVQQXp3MEsydHI2SW5uVWtiOFVLeU9hcXJWVDRuU0g3Wmdmd1BfM0VZd2hFbkhsY1hqN0R4dkhS?oc=5",
+     "source": "Al Arabiya English",
      "date": "2026-12-02"
     }
    ],
@@ -2852,22 +2811,22 @@
      "date": "2026-11-28"
     },
     {
+     "title": "Peru - Aprista Movement, Politics, History",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xTjNyRlQteEozZ0ZZUXdxb0tLblVJMUtxM0JMQmVkRFhENEVncUljTUJvZWhpVVpuZ1pOYUx3VVNBZGxYeEpvSkNqU3pacG1hVVA4Q3NMSEJqQlU2LWhyaEpNQmdKR2t2dWtlREdhd2ZWSGl0VjAzcWtfdw?oc=5",
+     "source": "Britannica",
+     "date": "2026-11-30"
+    },
+    {
      "title": "Indian Man Shot In Peru Highway Ambush As Masked Gunmen Fire 30+ Rounds, Steal Gold Jewellery",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcExnU2JCRW1FZnVSSzdCTmZQZ001X25IUTctVC16UGNXUXdERzAtOXFxa2k0YkhkMmFMVFNUaXdYQktXdGt6SGVGaS1obDR4M1JzRVd4VGVCdjZpZ0pEdF9jTGRSTHJLdUVWSjZmSzI4VjRYS0tRWDJ5OGtZY3VXNXZYcDk4WjNqZk5wSUhDdXA1S2FwbG9oUzdCSFV6WmpzS1lRQXlZRE5IMWVqYXlzalBCWXMyZ3VmWlFOTEp1d3VvZVQ4eDN2V3MzR1nSAdQBQVVfeXFMT3VnMEFSOUFrNXpjR2x2RXpna0h5TGxTSGtDdTg5dVE5R3RIVFBvTUc1YzQzMU5UZE9uR0tKM3FyYXYyZWJQd3ZxVWdJck41MGZGRWZQaUN2dWRVd0FKYmhkZk0xYlRtZExxUFdXTWt3b3Rma1hhVVBHenkwSEJYZFNNMzRGa3EtV0hWZC1JZ1Foel9zQmJpMjFGUTVGMmNuSGxJVGVXSUdjMWNXRlJ6RzNtNVVEcjRnbWlDRjc4cnBfNHNJYlVsRnBMUkNEZEdmX0Fjbk8?oc=5",
      "source": "NDTV",
      "date": "2026-11-28"
     },
     {
-     "title": "Peru - The second junta",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWUxhbVFlSklfdWxzeExpR2RxOVU2UEh6YVRZVVpnVi04U0NfdS1LN3FHZURqcTFkUkJ6VTVnQnJCcEFhVWxWaFFvTW1scFJ5QkNBcHFFNkd4Qm9PSk1rZzlpNE0?oc=5",
-     "source": "Britannica",
-     "date": "2026-11-30"
-    },
-    {
-     "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSlhCVzU3ZDVkanN5TXZHaV80Z21QNDU3dS1WWVBKNXFYbXZqSnp5amxxUDNlNzFVa09td0h3TzJreVFCaXVsYU5ob0ctQm1ZYkdUTHQwWTVYYmV2MmMyUWxoLXNUWDAyaVRVSWwyV015ZndXQW5mQk13c3RocGMzSlB5Vnkxd3BHTmVobWJKdVJiMkJDWmtVdFF3R2lnX3NZN2M5cE01WGRfQXFMTHM1d0txNF9BSUctY2IwUV9xWThGNXUwb0txbzVfTi1fcVBUVzJuUVFFd3pJTkdPUWQ5ZUdNTE1TUktwSmw4TDB3dUZyajZY0gH6AUFVX3lxTE1TYjJHRnlyLVhLZkc4UU1lN2hzTnpXRmZWLTA1RTg4NW15MUU3VXV3a2JEemk4VkNnX25KZm9Vbk95aGdZVzdhNjFqYlZsMXR2THVYQjdMZ29OakhfQ0VSTWRtNmdqX0dpSFcwc0lVVDF3NHNaOVAyajh0TGFQTExJWXI4VVd5YmlhdVB0dmZMelNOYlhPU0Q3S3pXU1dESHVVellLYlRVb0FKc3VOUlM2RlBGVmNKVUtYU1paSGNMSUE3LVFmMmNTZ2pSbWRzb0JYeEQ3OTZRQTBvSDgySXdWcWY4anh2aV92cGZqY2RvV2FsenY3TDBRNEE?oc=5",
-     "source": "The Times of India",
-     "date": "2026-11-28"
+     "title": "Germany women face Peru in Rio as Kössler leads attack, Schüller left out",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHekh1TFZjTlJpWkRyX3BFMFVJb3ZrQXktMWM1R2xKb0k3NzFmMWI3Q3hFYmVaZTV3bXlVSVFZUkZmTXltQnRpaDh4YUFOVGs?oc=5",
+     "source": "懂球帝",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -2918,27 +2877,15 @@
    ],
    "news": [
     {
-     "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzRsYXlXV2VpNnV0RE03eHdILUprWFctcnBqcHFxSXRUUjVVUGdMV0x2UUtjeXZvLWhPNE5QYjZ4RlNqOEZrZ3BMOXA0STZZdmlkWnhnQXdaNlRyVmFVcldWWWVSWkZzNlJIYUlvWWtOVm1wWWVVdUNSeWs2b3dzbVJteUlLUk5UdldDMkdqdzRobl9PQUZmS1FkR3lLdTF0Vzhqc01RQ3RoSFp2UlRIa0ZNWTbSAboBQVVfeXFMTkhESzlPRzlxQWtwVDZmbzM2cm43emR5bTlwZXZrVm5WVjVpMFY2YklCWnpZRVFsNDNSeTNTa2dLblQ5VW90V1JsVFNoY0NkNWtsWGZaT0tPSlhkSnJVSkFNZEF2czNjeERXU1V3cFRPRk13cnlBOEl0LU9teWlxOGxHS1JzSmhVTkZaZDVhLW8xbmxfQzJrdXlNMXZyZXN3a09jdTNfRUFTbndiVzlPeWxMY01ibzdjMFRn?oc=5",
-     "source": "Al Jazeera",
+     "title": "Senegal - Manufacturing, Industry, Trade",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTUVhOHJDQlFTb0IxT2lJRlVHZDRWVGdybEhUbW42Y2dJTmc0aVN1YlI3Nm5NRW5tMFlhODUwRkp3YkRGQnFqekN6Y1J3M3JIa3M4eW1jcnNFbl9mbXZfeThBVEU?oc=5",
+     "source": "Britannica",
      "date": "2026-12-01"
     },
     {
-     "title": "Oxford AI heart attack predictor approved for NHS use",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NX3pxdTRKRkg4VGw3Y3k2UUk4NkVVVDFMcVlhaFpPZWoxQVRnVnJ0TjVrSHlGVVlqM3JBWEdYOEUyY1cwNHRsQXQ4ZkR1MkhPZkYtb0hPcVBCMmc?oc=5",
-     "source": "BBC",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRFFpQ2hlLW1NbThLMWFiN21aakJUS0xfMU5BVkRIQzdpclhyeFgwdmdVeFRaRDR0bUszcnRYd01qSTlMYVVuS0pCdllNd3NKV0Z6OFVhLXY?oc=5",
-     "source": "BBC",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORjJrTHJHeFRPSW5HMzNqUDF4bWlFSHhTUnFya2lVa1c4cFVqOGduVUNNZ0ZVUURmd3FwUTJKd3dsQjN4VnAtM1l0c0RVem1fWVZudi1HazNrcmNEVXlOUDZoWERiMl9rUzh4dWRQa3U3ZlZTRFNYRGtGUkZqNHNWX1NxOHZVZVJuanMxbmYweUtyQi1EVHFBTDdiT1ZZVTdxYzAzTUJ2X2NlQ1B3azNfaXlTMTVkNVNRQlE?oc=5",
-     "source": "France 24",
+     "title": "Civil status in Casamance: how exile created thousands of \"undocumented\" people in their own country",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWdXVUFRU2FfS0xUT1U2QUVQT2NuV1c5SkhHRVFQZGlibVQ0UW9IUk9QQ3FXMDdCQjJBa0kyWUE5dUdkTVljY3pjOEtvT2YzNjZrRWUtWHYySGd6TDFTYlV4QmdmcDhhZ29TcU9LX1FuMmZXUWhkM2ZXRjU0ekxUNEVHS25Vd1pSRjBFaWZHWnJBOVNzTVZjNVJYd1NsdW85X2tjbG5YM1lTajRsS19hMGt0V3NPaTBIM3lTZWxjYVJ0QktCTTNEQjlQSW1JYXBMc3RDMlZ1NWJ6aUlYc1JQYXlVUTBiSEE?oc=5",
+     "source": "Seneweb",
      "date": "2026-12-02"
     }
    ],
@@ -2987,28 +2934,28 @@
    "sides": [],
    "news": [
     {
-     "title": "Trump moves to end decades-old restrictions on Azerbaijan over its long conflict with Armenia",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTlrenNLOEJ3NG9LU1VxamtWVDJHVXpRb2gtdTN2di1Zc0g0Vm1wcTJvbUVnMS1hdTJsckRTemV0dmlSR1RTMkliVjFhNlotVE9qSmhPUmhMTDNMV0JCTl9MOEtYdXhLUXA1Nk9MRERUeHpYOEM4ZVV4TlVZWERsM0ExMFZzOHQ1b29lZzJXdW9aVzBFeV9pemg4WEZSd1hYbUcycU9SMW4xcDJjMy16b1pTb1ZuUktob0MyMUtYd293UQ?oc=5",
-     "source": "Los Angeles Times",
-     "date": "2026-12-02"
-    },
-    {
      "title": "Azerbaijan - Nagorno-Karabakh, Soviet Union, Heydar Aliyev",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMER4UkZ6RDNxMENad3kyRFBjeW5heWVPS2U4TTdabEJuak5qc21lY1pIUUZMeHA3QmFYeGl3czZGMlE2cGlETzhZRUdWSVNzRXdLc2FxOUJ5RU1tNFdaZjJGNUEyNzJHVloxcUx2Z09hOXNXOVd5ckRSdGJHemdsNEpndHkyZ0Y2aC0yWEd4MGcwRnM4SElwblBxdjcxUHFwTkxWaTRtNTN0SlVReGhwYVVRX1BvS3gtb1ZVR0VaZ3hXVTVoWWExU2FQXzU4OHB4bFl2cXNn?oc=5",
      "source": "Britannica",
      "date": "2026-12-01"
     },
     {
-     "title": "Trump signs declaration on the end of the Azerbaijan–Armenia conflict",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmNQYTNtUzdQcXJkVDRhZGlRbG92d0ZIWktXV2VxenJ4N0ZrLWpLdTZUTkJYSHBGX1VQVDIzTm9ObTNKMjNVcjlweWFlU1M5OHN4R0tPdEpHWjRsMkQ4b3BIVVF5MXBkOGhzQ3Ixd2VNd05iNmd2Xy1iLWVid0t5MUw2WGdrSUVOLV9xUDVkM2MxRzRZRUt2b2NZamdqQjRl?oc=5",
-     "source": "TodayPress.tv",
+     "title": "How Azerbaijan’s Foreign Policy Has Changed Since the Nagorno-Karabakh War",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON20xdmE2OXBmM0dJLVBlR1BlRWNlUmZxZEJHZ2Nab1c4dzlMbjg5cTZOd3o3Y2l4UTgtN2NYQjF6V2hsV2NRMmwtR2tIZ0xMWHhKVGhBMlBYckpmRUc3UXp2TWYxTG1RNlJHQl9maVNHdEpMbTFic2VzNHBtUDRFVWVtZ3hXaVNMZjJKQWZIaTluZ0RCRXFySWE2VXZVeGI1U2h4RHNBMnoxXzVfb2dyQUl5ZHk3aUk5cnBINU1mNUx3cVE2MGc?oc=5",
+     "source": "The National Interest",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Armenia - Independence, Caucasus, Soviet Union",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16bFBMZTIzZU1LdnlTNHB6OHp3SzBXR1hJV0JqSU50SWJ2ei0ydU43R24xTFJzTjBDSDRMMzF4OVBLWjdCc1JhZGtoa1pEVDU2RnF6SFJxM2ZzSG5rUkFOLUl6dw?oc=5",
+     "source": "Britannica",
      "date": "2026-12-01"
     },
     {
-     "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHh0RmZ3a2IyQWdyVE1XZlVRS3A2cVIxQzVCUzVEdS1MR2lHMDZ4ZjJNLVh6TG0zS1BGSldONFdCcjFJN0liMzVVcWpRNnkxampWRWJSQ2pHRU04R3o4dzFad3MxLWY1eVpXNnJZSXV4ZGVRZ2VCdXRlVWtadkJObExmTHI?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-02"
+     "title": "Guivami Rahimli: Azerbaijan's Voice in American Media - The John Batchelor Show",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdWJocnVucGpmYWpwRXFjSjcxeHN1OERoREtMU1VHVHVGbnVMYjFVc1BPQXZxX2hOX0VJWEVQbVk2dmZVSVlZQ0ppeFJkcko1OW5zMjc3a3hadXpHNXpkZW9VeUQ4bkdqSHRlUkI2RzYxUFpKdWxnT3JneGgyMU0zUUF2SlBkc3dzUzlpcVFZdGtGU1l6STRPeUNtT1RHQ2V3Z1lxR1F2MmFkaWJhejhxbWpHZ2gwZHNp?oc=5",
+     "source": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
+     "date": "2026-12-03"
     }
    ],
    "newsVia": "Google News"
@@ -3063,12 +3010,6 @@
      "date": "2026-12-02"
     },
     {
-     "title": "The conflict in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
-     "source": "The House of Commons Library",
-     "date": "2026-12-01"
-    },
-    {
      "title": "UK targets Kremlin’s attempts to weaponise space with new round of sanctions",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTEU1YURnaF9NVG9NTGJudERQb1Rvc2ZkZTdOZWxHbmI1ZlFCUTlCVktOM2JRUmpkcVVUQ0M0SF8yNDV5Z3RQdGVEMFJtR1dodWx1c3ZxSlBEdkhqVjJEU290cjlyRi1GbUJxeWgxb3ZBTVJicVBaTUZHWkJkbHo3R2dRTkNSY044TkNCbjNPQlBSZHNyTUFEU29EekpVMVpHVnRpeFdoUzgydlFzRzF3?oc=5",
      "source": "GOV.UK",
@@ -3079,6 +3020,12 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYUNsY2VoWXFONDdlOTdtWWphVTlieDZhVDRCRk14QTFmUlNhR3dQT1pIY1lxZ2ZPUUtTVlpzS2dRSG01VHVTTmt1aWplZ3VyNW9Nd0FtS1dVNkE?oc=5",
      "source": "BBC",
      "date": "2026-12-01"
+    },
+    {
+     "title": "Buckle up: escalation is inevitable. Russia’s war is spreading across Europe and beyond. Blame the Kremlin, not Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdHIwSklyakh0ZS01dFNxN212enFGMnM2RlUzZUFXQi1qaldIeS1ZSTR1bTdQTVhKMVIyRmg2Y2ROSlRXUmhSb2ZRV1R0cER3SHVLdUlGdFRLdzJWOU1XOUJ4aDJSYm45a0Z5Y1RDdHc3bkFpNjFzNVI0OEZ1TmZSVVotOFJlMXNHZjVQeUhNblhxemdaVWd6NWNXbFkxQVpPWjMtQ1NMbWlkZmtyVUdWNGFBUEREZjdPcDlpUUJTeHl3WjBDdk9oUTBNMkF4SHoyVnlWR3JfY1NrNHZuQmc?oc=5",
+     "source": "EUobserver",
+     "date": "2026-11-30"
     }
    ],
    "newsVia": "Google News"
@@ -3132,28 +3079,28 @@
    ],
    "news": [
     {
+     "title": "Thailand: Film sparks dialogue on protecting children",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFpvbUhhcFJmYTg3eDZ0dXRNYnp1LVdCTmJqQ0JHb3Y2cTdJUTdCUDk5Zm9rOF9EaUpLeGhmN0Rnem1qNlY1ektfTFYyUENMdlJUNURPWEF4dTI0NTloeDBWalpELS1RUm5jS2g5eEtJZ3BCMGszeDE0SlJQNTE1cWx4NzI2OEMxQjRybFMxMW4yU1cxdUtOS01EOUl1UGxBNnVmcnBrQTFEWEpwQ0ljREhB?oc=5",
+     "source": "ICRC",
+     "date": "2026-12-04"
+    },
+    {
      "title": "The Role of Gender in Peace and Conflict in Thailand, Cambodia, and Myanmar",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk01c19qX0dNb2k3cjRHQmJCd180ZlJIczhPRW5FaVdYTVpGODJIYWlnb1ZTZVo4SFRMUHdiNUNpTHlnN2hYeURLQWJwNnNLeTJ5enFFREJIeFQ3R0hjalZZcURWY2JwaXdlMjdSUGpNcjJrZjhxZm1udXMwV1RDWEJLaXB2Y0FYN2ZPVlFkT2N5U21Rc1prcXNHS0E?oc=5",
      "source": "Peace News Network",
      "date": "2026-12-02"
     },
     {
+     "title": "World War II 'Death Railway' station found in Thailand",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhINmwxU1VlUjZGMXhXWkh2MjRZb1ptbVNFdUxPRk4tRFBWTVZHVzllYXBUcElFcFN0RXhBdkVGaEg2SkgxSjNPUFZLejExSHBua1Bna0llZHZfU2E0YzVRRks3eHNqdy1UNG9PdDVZWFFQWS02Zk1fZk9SQTAxMldfZXMybUI5RVRTZGZR?oc=5",
+     "source": "DW.com",
+     "date": "2026-12-04"
+    },
+    {
      "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEkxQjBUWFpOVk91c0ZCaVZ3TmgwbDdIM1Y2VS14eEVDWkdPNG5iOU9VM2ZRTGtfb3ItdmRTMmxacWFTOVhNb1RtSWlha1ozNHRQbjE5VlhaWE9IaWdibGJzOWp1WkF0eTZPcE1iUkdYX0RTVmlqVGJmeHdQczZDOVI1dkhGRkR5cWhMU3Zkd1hac3BkRE1PT3NpelJ6NmxZWmRmckRRcTJ3ZndqenfSAbMBQVVfeXFMUFoyTnBCR2VOb2ZjbThILTQ1bkRQZDhtQnRLVDZWVkt0UDU0RVdQYTFfSGZJeFBDQTl6b3R1RmZIUjY2ZW1HOFFheGhzTlQ5dVVyRWYwU1BrYmJqOU5hbmpDVHl6aE9TUmczOUg5LVB6SHZaMWJkQ2w5VU9PSXhNejhKWXV5ekJtU3VFcEk4VVJqNmE4UTh5b0R6S3hSVGMwbUdQQTZUWEVOaGdoeWM5bWR0Rjg?oc=5",
      "source": "Al Jazeera",
      "date": "2026-12-02"
-    },
-    {
-     "title": "On Our Radar",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTTkyVGppeko1WEFvMmEzamUxWU9rVzBaOEh6MklzRUhjRUVaWkJidHEweHFXTDcyT2dERWt4ZDV6bG9hSVdvVWtrTXpLcVRqZjhBVUVNZ2hqdkct?oc=5",
-     "source": "International Crisis Group",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Arsenic in the water: Thailand presses Myanmar over mining pollution",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGtxUEFnb0luRTIxQWdKN2wxZi1GU2RfMGY0ZElZZ0JvZWRrWE1BNzMtQ0tKR21LQVVXRXpwNV9TSlphTkFvZEwyT2U2dE5LT3hvYnVFeFRPNmZVT21xb2gtTnpGbktiZDhrVmZnNnEyT0VFVlczNXZHcHpwZGUySWtyZ1NkUVJUNmU2NzdTMkI3eTJ1czg5eDN4WUxfNFZSM0p3VnJjRXpqc3M1N1FLcXctaFo?oc=5",
-     "source": "France 24",
-     "date": "2026-11-27"
     }
    ],
    "newsVia": "Google News"
@@ -3201,7 +3148,7 @@
      "title": "Paraguay - Politics, Economy, Society",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hTzNVdXRDUVc2LUFCdEFLVWNMUGdxSlNDdS01OFRlcm9jd2lOemZwZVFWQW5qTkd5c2hzXzhWU21LSjRHdngtU0VZLW0takxEVnBLM0VXRXJhX0x5NmNNQWhLdG9xay02WEdmUFNmdUJDUy05QlR2aERB?oc=5",
      "source": "Britannica",
-     "date": "2026-11-30"
+     "date": "2026-12-02"
     }
    ],
    "newsVia": "Google News"
@@ -3257,15 +3204,15 @@
    ],
    "news": [
     {
-     "title": "Russian Cargo Ship Feared Sunk Off Egypt’s Coast After Suspected Armed Attack",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVBrZHA2dlpZNVFLbHFVNTlXRlVtaWN3bENlUGtPUE1LXzJSWWxub2F4NGRGb1V4alRzNFVnaXlFYmwtVXhUVmxzeUlKMDFCMlowckNDX21IV29veHEzVl9MQjhQOG9UU3dnR19XWUhnNE5YdmJacWtuOWt4MDRUaHZ2em9fcmYycHlZNzRSdU1tUWJZTEt6cTRLT3Jva19kREZpdzhNdEloQQ?oc=5",
-     "source": "Politics Today",
-     "date": "2026-12-01"
-    },
-    {
      "title": "Sanctioned Russian ro-ro believed sunk in attack off Egypt’s coast",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFF5YngxRDZWQnpfbEY1Rm1XZXpRU1VEZ3ZtR0hnc01yeGZtcllkTnFWa1l0S2FVbU44Y0N6SDNkUmp3bWZYWXpEeF8zZV9INWZlV19JajA0N0g3VnhCQ1VaaTJzellkYVRHYlJNUG02S1pNZDFtSUZhbnEyYUdyNV94QnAzQzQ1VENEMnNmSzNlNW5YMlgweGFuYy1wcDlOWjFGS1FuT0dZTzUtRzh2QjFiZmg1SkV4?oc=5",
      "source": "TradeWinds News",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Russian Cargo Ship Feared Sunk Off Egypt’s Coast After Suspected Armed Attack",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVBrZHA2dlpZNVFLbHFVNTlXRlVtaWN3bENlUGtPUE1LXzJSWWxub2F4NGRGb1V4alRzNFVnaXlFYmwtVXhUVmxzeUlKMDFCMlowckNDX21IV29veHEzVl9MQjhQOG9UU3dnR19XWUhnNE5YdmJacWtuOWt4MDRUaHZ2em9fcmYycHlZNzRSdU1tUWJZTEt6cTRLT3Jva19kREZpdzhNdEloQQ?oc=5",
+     "source": "Politics Today",
      "date": "2026-12-01"
     },
     {
@@ -3335,16 +3282,16 @@
      "date": "2026-12-01"
     },
     {
-     "title": "Bukele lets slip the robot dogs of war against Haitian gangs",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1Nb1VLVWUyNjkxRzFDemZWdFZOOFNIb1VxQWxrMUFsaXczQ0Y3VnVjSUhnN0VkMlBzb2V6MnpVMlJDOExDQ2lORV9aSzFNRm14dXg0cDFXZmw4SE9tN0JaWDhYZFA1NVdqMWJpY2V6VnE3QXZoTmhSbElTNXlGcWxGSWxWVTlDOFpmQXZlQ3pTMFNLVWZ0d2tCUTJFRnhKYmo4LVUzYlpYQQ?oc=5",
-     "source": "The Times",
-     "date": "2026-12-03"
+     "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
+     "source": "Reuters",
+     "date": "2026-11-28"
     },
     {
-     "title": "Opinion | Bukele Has Outgrown El Salvador",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQThPUDhtdTl1dWlQeGdoSnpMY25fUDJXdURrb3VlU1ZDSy1LUEJXdjN3OE5PSDQtZjRjZjBGSUxINGthc1k1X0NwYjBNbmdfOURUMkRLcy1IVFVDeTFfVzFJcjlnTHN4RHh6SWE0LUhmaWppdHJYZmdMZjZKT0hCY2NfQzE?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-02"
+     "title": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEM5VEdaOVBTeGk1enJpUXkwRkZvcnpCRENOTGhUVkxHSTcwSDBCb3ViSDlEY3d6UHhCZV9FN0Jwd0YxU2NWRDM2dVlKV2NvZXZIRTdyTXFlTUhldU1VNC16bDhaMUhKSzFYeWdLalYyZzFEVWpSZUd1MnBrS1B3Vnl4TXdkbXVtOHZvYlhnSUs4aldvX3ZGRnRuX21IZjRHcE1kZkFKeVNRMUlvYTdhbDlYZ0NhbzNOcmJ5NjhrU01lTHpXbU5adUN3WDZCOVo4Rmc?oc=5",
+     "source": "Los Angeles Times",
+     "date": "2026-12-04"
     }
    ],
    "newsVia": "Google News"
@@ -3389,28 +3336,28 @@
    "sides": [],
    "news": [
     {
-     "title": "UN Report on Attacks on Aid Workers During Sri Lanka War",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdE12ZXBPd2N2NlhxTkd2aHlUMXdodFpucWlqYnVkcFB1S0lUYnFOSW9fYnVmNy0tcmlTTk5XenlGS0lxNi1pOUtHM3hYNEdBYWRySzZkUnNnWlB1RFhlN3IwYll3ZWl6YlJoZWVXNkp1THlHcU1SblhENVhjeGVpVkRWcThCRFl3TW5CSmQyY2RtZ1FvS3M2RVNpdFFfc0ptYTV0aWhHeFJqc1lISHUyR0p2NFBlMW5PNWo2aQ?oc=5",
-     "source": "Genocide Watch",
-     "date": "2026-11-27"
+     "title": "Iran war plunges Sri Lanka tea industry into crisis",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOV9tdU1Cc2xZTXNVbUtrTGtDSjdDdUxXUHFiQUlWcE9ZLUJycG1FZEtkX2dxYzJrc2JTM1RucnQwdjFRUVlpdmVaRWUyZi1EaXR4ZGdld2FTV2R5cXlmc0lfUkpYLXlHS0hBUnBoM0QwS2FRWks3UEVjVWlYOTVTcmpFVnAzc2l0NnZPTQ?oc=5",
+     "source": "DW.com",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sexual violence in conflict is underreported – prevalence rates double under our surveys",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnV3LXNzUEtYLUpMQndzZ2c4ejJNOU84S0ZyRjAzWnBSNlJYbU1DMkx5SHBKem1TOFMtaFR0c2tiTjE5VExkRFBodXJIeHM0Ullld1gxbVdQdzVJQm1ZaXE2YTZkVEEwOHhqdHIzXzloc1EyVUlQcWJPQV8xSkllVVYtR1NNa0lXcnFkaGdUb1JxeXRidHJ6T0dQS3YxME5GbHRNOER3VmRvNk1wNmQtNm9Gb1pWUFNpQVIxckdn?oc=5",
-     "source": "The Conversation",
-     "date": "2026-11-30"
+     "title": "Lebanon: UN Human Rights report charges war crimes and crimes against humanity in Israel’s conflict with Hezbollah",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2Z6eDhEU25nZU1GSk1yNEdUejB1QllJSG1lY0N3RXgzU2YxcDZ0d2Z4ck5WR2RMeGxWd3dZY2g4TVhvZ0Jfc0xsT05KSWtGcmExWGUzbW1mM3AxZXByNUpUTGhZVWpTRDUzWXllMW14VGgtSXlxXzRtb2hlOWpkcnZ2STg4bTY1T2RWY2Y1Z1o4QUcwQjRMMmFDRjEwV2JiYS1HOXdadzNydkR2eTBUWGU4VkZPakU?oc=5",
+     "source": "ohchr",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Sri Lanka - Reconstruction, Economy, Tourism",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NMllYenY2VE5ORm0yWFc2RFVvaHZZenR6TUU5VFFmWFlpNEsxMHFZQjI1bG5QaUJ2N0kxbk5vSGoxMWRnbjR2X1RnVzR5RWxHUVQ4UVVZV05KakVjNzBwRTNWbW9FYURM?oc=5",
+     "source": "Britannica",
+     "date": "2026-12-02"
     },
     {
      "title": "AI image of damaged Buddha statues spreads after brawl involving Sri Lanka monks",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QeHNhYllMUi1WWWNjendXMFl4cm9Od2Z3S3hCSE5uOUpIb1JFYnVXM1FIRUVkblNSZ0M3bmJMNTVqYWpZT19BYnZFRVBfYkxBa1ZsaUdJM3I?oc=5",
      "source": "AFP Fact Check",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Sri Lanka’s Major Projects Keep Missing Deadlines",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbW1BdXFvV0hMNmNmMkVZQzFhenE5N0pJYWpnSkNfTVE4anRubEZGUzQzMnQ3STNQMFR3OVVyeGlqSWZkTW5zc2RXNGtpWVRmRVNGQW9KUV9PSzRtVjNFaUxmcFM5aUROZ1lmX2NKdWU4VUFWbTUzWXpTeEpyUGtSUEZuOFBtenJY?oc=5",
-     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-     "date": "2026-11-30"
     }
    ],
    "newsVia": "Google News"
