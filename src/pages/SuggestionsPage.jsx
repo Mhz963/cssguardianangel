@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import '../styles/suggestions.css'
 import VoiceInputButton from '../components/VoiceInputButton.jsx'
 import { appendSpoken } from '../utils/voiceInput.js'
@@ -309,6 +309,10 @@ const VIEWS = [
 
 export default function SuggestionsPage({ authUser }) {
   const isAdmin = isSuperAdminEmail(authUser?.email)
+  const navigate = useNavigate()
+  const location = useLocation()
+  // Go back to the page the visitor came from; opened directly (no history in the app), go home.
+  const close = () => (location.key !== 'default' ? navigate(-1) : navigate('/'))
   const [params] = useSearchParams()
   const focusId = params.get('id')
   const [items, setItems] = useState(null)
@@ -394,6 +398,12 @@ export default function SuggestionsPage({ authUser }) {
   return (
     <main className="page-main ga-sg-page" id="main-content">
       <section className="ga-sg-hero">
+        <div className="container ga-sg-hero-bar">
+          <button type="button" className="ga-sg-back" onClick={close}>
+            <Icon d="M15 18l-6-6 6-6" size={18} />
+            Back
+          </button>
+        </div>
         <div className="container ga-sg-hero-inner">
           <span className="ga-sg-hero-icon"><Icon d={BULB} size={34} /></span>
           <p className="ga-sg-kicker">Suggestion Box</p>

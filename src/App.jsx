@@ -770,6 +770,21 @@ function HomePage() {
       </section>
 
       <main id="main-content">
+        <section className="home-section container ga-sg-invite-section" id="suggestions">
+          <Link className="ga-sg-invite reveal-on-scroll" to="/suggestions">
+            <span className="ga-sg-invite-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" />
+              </svg>
+            </span>
+            <div className="ga-sg-invite-text">
+              <strong>Got an idea to make Guardian Angel better?</strong>
+              <span>Drop it in the Suggestion Box and vote for the ideas you want most.</span>
+            </div>
+            <span className="btn btn-primary">Suggest an idea</span>
+          </Link>
+        </section>
+
         <section className="home-section container home-guide">
           <VideoGuide
             id="welcome-guide"
@@ -902,21 +917,6 @@ function HomePage() {
               </a>
             </div>
           </div>
-        </section>
-
-        <section className="home-section container" id="suggestions">
-          <Link className="ga-sg-invite reveal-on-scroll" to="/suggestions">
-            <span className="ga-sg-invite-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" />
-              </svg>
-            </span>
-            <div>
-              <strong>Got an idea to make Guardian Angel better?</strong>
-              <span>Drop it in the Suggestion Box and vote for the ideas you want most.</span>
-            </div>
-            <span className="btn btn-primary">Suggest an idea</span>
-          </Link>
         </section>
 
         <section className="home-section container home-faq" id="css-faq">
@@ -1175,6 +1175,19 @@ function BackToTopButton() {
     >
       ↑
     </button>
+  )
+}
+
+function SuggestionTab() {
+  const { pathname } = useLocation()
+  if (pathname.startsWith('/suggestions') || pathname.startsWith('/admin') || pathname.startsWith('/p/')) return null
+  return (
+    <Link className="ga-sg-tab-float" to="/suggestions" aria-label="Suggestion Box: share an idea">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" />
+      </svg>
+      <span>Suggest</span>
+    </Link>
   )
 }
 
@@ -1797,6 +1810,7 @@ function App() {
         <Suspense fallback={null}>
           <StickyNotesWidget authUser={authUser} />
         </Suspense>
+        <SuggestionTab />
         <BackToTopButton />
         <PlannerReminderPopup popup={plannerReminderPopup} onDismiss={dismissPlannerReminderPopup} />
         <PdfAppExperienceHost />

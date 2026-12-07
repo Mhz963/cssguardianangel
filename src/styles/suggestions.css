@@ -24,6 +24,41 @@
   background: linear-gradient(90deg, transparent, rgb(242 213 107 / 70%), transparent);
 }
 
+.ga-sg-hero-bar {
+  position: absolute;
+  inset: 1rem 0 auto;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+}
+
+.ga-sg-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid rgb(255 255 255 / 18%);
+  background: rgb(255 255 255 / 8%);
+  color: #f8faff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.ga-sg-back {
+  padding: 0.45rem 0.9rem 0.45rem 0.6rem;
+  border-radius: 999px;
+}
+
+.ga-sg-back:hover,
+.ga-sg-back:focus-visible {
+  background: rgb(242 213 107 / 18%);
+  border-color: #f2d56b;
+  color: #f2d56b;
+}
+
 .ga-sg-hero-inner {
   position: relative;
   text-align: center;
@@ -729,7 +764,7 @@
 
 @media (max-width: 560px) {
   .ga-sg-hero {
-    padding: 2.4rem 0 2rem;
+    padding: 4rem 0 2rem;
   }
 
   .ga-sg-stats {
