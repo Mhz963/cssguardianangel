@@ -46,5 +46,5 @@ const urls = pages
   .join('\n')
 
 writeFileSync(join('public', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`)
-writeFileSync(join('public', 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /profile\nDisallow: /api/\n\nSitemap: ${origin}/sitemap.xml\n`)
+writeFileSync(join('public', 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /profile\nDisallow: /notifications\nDisallow: /api/\n\nSitemap: ${origin}/sitemap.xml\n`)
 console.log(`[seo] sitemap.xml (${pages.length} URLs) and robots.txt for ${origin}`)

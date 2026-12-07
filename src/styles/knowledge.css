@@ -1317,6 +1317,7 @@
 .kh-share-x { background: #111; border: 1px solid #444; }
 .kh-share-linkedin { background: #0a66c2; }
 .kh-share-telegram { background: #229ed9; }
+.kh-share-email { background: #5f6b7a; }
 
 .kh-share-native,
 .kh-share-copy {
@@ -1882,5 +1883,44 @@
   .kh-hadith:not(.kh-hadith-sm),
   .kh-hadith:not(.kh-hadith-sm) blockquote {
     animation: none;
+  }
+}
+
+/* After a download: invite the reader to pass it on */
+.kh-share-box-nudge {
+  border-color: var(--kh-gold) !important;
+  box-shadow: 0 0 0 3px rgb(242 213 107 / 22%);
+  animation: kh-nudge 0.5s ease;
+}
+
+@keyframes kh-nudge {
+  from { transform: translateY(6px); opacity: 0.6; }
+  to { transform: none; opacity: 1; }
+}
+
+.kh-author-card .ga-follow-btn {
+  margin: 0.4rem 0 0.6rem;
+}
+
+.kh-toolbar .ga-follow-btn {
+  white-space: nowrap;
+}
+
+.kh-search-row {
+  min-width: 0;
+}
+
+.kh-follow-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 720px) {
+  .kh-search-row {
+    grid-column: 1 / -1;
   }
 }

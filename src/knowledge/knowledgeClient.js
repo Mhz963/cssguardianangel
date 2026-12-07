@@ -507,5 +507,13 @@ export function socialLinks(item, url) {
     { id: 'x', label: 'X', href: `https://twitter.com/intent/tweet?text=${t}&url=${u}` },
     { id: 'linkedin', label: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}` },
     { id: 'telegram', label: 'Telegram', href: `https://t.me/share/url?url=${u}&text=${t}` },
+    {
+      id: 'email',
+      label: 'Email',
+      href: `mailto:?subject=${t}&body=${encodeURIComponent(`I found this free CSS resource on Guardian Angel and thought it could help you:
+
+${item.title}
+${url}`)}`,
+    },
   ]
 }

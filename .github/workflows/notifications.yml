@@ -1,0 +1,39 @@
+name: Notifications
+
+# Vercel Hobby only runs cron jobs once a day, so GitHub runs the schedule and calls the site.
+#   every 15 min: look for new YouTube videos, then send pop-ups for anything new (new documents too)
+#   daily 9 am PKT: weekly email digest for the users who are due one (each user gets it at most once a week)
+# Needs the repository secret CRON_SECRET, the same value as CRON_SECRET in Vercel.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'tick, dispatch or digest'
+        required: true
+        default: tick
+
+permissions: {}
+
+concurrency:
+  group: notifications-${{ github.event.schedule || github.event.inputs.action }}
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the site
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://www.cssguardianangel.com' }}
+          ACTION: ${{ github.event.inputs.action || (github.event.schedule == '0 4 * * *' && 'digest' || 'tick') }}
+        run: |
+          if [ -z "$CRON_SECRET" ]; then echo "CRON_SECRET is not set; skipping."; exit 0; fi
+          curl --fail-with-body -sS --max-time 60 \
+            -H "Authorization: Bearer $CRON_SECRET" \
+            "$SITE_URL/api/notifications?action=$ACTION"
+          echo

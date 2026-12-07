@@ -1,5 +1,6 @@
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom'
 import '../styles/english.css'
+import { EnglishLabAppBanner, EnglishLabAppCard } from '../components/EnglishLabAppPromo.jsx'
 import { useEnglishProgress, streakFrom, MASTERED_BOX } from '../english/englishStore.js'
 import {
   CorrectionModule,
@@ -221,6 +222,7 @@ export default function GuardianEnglishPage({ authUser }) {
   return (
     <main className="page-main ge-page" id="main-content">
       <section className="container">
+        <EnglishLabAppBanner />
         <div className="section-title">
           <p>{current ? 'Guardian English Lab' : 'Guardian Angel Resources'}</p>
           <h2>{current ? current.title : 'Guardian English Lab'}</h2>
@@ -255,6 +257,7 @@ export default function GuardianEnglishPage({ authUser }) {
                 Your browser cannot play this video.
               </video>
             </section>
+            <EnglishLabAppCard />
             <EnglishHub store={store} />
           </>
         )}

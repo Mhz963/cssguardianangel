@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icon from './Icon.jsx'
+import { appCan, postToApp } from '../utils/nativeApp.js'
 import {
   KIND_LABEL,
   badgesFor,
@@ -116,7 +117,17 @@ export function ShareBar({ item, onShared }) {
   const [copied, setCopied] = useState(false)
   const url = shareUrl(item)
   const links = socialLinks(item, url)
+  // The Android app opens its own share sheet (WhatsApp, Gmail, Messenger and every other installed app).
+  const appShare = appCan('share')
+  const canShare = appShare || (typeof navigator !== 'undefined' && Boolean(navigator.share))
   const nativeShare = async () => {
+    if (appShare) {
+      if (postToApp({ type: 'ga_share', title: item.title, text: `${item.title}: free on Guardian Angel`, url })) {
+        bump(item.id, 'share')
+        onShared?.()
+      }
+      return
+    }
     try {
       await navigator.share({ title: item.title, text: `${item.title} on Guardian Angel`, url })
       bump(item.id, 'share')
@@ -138,7 +149,7 @@ export function ShareBar({ item, onShared }) {
   }
   return (
     <div className="kh-sharebar">
-      {typeof navigator !== 'undefined' && navigator.share ? (
+      {canShare ? (
         <button type="button" className="kh-share-btn kh-share-native" onClick={nativeShare}>Share</button>
       ) : null}
       {links.map((l) => (
@@ -146,7 +157,7 @@ export function ShareBar({ item, onShared }) {
           key={l.id}
           className={`kh-share-btn kh-share-${l.id}`}
           href={l.href}
-          target="_blank"
+          target={l.id === 'email' ? undefined : '_blank'}
           rel="noreferrer"
           onClick={() => {
             bump(item.id, 'share')

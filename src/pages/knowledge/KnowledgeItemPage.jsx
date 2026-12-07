@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import '../../styles/knowledge.css'
 import Icon from '../../knowledge/Icon.jsx'
 import { Badges, ContributorChip, ItemCard, Meta, Preview, ShareBar } from '../../knowledge/KnowledgeParts.jsx'
+import { FollowContributorButton } from '../../notifications/FollowButtons.jsx'
 import { bump, deleteItem, fetchItem, fetchMyLikes, reportItem, setLike, subjectLabel } from '../../knowledge/knowledgeClient.js'
 
 const REASONS = [
@@ -14,6 +15,7 @@ const REASONS = [
 ]
 
 export default function KnowledgeItemPage({ authUser }) {
+  const [afterDownload, setAfterDownload] = useState(false)
   const { id } = useParams()
   const navigate = useNavigate()
   const [data, setData] = useState(null)
@@ -140,11 +142,17 @@ export default function KnowledgeItemPage({ authUser }) {
                 <Icon name="heart" size={18} filled={liked} className="kh-heart" /> {liked ? 'Liked' : 'Like'} {'·'} {item.like_count || 0}
               </button>
               {item.fileUrl ? (
-                <a className="btn btn-primary" href={item.fileUrl} download={item.file_name || true} target="_blank" rel="noreferrer" onClick={() => bump(item.id, 'download')}>
+                <a className="btn btn-primary" href={item.fileUrl} download={item.file_name || true} target="_blank" rel="noreferrer" onClick={() => {
+                  bump(item.id, 'download')
+                  setAfterDownload(true)
+                }}>
                   <Icon name="download" size={18} /> Download
                 </a>
               ) : (
-                <a className="btn btn-primary" href={item.external_url} target="_blank" rel="noreferrer" onClick={() => bump(item.id, 'download')}>
+                <a className="btn btn-primary" href={item.external_url} target="_blank" rel="noreferrer" onClick={() => {
+                  bump(item.id, 'download')
+                  setAfterDownload(true)
+                }}>
                   Open link <Icon name="external" size={16} />
                 </a>
               )}
@@ -153,8 +161,8 @@ export default function KnowledgeItemPage({ authUser }) {
               </span>
             </div>
 
-            <div className="kh-share-box">
-              <h2>Share it with your study circle</h2>
+            <div className={`kh-share-box ${afterDownload ? 'kh-share-box-nudge' : ''}`}>
+              <h2>{afterDownload ? 'Found it useful? Share it with your study group' : 'Share it with your study circle'}</h2>
               <ShareBar item={item} />
             </div>
 
@@ -189,6 +197,7 @@ export default function KnowledgeItemPage({ authUser }) {
               <p className="kh-kicker">Shared by</p>
               <ContributorChip contributor={item.contributor} />
               <Badges contributor={item.contributor} stats={{}} limit={3} />
+              <FollowContributorButton authUser={authUser} contributorId={item.user_id} name={item.contributor?.display_name} />
               <Link className="btn btn-secondary kh-author-more" to={`/knowledge-hub/contributor/${item.user_id}`}>See all their contributions</Link>
             </div>
             <div className="kh-give-card">

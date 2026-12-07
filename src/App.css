@@ -9674,3 +9674,25 @@ main:focus {
     display: none;
   }
 }
+
+/* Second Google Play app (CSS English Lab) in the footer and the home call to action */
+.footer-store-label {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgb(255 255 255 / 78%);
+}
+
+.home-cta-english-app {
+  align-self: center;
+  font-weight: 650;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgb(242 213 107 / 70%);
+  text-underline-offset: 4px;
+}
+
+.home-cta-english-app:hover {
+  text-decoration-color: currentColor;
+}

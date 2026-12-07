@@ -4,6 +4,9 @@
   "installCommand": "ONNXRUNTIME_NODE_INSTALL=skip npm ci && node scripts/vercel-prepare.mjs",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/notifications.js": { "maxDuration": 60 }
+  },
   "git": {
     "deploymentEnabled": {
       "dependabot/**": false
@@ -26,7 +29,7 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
         { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" }
       ]
     },

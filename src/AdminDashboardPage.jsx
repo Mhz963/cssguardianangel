@@ -217,16 +217,7 @@ function AdminDashboardPage({ authUser }) {
 
       {summary ? (
         <section className="admin-summary-grid" aria-label="Business summary">
-          <article className="admin-stat-card">
-            <p>Total revenue</p>
-            <strong>{summary.totalEarnedLabel}</strong>
-            <span>Source: {summary.revenueSource}</span>
-          </article>
-          <article className="admin-stat-card">
-            <p>Total orders</p>
-            <strong>{summary.totalOrders}</strong>
-            <span>Paid invoices / orders</span>
-          </article>
+          {/* Total revenue and total orders are hidden while Guardian Angel is free. */}
           <article className="admin-stat-card">
             <p>Active subscribers</p>
             <strong>{summary.activeSubscribers}</strong>

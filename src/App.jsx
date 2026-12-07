@@ -26,7 +26,7 @@ import { usePlannerReminderBootstrap, usePlannerReminderPopup } from './plannerR
 import { detectPasswordRecoveryFromUrl, isPasswordRecoveryPending, markPasswordRecovery } from './utils/authRecovery.js'
 import { PdfAppExperienceHost } from './PdfAppExperience.jsx'
 import { isSuperAdminEmail } from './utils/adminClient.js'
-import { SITE_URL, YOUTUBE_PAGE_URL } from './siteConfig.js'
+import { ENGLISH_LAB_APP_URL, GOOGLE_PLAY_APP_URL, SITE_URL, YOUTUBE_PAGE_URL } from './siteConfig.js'
 import { DEFAULT_SEO, resolveRouteSeo, routeJsonLd } from './seo/routeSeo.js'
 
 // Route pages load on demand so the home page ships only what it needs.
@@ -50,6 +50,8 @@ const CssSyllabusPage = lazy(() => import('./pages/CssSyllabusPage.jsx'))
 const SubjectDetailPage = lazy(() => import('./pages/SubjectDetailPage.jsx'))
 const StickyNotesWidget = lazy(() => import('./components/StickyNotesWidget.jsx'))
 const ProfilePage = lazy(() => import('./ProfilePage.jsx'))
+const NotificationBell = lazy(() => import('./notifications/NotificationBell.jsx'))
+const NotificationSettingsPage = lazy(() => import('./pages/NotificationSettingsPage.jsx'))
 const AdminDashboardPage = lazy(() => import('./AdminDashboardPage.jsx'))
 const GuardianPortfolioPage = lazy(() => import('./GuardianPortfolioPage.jsx'))
 const GuardianPortfolioPublicPage = lazy(() => import('./GuardianPortfolioPublicPage.jsx'))
@@ -62,7 +64,6 @@ const KnowledgeSharePage = lazy(() => import('./pages/knowledge/KnowledgeSharePa
 const KnowledgeItemPage = lazy(() => import('./pages/knowledge/KnowledgeItemPage.jsx'))
 const KnowledgeContributorPage = lazy(() => import('./pages/knowledge/KnowledgeContributorPage.jsx'))
 
-const GOOGLE_PLAY_APP_URL = 'https://play.google.com/store/apps/details?id=com.cssguardianangel.app'
 const FACEBOOK_PAGE_URL = 'https://www.facebook.com/profile.php?id=61572039072912'
 const INSTAGRAM_PAGE_URL = 'https://www.instagram.com/cssguardianangel/'
 const LINKEDIN_PAGE_URL = 'https://www.linkedin.com/company/135217403/'
@@ -383,6 +384,7 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
     pathname === '/dashboard' ||
     pathname === '/guardian-study-planner' ||
     pathname === '/profile' ||
+    pathname === '/notifications' ||
     pathname === '/admin'
   const isSuperAdmin = isSuperAdminEmail(authUser?.email)
   const isResourceRoute = (pathname) =>
@@ -579,6 +581,13 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
                   >
                     Dashboard
                   </NavLink>
+                  <NavLink
+                    to="/notifications"
+                    className={({ isActive }) => `nav-sub-link ${isActive ? 'nav-active' : ''}`}
+                    onClick={closeMobileMenu}
+                  >
+                    Notifications
+                  </NavLink>
                   {isSuperAdmin ? (
                     <NavLink
                       to="/admin"
@@ -641,6 +650,11 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
             </button>
           </div>
         </nav>
+        {authUser ? (
+          <Suspense fallback={null}>
+            <NotificationBell authUser={authUser} />
+          </Suspense>
+        ) : null}
       </div>
     </header>
   )
@@ -870,6 +884,14 @@ function HomePage() {
               >
                 <img src="/google-play-badge.png" alt="" width="180" height="70" loading="lazy" />
               </a>
+              <a
+                className="home-cta-english-app"
+                href={ENGLISH_LAB_APP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                New: CSS English Lab app <span aria-hidden="true">→</span>
+              </a>
             </div>
           </div>
         </section>
@@ -1001,7 +1023,8 @@ function Footer() {
         </div>
 
         <div className="footer-store">
-          <h4 className="footer-store-heading">Mobile app</h4>
+          <h4 className="footer-store-heading">Mobile apps</h4>
+          <span className="footer-store-label">CSS Guardian Angel</span>
           <a
             className="footer-google-play-link"
             href={GOOGLE_PLAY_APP_URL}
@@ -1016,6 +1039,16 @@ function Footer() {
               decoding="async"
               loading="lazy"
             />
+          </a>
+          <span className="footer-store-label">CSS English Lab</span>
+          <a
+            className="footer-google-play-link"
+            href={ENGLISH_LAB_APP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Get CSS English Lab on Google Play"
+          >
+            <img className="footer-google-play-img" src="/google-play-badge.png" alt="" decoding="async" loading="lazy" />
           </a>
         </div>
       </div>
@@ -1175,7 +1208,7 @@ function LegacyGlobalAffairsRedirect() {
 const KNOWN_ROUTES = new Set([
   '/', '/pakistan-affairs', '/global-affairs', '/css-syllabus', '/css-rules', '/css-past-papers', '/css-study-material',
   '/source-vault', '/css-past-papers/topic-wise', '/guardian-test-centre', '/key-documents', '/constitution-of-pakistan', '/guardian-news-desk', '/about-guardian-angel', '/privacy-policy', '/terms', '/delete-account', '/blogs', '/blog', '/signin',
-  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/admin',
+  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/notifications', '/admin',
 ])
 const KNOWN_ROUTE_PREFIXES = ['/blogs/', '/blog/', '/css-syllabus/', '/p/', '/guardian-english', '/knowledge-hub']
 
@@ -1698,6 +1731,16 @@ function App() {
                 <ProfilePage authUser={authUser} />
               ) : (
                 <Navigate to="/signin" replace state={{ from: '/profile' }} />
+              )
+            }
+          />
+          <Route
+            path="/notifications"
+            element={
+              !isAuthReady ? null : authUser ? (
+                <NotificationSettingsPage authUser={authUser} />
+              ) : (
+                <Navigate to="/signin" replace state={{ from: '/notifications' }} />
               )
             }
           />

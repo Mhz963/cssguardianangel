@@ -1,6 +1,8 @@
 import { formatNewsTimestamp } from '../utils/formatNewsTimestamp.js'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { supabase } from '../utils/supabaseClient.js'
+import VoiceInputButton from './VoiceInputButton.jsx'
+import { appendSpoken, voiceSupport } from '../utils/voiceInput.js'
 
 function getStickyNoteTitle(note) {
   if (note?.title?.trim()) return note.title.trim()
@@ -286,13 +288,16 @@ export default function StickyNotesWidget({ authUser }) {
                   placeholder="Title"
                   maxLength={120}
                 />
-                <textarea
-                  className="sticky-notes-body-input"
-                  value={draftBody}
-                  onChange={(event) => setDraftBody(event.target.value)}
-                  placeholder="Write your note…"
-                  rows={4}
-                />
+                <div className="ga-voice-field">
+                  <textarea
+                    className="sticky-notes-body-input"
+                    value={draftBody}
+                    onChange={(event) => setDraftBody(event.target.value)}
+                    placeholder={voiceSupport() === 'none' ? 'Write your note…' : 'Write your note, or tap the mic and speak…'}
+                    rows={4}
+                  />
+                  <VoiceInputButton compact label="Speak your note" onText={(text) => setDraftBody((current) => appendSpoken(current, text))} />
+                </div>
                 <div className="sticky-notes-actions">
                   <button className="btn btn-secondary" type="button" onClick={resetCompose}>
                     Cancel

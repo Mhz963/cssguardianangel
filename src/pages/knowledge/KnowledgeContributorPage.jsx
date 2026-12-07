@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import '../../styles/knowledge.css'
 import Icon from '../../knowledge/Icon.jsx'
 import { Avatar, Badges, ItemCard } from '../../knowledge/KnowledgeParts.jsx'
+import { FollowContributorButton } from '../../notifications/FollowButtons.jsx'
 import { STATUSES, fetchContributor, subjectLabel } from '../../knowledge/knowledgeClient.js'
 
 export default function KnowledgeContributorPage({ authUser }) {
@@ -73,6 +74,7 @@ export default function KnowledgeContributorPage({ authUser }) {
             </p>
             <Badges contributor={c} stats={stats} limit={5} />
             <div className="kh-profile-actions">
+              {isMe ? null : <FollowContributorButton authUser={authUser} contributorId={userId} name={c.display_name} />}
               {portfolioSlug ? (
                 <Link className="btn btn-secondary" to={`/p/${portfolioSlug}`}>View portfolio</Link>
               ) : isMe ? (

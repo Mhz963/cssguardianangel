@@ -4,6 +4,8 @@ import { handlePdfAction } from '../pdfNativeBridge.js'
 import { useEffect, useRef, useState } from 'react'
 import { supabase } from '../utils/supabaseClient.js'
 import { MS_PER_DAY } from '../siteConfig.js'
+import VoiceInputButton from '../components/VoiceInputButton.jsx'
+import { appendSpoken } from '../utils/voiceInput.js'
 
 const DEFAULT_PLANNER_FORM = {
   examDate: '',
@@ -3860,22 +3862,36 @@ export default function GuardianStudyPlannerPage({ authUser }) {
 
                   <label>
                     Question Prompt
-                    <textarea
-                      value={aiExamDraft.question}
-                      onChange={(event) => handleAiExamDraftChange('question', event.target.value)}
-                      rows={4}
-                      placeholder="Paste the exact CSS question here."
-                    />
+                    <span className="ga-voice-field">
+                      <textarea
+                        value={aiExamDraft.question}
+                        onChange={(event) => handleAiExamDraftChange('question', event.target.value)}
+                        rows={4}
+                        placeholder="Paste the exact CSS question here."
+                      />
+                      <VoiceInputButton
+                        compact
+                        label="Speak the question"
+                        onText={(text) => setAiExamDraft((current) => ({ ...current, question: appendSpoken(current.question, text) }))}
+                      />
+                    </span>
                   </label>
 
                   <label>
                     Your Answer Draft
-                    <textarea
-                      value={aiExamDraft.answer}
-                      onChange={(event) => handleAiExamDraftChange('answer', event.target.value)}
-                      rows={12}
-                      placeholder="Write or paste your answer here."
-                    />
+                    <span className="ga-voice-field">
+                      <textarea
+                        value={aiExamDraft.answer}
+                        onChange={(event) => handleAiExamDraftChange('answer', event.target.value)}
+                        rows={12}
+                        placeholder="Write or paste your answer here, or tap the mic and speak it."
+                      />
+                      <VoiceInputButton
+                        compact
+                        label="Speak your answer"
+                        onText={(text) => setAiExamDraft((current) => ({ ...current, answer: appendSpoken(current.answer, text) }))}
+                      />
+                    </span>
                   </label>
 
                   <div className="ai-examiner-actions">

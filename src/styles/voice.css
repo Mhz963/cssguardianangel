@@ -1,0 +1,109 @@
+/* Voice typing mic (VoiceInputButton) */
+.ga-voice {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.ga-voice-mic,
+.ga-voice-lang {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  font: inherit;
+}
+
+.ga-voice-mic {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.ga-voice-mic:hover,
+.ga-voice-mic:focus-visible {
+  border-color: #e8b84a;
+}
+
+.ga-voice-lang {
+  height: 26px;
+  min-width: 34px;
+  padding: 0 0.45rem;
+  border-radius: 13px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.ga-voice.is-compact .ga-voice-mic {
+  width: 32px;
+  height: 32px;
+}
+
+.ga-voice.is-listening .ga-voice-mic {
+  background: #d9534f;
+  border-color: #d9534f;
+  color: #fff;
+  animation: ga-voice-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes ga-voice-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(217 83 79 / 45%); }
+  50% { box-shadow: 0 0 0 8px rgb(217 83 79 / 0%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ga-voice.is-listening .ga-voice-mic { animation: none; }
+}
+
+.ga-voice-bubble {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: min(280px, 80vw);
+  padding: 0.45rem 0.7rem;
+  border-radius: 10px;
+  background: #151722;
+  color: #f4f0e8;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 25%);
+}
+
+.ga-voice-bubble.is-error {
+  background: #7a2422;
+}
+
+/* Fields with a mic inside them */
+.ga-voice-field {
+  position: relative;
+  display: block;
+}
+
+.ga-voice-field > .ga-voice {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+}
+
+.ga-voice-field > textarea {
+  padding-bottom: 3rem;
+}
+
+.ga-voice-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ga-voice-row > :first-child {
+  flex: 1;
+  min-width: 0;
+}

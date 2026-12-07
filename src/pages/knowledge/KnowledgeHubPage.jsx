@@ -3,6 +3,8 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import '../../styles/knowledge.css'
 import Icon from '../../knowledge/Icon.jsx'
 import VideoGuide from '../../components/VideoGuide.jsx'
+import VoiceInputButton from '../../components/VoiceInputButton.jsx'
+import { FollowSubjectButton } from '../../notifications/FollowButtons.jsx'
 import { Avatar, Badges, ItemCard } from '../../knowledge/KnowledgeParts.jsx'
 import { KINDS, SUBJECT_OPTIONS, fetchFeed, fetchHubStats, fetchMyLikes, setLike, subjectLabel } from '../../knowledge/knowledgeClient.js'
 
@@ -273,10 +275,13 @@ export default function KnowledgeHubPage({ authUser }) {
         </div>
 
         <div className="kh-toolbar">
-          <label className="kh-search">
-            <span className="sr-only">Search the library</span>
-            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search notes, lectures, topics…" />
-          </label>
+          <span className="ga-voice-row kh-search-row">
+            <label className="kh-search">
+              <span className="sr-only">Search the library</span>
+              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search notes, lectures, topics…" />
+            </label>
+            <VoiceInputButton compact label="Search by voice" onText={(text) => setQ(text.trim().replace(/[.۔]$/, ''))} />
+          </span>
           <select className="kh-select" value={subject} onChange={(e) => setParam('subject', e.target.value)} aria-label="Subject">
             <option value="">All subjects</option>
             {SUBJECT_OPTIONS.map((g) => (
@@ -293,6 +298,13 @@ export default function KnowledgeHubPage({ authUser }) {
             ))}
           </select>
         </div>
+
+        {subject ? (
+          <div className="kh-follow-row">
+            <FollowSubjectButton authUser={authUser} subject={subject} label={subjectLabel(subject)} />
+            <span className="kh-muted">Get a notification when new {subjectLabel(subject)} notes are shared.</span>
+          </div>
+        ) : null}
 
         <div className="kh-kinds" role="tablist" aria-label="Type">
           <button type="button" className={`kh-kind ${!kind ? 'is-on' : ''}`} onClick={() => setParam('kind', '')}>All</button>
