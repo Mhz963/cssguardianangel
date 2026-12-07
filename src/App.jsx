@@ -52,6 +52,7 @@ const StickyNotesWidget = lazy(() => import('./components/StickyNotesWidget.jsx'
 const ProfilePage = lazy(() => import('./ProfilePage.jsx'))
 const NotificationBell = lazy(() => import('./notifications/NotificationBell.jsx'))
 const NotificationSettingsPage = lazy(() => import('./pages/NotificationSettingsPage.jsx'))
+const SuggestionsPage = lazy(() => import('./pages/SuggestionsPage.jsx'))
 const AdminDashboardPage = lazy(() => import('./AdminDashboardPage.jsx'))
 const GuardianPortfolioPage = lazy(() => import('./GuardianPortfolioPage.jsx'))
 const GuardianPortfolioPublicPage = lazy(() => import('./GuardianPortfolioPublicPage.jsx'))
@@ -588,6 +589,13 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
                   >
                     Notifications
                   </NavLink>
+                  <NavLink
+                    to="/suggestions"
+                    className={({ isActive }) => `nav-sub-link ${isActive ? 'nav-active' : ''}`}
+                    onClick={closeMobileMenu}
+                  >
+                    Suggestion Box
+                  </NavLink>
                   {isSuperAdmin ? (
                     <NavLink
                       to="/admin"
@@ -896,6 +904,21 @@ function HomePage() {
           </div>
         </section>
 
+        <section className="home-section container" id="suggestions">
+          <Link className="ga-sg-invite reveal-on-scroll" to="/suggestions">
+            <span className="ga-sg-invite-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" />
+              </svg>
+            </span>
+            <div>
+              <strong>Got an idea to make Guardian Angel better?</strong>
+              <span>Drop it in the Suggestion Box and vote for the ideas you want most.</span>
+            </div>
+            <span className="btn btn-primary">Suggest an idea</span>
+          </Link>
+        </section>
+
         <section className="home-section container home-faq" id="css-faq">
           <header className="home-faq-head reveal-on-scroll">
             <p className="home-eyebrow">FAQ</p>
@@ -1020,6 +1043,7 @@ function Footer() {
           <h4>About Guardian Angel</h4>
           <Link to="/about-guardian-angel">Guardian's Vision</Link>
           <Link to="/blogs">Guardian Blogs</Link>
+          <Link to="/suggestions">Suggestion Box</Link>
         </div>
 
         <div className="footer-store">
@@ -1208,7 +1232,7 @@ function LegacyGlobalAffairsRedirect() {
 const KNOWN_ROUTES = new Set([
   '/', '/pakistan-affairs', '/global-affairs', '/css-syllabus', '/css-rules', '/css-past-papers', '/css-study-material',
   '/source-vault', '/css-past-papers/topic-wise', '/guardian-test-centre', '/key-documents', '/constitution-of-pakistan', '/guardian-news-desk', '/about-guardian-angel', '/privacy-policy', '/terms', '/delete-account', '/blogs', '/blog', '/signin',
-  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/notifications', '/admin',
+  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/notifications', '/suggestions', '/admin',
 ])
 const KNOWN_ROUTE_PREFIXES = ['/blogs/', '/blog/', '/css-syllabus/', '/p/', '/guardian-english', '/knowledge-hub']
 
@@ -1744,6 +1768,7 @@ function App() {
               )
             }
           />
+          <Route path="/suggestions" element={<SuggestionsPage authUser={authUser} />} />
           <Route
             path="/admin"
             element={

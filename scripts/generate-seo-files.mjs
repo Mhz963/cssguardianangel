@@ -33,6 +33,7 @@ const pages = [
   ['/guardian-portfolio/browse', 'daily', '0.6'],
   ['/guardian-portfolio/example', 'monthly', '0.4'],
   ['/about-guardian-angel', 'monthly', '0.6'],
+  ['/suggestions', 'daily', '0.5'],
   ['/privacy-policy', 'yearly', '0.3'],
   ['/terms', 'yearly', '0.3'],
   ['/delete-account', 'yearly', '0.3'],

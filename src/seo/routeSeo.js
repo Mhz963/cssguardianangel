@@ -71,6 +71,11 @@ export const SEO_BY_PATH = {
     description:
       'Sign in to access Subject Locker, Strategy Builder, Performance Analysis, Timer, Calendar, PDF reports, and AI Examiner — free for every CSS Jawan.',
   },
+  '/suggestions': {
+    title: 'Suggestion Box | Help Us Improve Guardian Angel',
+    description:
+      'Share your ideas to make Guardian Angel better for CSS preparation, vote for the suggestions you want most and see what the team is building next.',
+  },
   '/knowledge-hub': {
     title: 'Guardian Knowledge Hub | Free CSS Notes, Lectures and Slides',
     description:

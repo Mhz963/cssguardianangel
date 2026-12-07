@@ -19,6 +19,7 @@ const KIND_ICON = {
   youtube_new: 'M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5zM10.5 9.5l4 2.5-4 2.5z',
   milestone: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z',
   announcement: 'M4 10v4h3l6 4V6L7 10zM16 9a4 4 0 0 1 0 6',
+  suggestion: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z',
 }
 
 function KindIcon({ kind }) {

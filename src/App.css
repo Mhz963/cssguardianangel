@@ -9696,3 +9696,55 @@ main:focus {
 .home-cta-english-app:hover {
   text-decoration-color: currentColor;
 }
+
+/* Small "Suggestion Box" invitation used elsewhere on the site */
+.ga-sg-invite {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.3rem;
+  border-radius: 18px;
+  border: 1px solid rgb(232 184 74 / 45%);
+  background:
+    radial-gradient(circle at 0% 0%, rgb(242 213 107 / 22%), transparent 55%),
+    var(--glass-bg);
+  box-shadow: var(--glass-shadow);
+  color: var(--text-primary);
+}
+
+.ga-sg-invite-icon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgb(242 213 107 / 22%);
+  color: #b8860b;
+}
+
+[data-theme='dark'] .ga-sg-invite-icon {
+  color: #f2d56b;
+}
+
+.ga-sg-invite div {
+  flex: 1;
+  min-width: 0;
+}
+
+.ga-sg-invite strong {
+  display: block;
+  font-size: 1.02rem;
+}
+
+.ga-sg-invite span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .ga-sg-invite {
+    flex-wrap: wrap;
+  }
+}
