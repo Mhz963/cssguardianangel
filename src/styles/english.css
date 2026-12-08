@@ -1445,3 +1445,13 @@
   line-height: 1;
   cursor: pointer;
 }
+
+/* Hear it / Say it under each word */
+.ge-word-voice {
+  margin: 0.35rem 0 0.5rem;
+}
+
+.ge-flash .ge-word-voice {
+  justify-content: center;
+  margin: 0.6rem 0 0.4rem;
+}

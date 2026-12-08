@@ -22,6 +22,11 @@ import {
   youTubeId,
 } from '../../knowledge/knowledgeClient.js'
 
+import VoiceInputButton from '../../components/VoiceInputButton.jsx'
+import { appendSpoken } from '../../utils/voiceInput.js'
+import VoiceRecorder from '../../voice/VoiceRecorder.jsx'
+import { extensionFor, recordingSupported } from '../../voice/useRecorder.js'
+
 const STEP_LABELS = ['About you', 'Your file', 'Details', 'Publish']
 const THIS_YEAR = new Date().getFullYear()
 
@@ -346,6 +351,24 @@ export default function KnowledgeSharePage({ authUser }) {
                       ))}
                     </div>
                   ) : null}
+                  {recordingSupported() ? (
+                    <div className="kh-record">
+                      <p className="kh-record-title">
+                        <strong>Or record an audio lecture now</strong>
+                        <span className="kh-muted">Explain a topic in your own voice, up to 30 minutes. Listen back before you share it.</span>
+                      </p>
+                      <VoiceRecorder
+                        label="Start recording"
+                        maxSeconds={30 * 60}
+                        onChange={async (rec) => {
+                          if (!rec) return
+                          const name = `Audio lecture ${new Date().toLocaleDateString('en-GB')}.${extensionFor(rec.mime)}`
+                          await pickFile(new File([rec.blob], name.replace(/\//g, '-'), { type: rec.mime.split(';')[0] }))
+                          setKind('audio')
+                        }}
+                      />
+                    </div>
+                  ) : null}
                   <p className="kh-note">Long lecture videos work best on YouTube: upload there, then share the link here.</p>
                 </>
               ) : (
@@ -377,7 +400,10 @@ export default function KnowledgeSharePage({ authUser }) {
             <div className="kh-form">
               <label>
                 Title
-                <input value={title} maxLength={140} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Pakistan Affairs: complete notes on the 1973 Constitution" />
+                <span className="ga-voice-row">
+                  <input value={title} maxLength={140} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Pakistan Affairs: complete notes on the 1973 Constitution" />
+                  <VoiceInputButton compact label="Speak the title" onText={(text) => setTitle((v) => appendSpoken(v, text).slice(0, 140))} />
+                </span>
                 <span className="kh-counter">{title.length}/140</span>
               </label>
               <label>
@@ -418,7 +444,10 @@ export default function KnowledgeSharePage({ authUser }) {
               </label>
               <label>
                 <span className="kh-label">What will people learn? <span className="kh-muted">(optional)</span></span>
-                <textarea rows={5} value={description} maxLength={2000} onChange={(e) => setDescription(e.target.value)} placeholder="What is inside, who it is for, and how you used it in your own preparation." />
+                <span className="ga-voice-field">
+                  <textarea rows={5} value={description} maxLength={2000} onChange={(e) => setDescription(e.target.value)} placeholder="What is inside, who it is for, and how you used it in your own preparation. You can also tap the mic and speak." />
+                  <VoiceInputButton compact label="Speak the description" onText={(text) => setDescription((v) => appendSpoken(v, text).slice(0, 2000))} />
+                </span>
                 <span className="kh-counter">{description.length}/2000</span>
               </label>
               <div className="kh-actions">

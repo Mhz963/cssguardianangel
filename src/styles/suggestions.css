@@ -780,3 +780,24 @@
     width: 48px;
   }
 }
+
+/* Voice note in the Suggestion Box */
+.ga-sg-voice {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.ga-sg-voice .ga-sg-label {
+  margin-bottom: 0;
+}
+
+.ga-sg-voice-note {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.ga-sg-player {
+  margin-top: 0.7rem;
+  max-width: 420px;
+}

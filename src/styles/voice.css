@@ -107,3 +107,545 @@
   flex: 1;
   min-width: 0;
 }
+
+/* ---------------------------------------------------------------- Listen / Say it buttons */
+.ga-listen {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  line-height: 1.2;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ga-listen:hover,
+.ga-listen:focus-visible {
+  border-color: #e8b84a;
+}
+
+.ga-listen.is-compact {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  justify-content: center;
+}
+
+.ga-listen.is-on {
+  border-color: #c9a227;
+  background: linear-gradient(135deg, #f6e08c, #e8b84a);
+  color: #12121a;
+}
+
+.ga-listen:disabled {
+  cursor: default;
+}
+
+.ga-sayit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.ga-sayit-msg {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.ga-sayit.is-good .ga-sayit-msg { color: #2f8a50; font-weight: 700; }
+.ga-sayit.is-retry .ga-sayit-msg,
+.ga-sayit.is-error .ga-sayit-msg { color: #c0392b; }
+[data-theme='dark'] .ga-sayit.is-good .ga-sayit-msg { color: #7ddc9d; }
+[data-theme='dark'] .ga-sayit.is-retry .ga-sayit-msg,
+[data-theme='dark'] .ga-sayit.is-error .ga-sayit-msg { color: #ff8a80; }
+
+.ga-voice-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+/* ---------------------------------------------------------------- recorder */
+.ga-rec {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.ga-rec-start {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  border: 1px dashed #c9a227;
+  background: rgb(242 213 107 / 10%);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.ga-rec-start:hover,
+.ga-rec-start:focus-visible {
+  background: rgb(242 213 107 / 22%);
+  border-style: solid;
+}
+
+.ga-rec-live {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem 0.5rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgb(217 83 79 / 45%);
+  background: rgb(217 83 79 / 8%);
+  color: var(--text-primary);
+}
+
+.ga-rec-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d9534f;
+  animation: ga-rec-blink 1s ease-in-out infinite;
+}
+
+@keyframes ga-rec-blink {
+  50% { opacity: 0.25; }
+}
+
+.ga-rec-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+}
+
+.ga-rec-bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+}
+
+.ga-rec-bars span {
+  width: 3px;
+  height: 100%;
+  border-radius: 2px;
+  background: #d9534f;
+  transform-origin: center;
+  transition: transform 0.08s linear;
+}
+
+.ga-rec-left {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  margin-left: auto;
+}
+
+.ga-rec-stop {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 0;
+  background: #d9534f;
+  color: #fff;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ga-rec-stop span {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #fff;
+}
+
+.ga-rec-done {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.ga-rec-actions {
+  display: flex;
+  gap: 0.9rem;
+}
+
+.ga-rec-link {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--brand-gold-soft);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+[data-theme='dark'] .ga-rec-link { color: #f2d56b; }
+.ga-rec-link.is-danger { color: #c0392b; }
+[data-theme='dark'] .ga-rec-link.is-danger { color: #ff8a80; }
+
+.ga-rec-error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #d9534f;
+}
+
+/* ---------------------------------------------------------------- player */
+.ga-player {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  min-width: 0;
+}
+
+.ga-player-btn {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: linear-gradient(135deg, #f2d56b, #e8b84a);
+  color: #12121a;
+  cursor: pointer;
+}
+
+.ga-player-btn svg {
+  margin-left: 1px;
+}
+
+.ga-player-spin {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgb(18 18 26 / 30%);
+  border-top-color: #12121a;
+  animation: ga-player-spin 0.8s linear infinite;
+}
+
+@keyframes ga-player-spin {
+  to { transform: rotate(360deg); }
+}
+
+.ga-player-bar {
+  flex: 1;
+  min-width: 70px;
+  height: 6px;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #c9a227 var(--pct, 0%), rgb(128 128 128 / 25%) var(--pct, 0%));
+  cursor: pointer;
+}
+
+.ga-player-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #c9a227;
+}
+
+.ga-player-bar::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #c9a227;
+}
+
+.ga-player-time {
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.ga-player-speed {
+  flex-shrink: 0;
+  min-width: 36px;
+  padding: 0.2rem 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ga-player-error {
+  flex-basis: 100%;
+  font-size: 0.78rem;
+  color: #d9534f;
+  padding-left: 0.4rem;
+}
+
+/* A mic inside a search box */
+.ga-vsearch {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ga-vsearch > input {
+  width: 100%;
+  min-width: 0;
+  padding-right: 3rem !important;
+}
+
+.ga-vsearch > .ga-voice {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ga-vsearch > .ga-voice .ga-voice-lang {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ga-rec-dot,
+  .ga-player-spin {
+    animation: none;
+  }
+}
+
+.blog-listen-row {
+  margin: 0.4rem 0 0.8rem;
+}
+
+.blog-create-form .ga-voice-field > textarea,
+.blog-create-form .ga-voice-row > input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tc-listen {
+  margin: -0.2rem 0 0.8rem;
+}
+
+/* Sticky notes: voice recordings */
+.sticky-notes-compose .ga-rec {
+  margin: 0.2rem 0 0.4rem;
+}
+
+/* Keep the note form inside the panel: scroll if it is taller, and keep Cancel, Paste and Save on one row */
+.sticky-notes-panel .sticky-notes-compose {
+  flex: 0 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* While a note is being written, the list above gives up its space first */
+.sticky-notes-panel .sticky-notes-list {
+  flex-shrink: 50;
+}
+
+.sticky-notes-compose-fields {
+  flex: 0 1 auto;
+  min-height: 0;
+  display: grid;
+  gap: 0.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sticky-notes-panel .sticky-notes-actions {
+  flex: 0 0 auto;
+}
+
+.sticky-notes-panel .sticky-notes-actions {
+  flex-wrap: nowrap;
+}
+
+.sticky-notes-panel .sticky-notes-actions .btn {
+  width: auto;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+
+.sticky-notes-voice-hint,
+.sticky-notes-voice-error {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.sticky-notes-voice-error {
+  color: #d9534f;
+}
+
+.sticky-note-row-voice {
+  flex-shrink: 0;
+  margin-right: 0.3rem;
+  vertical-align: -2px;
+  color: #c9a227;
+}
+
+.sticky-note-player {
+  margin: 0.2rem 0 0.8rem;
+}
+/* ---------------------------------------------------------------- Study Planner: My tasks */
+.ga-tasks {
+  margin-bottom: 1.2rem;
+}
+
+.ga-tasks-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.ga-tasks-head h3 {
+  margin: 0 0 0.25rem;
+}
+
+.ga-tasks-head p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.ga-tasks-count {
+  flex-shrink: 0;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: rgb(242 213 107 / 22%);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ga-tasks-add {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0.4rem;
+}
+
+.ga-tasks-add input {
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font: inherit;
+  padding: 0.65rem 0.85rem;
+}
+
+.ga-tasks-preview {
+  margin: 0 0 0.6rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.ga-tasks-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.ga-tasks-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+}
+
+.ga-tasks-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.ga-tasks-list input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #c9a227;
+  flex-shrink: 0;
+}
+
+.ga-tasks-title {
+  overflow-wrap: anywhere;
+}
+
+.ga-tasks-list.is-done .ga-tasks-title {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.ga-tasks-due {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: var(--brand-gold-soft);
+}
+
+[data-theme='dark'] .ga-tasks-due { color: #f2d56b; }
+.ga-tasks-list li.is-late .ga-tasks-due { color: #d9534f; }
+
+.ga-tasks-del {
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ga-tasks-empty {
+  margin: 0.6rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.ga-tasks-done {
+  margin-top: 0.8rem;
+}
+
+@media (max-width: 560px) {
+  .ga-tasks-list li {
+    flex-wrap: wrap;
+  }
+
+  .ga-tasks-due {
+    margin-left: 1.9rem;
+  }
+}

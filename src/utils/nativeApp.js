@@ -58,3 +58,9 @@ export function onAppMessage(type, handler) {
     document.removeEventListener('message', listener)
   }
 }
+
+// Voice features added later (the site hides them until the app sets the matching flag):
+//   GA_APP_CAPS.record  the app grants the page microphone access, so in-page recording (MediaRecorder) works
+//   GA_APP_CAPS.tts     the app reads text aloud:
+//     site -> app  { type: 'ga_speak', text, lang, rate }   { type: 'ga_speak_stop' }
+//     app -> site  { type: 'ga_speak_end' }

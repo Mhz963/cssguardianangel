@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import ListenButton from '../voice/ListenButton.jsx'
 
 const KEYS = ['A', 'B', 'C', 'D']
 
@@ -207,6 +208,14 @@ export default function ExamRunner({ title, questions, mode = 'practice', minute
       <div className="tc-question">
         {q.source && q.source !== 'practice' ? <span className="tc-badge">{q.source}</span> : null}
         <p className="tc-prompt">{q.prompt}</p>
+        <div className="tc-listen">
+          <ListenButton
+            key={`q-${index}`}
+            getText={() => `${q.prompt} ${q.options.map((opt, i) => `Option ${KEYS[i]}: ${opt}.`).join(' ')}`}
+            label="Read question aloud"
+            stopLabel="Stop reading"
+          />
+        </div>
         <div className="tc-options" role="radiogroup" aria-label="Options">
           {q.options.map((opt, i) => {
             let state = ''

@@ -22,15 +22,17 @@ const ERRORS = {
  * Mic button for voice typing. onText(text) gets each finished phrase; use appendSpoken to add it to a field.
  * Renders nothing where voice typing is not available.
  */
-export default function VoiceInputButton({ onText, className = '', compact = false, label = 'Voice typing' }) {
+export default function VoiceInputButton({ onText, className = '', compact = false, label = 'Voice typing', fixedLang = '' }) {
   const [support] = useState(voiceSupport)
-  const [lang, setLang] = useState(() => {
+  const [savedLang, setLang] = useState(() => {
     try {
       return localStorage.getItem(LANG_KEY) || 'en-US'
     } catch {
       return 'en-US'
     }
   })
+  // fixedLang: fields whose content is always English (searches, task parsing) skip the language switch.
+  const lang = fixedLang || savedLang
   const [listening, setListening] = useState(false)
   const [interim, setInterim] = useState('')
   const [error, setError] = useState('')
@@ -147,9 +149,11 @@ export default function VoiceInputButton({ onText, className = '', compact = fal
           <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" />
         </svg>
       </button>
-      <button type="button" className="ga-voice-lang" onClick={switchLang} title={`Speaking ${current.label}. Tap to switch.`} aria-label={`Voice language: ${current.label}. Tap to switch.`}>
-        {current.short}
-      </button>
+      {fixedLang ? null : (
+        <button type="button" className="ga-voice-lang" onClick={switchLang} title={`Speaking ${current.label}. Tap to switch.`} aria-label={`Voice language: ${current.label}. Tap to switch.`}>
+          {current.short}
+        </button>
+      )}
       {listening || error ? (
         <span className={`ga-voice-bubble ${error ? 'is-error' : ''}`} role={error ? 'alert' : 'status'} dir={lang === 'ur-PK' && !error ? 'rtl' : undefined}>
           {error || interim || (lang === 'ur-PK' ? 'سن رہے ہیں…' : 'Listening… speak now')}

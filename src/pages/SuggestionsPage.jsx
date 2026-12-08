@@ -5,6 +5,10 @@ import VoiceInputButton from '../components/VoiceInputButton.jsx'
 import { appendSpoken } from '../utils/voiceInput.js'
 import { isSuperAdminEmail } from '../utils/adminClient.js'
 import { timeAgo } from '../knowledge/knowledgeClient.js'
+import VoiceRecorder from '../voice/VoiceRecorder.jsx'
+import AudioPlayer from '../voice/AudioPlayer.jsx'
+import { recordingSupported } from '../voice/useRecorder.js'
+import { removeVoice, uploadVoice, voiceUrl } from '../voice/voiceStorage.js'
 import {
   CATEGORIES,
   STATUSES,
@@ -12,6 +16,7 @@ import {
   categoryOf,
   deleteSuggestion,
   fetchBoard,
+  attachSuggestionAudio,
   submitSuggestion,
   toggleVote,
 } from '../suggestions/suggestionsClient.js'
@@ -45,6 +50,8 @@ function SuggestionForm({ authUser, onSent }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const [thanks, setThanks] = useState(false)
+  const [audio, setAudio] = useState(null)
+  const [audioNote, setAudioNote] = useState('')
 
   if (!authUser) {
     return (
@@ -72,6 +79,7 @@ function SuggestionForm({ authUser, onSent }) {
             : 'Your note went straight to the Guardian Angel team. Only you and the team can see it.'}{' '}
           You will get a notification when the team replies.
         </p>
+        {audioNote ? <p className="ga-sg-error">{audioNote}</p> : null}
         <button
           type="button"
           className="btn btn-secondary"
@@ -98,6 +106,16 @@ function SuggestionForm({ authUser, onSent }) {
     setError('')
     try {
       const id = await submitSuggestion({ category, title: cleanTitle, details: details.trim(), isPublic, anonymous })
+      setAudioNote('')
+      if (audio) {
+        try {
+          const path = await uploadVoice(authUser.id, 'suggestions', audio)
+          await attachSuggestionAudio(id, path, audio.seconds)
+        } catch (err) {
+          setAudioNote(err.message || 'Your suggestion was sent, but the voice note could not be saved.')
+        }
+      }
+      setAudio(null)
       setThanks(true)
       onSent?.(id)
     } catch (err) {
@@ -161,6 +179,14 @@ function SuggestionForm({ authUser, onSent }) {
         />
         <VoiceInputButton compact label="Speak the details" onText={(t) => setDetails((v) => appendSpoken(v, t).slice(0, DETAILS_MAX))} />
       </div>
+
+      {recordingSupported() ? (
+        <div className="ga-sg-voice">
+          <span className="ga-sg-label">Or explain it by voice <small>(optional, up to 2 minutes)</small></span>
+          <VoiceRecorder label="Record a voice note" maxSeconds={120} onChange={setAudio} />
+          <small className="ga-sg-voice-note">Only you and the Guardian Angel team can play it.</small>
+        </div>
+      ) : null}
 
       <label className="ga-sg-check">
         <input type="checkbox" checked={isPublic} onChange={(e) => setIsPublic(e.target.checked)} />
@@ -272,6 +298,15 @@ function SuggestionCard({ item, authUser, isAdmin, highlighted, onVote, onDelete
           <button type="button" className="ga-sg-more" onClick={() => setOpen((v) => !v)}>
             {open ? 'Show less' : 'Read more'}
           </button>
+        ) : null}
+
+        {item.audio_path ? (
+          <AudioPlayer
+            className="ga-sg-player"
+            loadSrc={() => voiceUrl(item.audio_path)}
+            seconds={item.audio_seconds || 0}
+            label={item.mine ? 'Your voice note' : 'Voice note from the author'}
+          />
         ) : null}
 
         {item.team_reply ? (
@@ -389,6 +424,7 @@ export default function SuggestionsPage({ authUser }) {
     if (!window.confirm('Delete this suggestion? This cannot be undone.')) return
     try {
       await deleteSuggestion(item.id)
+      if (item.audio_path) removeVoice(item.audio_path).catch(() => {})
       setItems((list) => list.filter((s) => s.id !== item.id))
     } catch (err) {
       setToast(err.message)

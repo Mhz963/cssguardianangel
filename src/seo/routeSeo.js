@@ -71,6 +71,11 @@ export const SEO_BY_PATH = {
     description:
       'Sign in to access Subject Locker, Strategy Builder, Performance Analysis, Timer, Calendar, PDF reports, and AI Examiner — free for every CSS Jawan.',
   },
+  '/interview-practice': {
+    title: 'CSS Interview Practice | Record and Review Your Answers',
+    description:
+      'Practise the CSS interview out loud: hear typical questions on Pakistan, current affairs, IR and ethics, record your answers, listen back and track your progress. Free.',
+  },
   '/suggestions': {
     title: 'Suggestion Box | Help Us Improve Guardian Angel',
     description:

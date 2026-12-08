@@ -1,6 +1,7 @@
 import { compulsorySubjects, optionalGroups } from '../data/syllabusData'
 import { cssStudyMaterials } from '../data/cssStudyMaterialsData'
 import { useState } from 'react'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
 
 export default function CssStudyMaterialPage() {
   const [query, setQuery] = useState('')
@@ -210,11 +211,10 @@ export default function CssStudyMaterialPage() {
           </span>
         </p>
         <div className="study-toolbar">
-          <input
-            type="search"
+          <VoiceSearch
             placeholder="Search by slide title (e.g. Lecture 3, International Relations, Criminology)"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onValue={setQuery}
             aria-label="Search CSS study material slides"
           />
           <p>

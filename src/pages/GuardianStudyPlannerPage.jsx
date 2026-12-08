@@ -4,8 +4,7 @@ import { handlePdfAction } from '../pdfNativeBridge.js'
 import { useEffect, useRef, useState } from 'react'
 import { supabase } from '../utils/supabaseClient.js'
 import { MS_PER_DAY } from '../siteConfig.js'
-import VoiceInputButton from '../components/VoiceInputButton.jsx'
-import { appendSpoken } from '../utils/voiceInput.js'
+import PlannerVoiceTasks from '../components/PlannerVoiceTasks.jsx'
 
 const DEFAULT_PLANNER_FORM = {
   examDate: '',
@@ -638,6 +637,15 @@ export default function GuardianStudyPlannerPage({ authUser }) {
     }
   })
   const [selectedCalendarDay, setSelectedCalendarDay] = useState(null)
+  const [plannerTasks, setPlannerTasks] = useState(() => {
+    try {
+      const raw = localStorage.getItem(profileStorageKey)
+      const profile = raw ? JSON.parse(raw) : null
+      return Array.isArray(profile?.plannerTasks) ? profile.plannerTasks : []
+    } catch {
+      return []
+    }
+  })
   const [timerStatus, setTimerStatus] = useState(() => {
     try {
       const raw = localStorage.getItem(profileStorageKey)
@@ -852,6 +860,7 @@ export default function GuardianStudyPlannerPage({ authUser }) {
         if (remotePlan) setPlan(remotePlan)
         if (payload.completedDays) setCompletedDays(payload.completedDays)
         if (payload.dayStatuses) setDayStatuses(payload.dayStatuses)
+        if (Array.isArray(payload.plannerTasks)) setPlannerTasks(payload.plannerTasks)
         if (Array.isArray(payload.timerSessions)) setTimerSessions(payload.timerSessions)
         if (Array.isArray(payload.socialTimerSessions)) setSocialTimerSessions(payload.socialTimerSessions)
         if (typeof payload.socialDailyLimitMinutes === 'number') setSocialDailyLimitMinutes(payload.socialDailyLimitMinutes)
@@ -894,6 +903,7 @@ export default function GuardianStudyPlannerPage({ authUser }) {
       aiExamResult,
         completedDays,
         dayStatuses,
+        plannerTasks,
         timerSessions,
         socialTimerSessions,
         socialDailyLimitMinutes,
@@ -946,6 +956,7 @@ export default function GuardianStudyPlannerPage({ authUser }) {
     aiExamResult,
     completedDays,
     dayStatuses,
+    plannerTasks,
     timerSessions,
     socialTimerSessions,
     socialDailyLimitMinutes,
@@ -3862,36 +3873,22 @@ export default function GuardianStudyPlannerPage({ authUser }) {
 
                   <label>
                     Question Prompt
-                    <span className="ga-voice-field">
-                      <textarea
-                        value={aiExamDraft.question}
-                        onChange={(event) => handleAiExamDraftChange('question', event.target.value)}
-                        rows={4}
-                        placeholder="Paste the exact CSS question here."
-                      />
-                      <VoiceInputButton
-                        compact
-                        label="Speak the question"
-                        onText={(text) => setAiExamDraft((current) => ({ ...current, question: appendSpoken(current.question, text) }))}
-                      />
-                    </span>
+                    <textarea
+                      value={aiExamDraft.question}
+                      onChange={(event) => handleAiExamDraftChange('question', event.target.value)}
+                      rows={4}
+                      placeholder="Paste the exact CSS question here."
+                    />
                   </label>
 
                   <label>
                     Your Answer Draft
-                    <span className="ga-voice-field">
-                      <textarea
-                        value={aiExamDraft.answer}
-                        onChange={(event) => handleAiExamDraftChange('answer', event.target.value)}
-                        rows={12}
-                        placeholder="Write or paste your answer here, or tap the mic and speak it."
-                      />
-                      <VoiceInputButton
-                        compact
-                        label="Speak your answer"
-                        onText={(text) => setAiExamDraft((current) => ({ ...current, answer: appendSpoken(current.answer, text) }))}
-                      />
-                    </span>
+                    <textarea
+                      value={aiExamDraft.answer}
+                      onChange={(event) => handleAiExamDraftChange('answer', event.target.value)}
+                      rows={12}
+                      placeholder="Write or paste your answer here."
+                    />
                   </label>
 
                   <div className="ai-examiner-actions">
@@ -4220,6 +4217,8 @@ export default function GuardianStudyPlannerPage({ authUser }) {
             ) : null}
 
             {activePlannerTab === 'calendar' ? (
+              <>
+              <PlannerVoiceTasks tasks={plannerTasks} onChange={setPlannerTasks} />
               <article className="planner-card guardian-calendar">
           <div className="calendar-header">
             <h3>Interactive Guardian Calendar</h3>
@@ -4323,6 +4322,7 @@ export default function GuardianStudyPlannerPage({ authUser }) {
             <span className="dot rest" /> Rest <span className="dot skipped" /> Skipped
           </p>
               </article>
+              </>
             ) : null}
 
             {activePlannerTab === 'report' ? (

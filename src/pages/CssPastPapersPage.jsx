@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import '../styles/pptopics.css'
 import { FPSC_CSS_PAST_PAPERS_SOURCE, cssPastPapersByYear } from '../data/cssPastPapersData.js'
 import { useState } from 'react'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
 
 export default function CssPastPapersPage() {
   const [query, setQuery] = useState('')
@@ -72,11 +73,10 @@ export default function CssPastPapersPage() {
               </div>
             ) : null}
           </div>
-          <input
-            type="search"
+          <VoiceSearch
             placeholder="Search paper name"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onValue={setQuery}
             aria-label="Search CSS past papers"
             disabled={!selectedYearData}
           />

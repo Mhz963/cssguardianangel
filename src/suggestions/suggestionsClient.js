@@ -70,3 +70,8 @@ export async function adminUpdate(id, { status, reply, hidden }) {
   })
   if (error) fail(error, 'Could not save. Please try again.')
 }
+
+export async function attachSuggestionAudio(id, path, seconds) {
+  const { error } = await supabase.rpc('suggestion_attach_audio', { p_id: id, p_path: path, p_seconds: seconds })
+  if (error) fail(error, 'Your suggestion was sent, but the voice note could not be attached.')
+}

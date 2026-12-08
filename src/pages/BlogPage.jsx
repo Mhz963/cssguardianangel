@@ -5,6 +5,9 @@ import { formatNewsTimestamp } from '../utils/formatNewsTimestamp.js'
 import { slugify } from '../data/syllabusData'
 import { useEffect, useState } from 'react'
 import { supabase } from '../utils/supabaseClient.js'
+import VoiceInputButton from '../components/VoiceInputButton.jsx'
+import { appendSpoken } from '../utils/voiceInput.js'
+import ListenButton from '../voice/ListenButton.jsx'
 import { MS_PER_DAY, SITE_URL } from '../siteConfig.js'
 
 const blogPosts = [
@@ -1153,6 +1156,14 @@ export default function BlogPage({ authUser }) {
                 By <strong>{selectedBlog.author}</strong> · {formatNewsTimestamp(getDisplayBlogDate(selectedBlog))} ·{' '}
                 {getBlogReadTime(selectedBlog)}
               </p>
+              <div className="blog-listen-row">
+                <ListenButton
+                  key={selectedBlog.slug}
+                  getText={() => `${selectedBlog.title}. By ${selectedBlog.author}. ${selectedBlog.content || selectedBlog.excerpt || ''}`}
+                  label="Listen to this blog"
+                  stopLabel="Stop listening"
+                />
+              </div>
               {canManageBlog(selectedBlog) ? (
                 <div className="blog-owner-actions">
                   <button type="button" className="btn btn-secondary" onClick={() => handleEditBlog(selectedBlog)}>
@@ -1215,13 +1226,20 @@ export default function BlogPage({ authUser }) {
               <form className="blog-create-form" onSubmit={handlePublishBlog}>
                 <label>
                   Blog Title
-                  <input
-                    type="text"
-                    value={blogDraft.title}
-                    onChange={(event) => setBlogDraft((current) => ({ ...current, title: event.target.value }))}
-                    placeholder="Enter blog title"
-                    required
-                  />
+                  <span className="ga-voice-row">
+                    <input
+                      type="text"
+                      value={blogDraft.title}
+                      onChange={(event) => setBlogDraft((current) => ({ ...current, title: event.target.value }))}
+                      placeholder="Enter blog title"
+                      required
+                    />
+                    <VoiceInputButton
+                      compact
+                      label="Speak the title"
+                      onText={(text) => setBlogDraft((current) => ({ ...current, title: appendSpoken(current.title, text) }))}
+                    />
+                  </span>
                 </label>
                 <label>
                   Category
@@ -1240,13 +1258,20 @@ export default function BlogPage({ authUser }) {
                 </label>
                 <label>
                   Blog Content
-                  <textarea
-                    rows={7}
-                    value={blogDraft.content}
-                    onChange={(event) => setBlogDraft((current) => ({ ...current, content: event.target.value }))}
-                    placeholder="Write your blog here..."
-                    required
-                  />
+                  <span className="ga-voice-field">
+                    <textarea
+                      rows={7}
+                      value={blogDraft.content}
+                      onChange={(event) => setBlogDraft((current) => ({ ...current, content: event.target.value }))}
+                      placeholder="Write your blog here, or tap the mic and speak..."
+                      required
+                    />
+                    <VoiceInputButton
+                      compact
+                      label="Speak your blog"
+                      onText={(text) => setBlogDraft((current) => ({ ...current, content: appendSpoken(current.content, text) }))}
+                    />
+                  </span>
                 </label>
                 <div className="blog-attachment-field">
                   <p className="blog-attachment-field-label">Attach Files (images, PPT, Word, PDF, ZIP, etc.)</p>

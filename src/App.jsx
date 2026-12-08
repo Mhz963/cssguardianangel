@@ -53,6 +53,7 @@ const ProfilePage = lazy(() => import('./ProfilePage.jsx'))
 const NotificationBell = lazy(() => import('./notifications/NotificationBell.jsx'))
 const NotificationSettingsPage = lazy(() => import('./pages/NotificationSettingsPage.jsx'))
 const SuggestionsPage = lazy(() => import('./pages/SuggestionsPage.jsx'))
+const InterviewPracticePage = lazy(() => import('./pages/InterviewPracticePage.jsx'))
 const AdminDashboardPage = lazy(() => import('./AdminDashboardPage.jsx'))
 const GuardianPortfolioPage = lazy(() => import('./GuardianPortfolioPage.jsx'))
 const GuardianPortfolioPublicPage = lazy(() => import('./GuardianPortfolioPublicPage.jsx'))
@@ -397,6 +398,7 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
     pathname === '/source-vault'
   const isAngelResourcesRoute = (pathname) =>
     pathname === '/guardian-study-planner' ||
+    pathname === '/interview-practice' ||
     pathname.startsWith('/guardian-portfolio') ||
     pathname.startsWith('/guardian-english') ||
     pathname === '/guardian-conflict-atlas' ||
@@ -430,6 +432,7 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
         { label: 'Guardian Conflict Atlas', to: '/guardian-conflict-atlas' },
         { label: 'Guardian Study Planner', to: '/guardian-study-planner' },
         { label: 'Guardian Portfolio', to: '/guardian-portfolio' },
+        { label: 'Guardian Interview Practice', to: '/interview-practice' },
       ],
     },
     { label: 'Blogs', to: '/blogs' },
@@ -1023,6 +1026,7 @@ function Footer() {
           <Link to="/guardian-conflict-atlas">Guardian Conflict Atlas</Link>
           <Link to="/guardian-study-planner">Guardian Study Planner</Link>
           <Link to="/guardian-portfolio">Guardian Portfolio</Link>
+          <Link to="/interview-practice">Guardian Interview Practice</Link>
         </div>
 
         <div className="footer-links">
@@ -1231,7 +1235,7 @@ function LegacyGlobalAffairsRedirect() {
 const KNOWN_ROUTES = new Set([
   '/', '/pakistan-affairs', '/global-affairs', '/css-syllabus', '/css-rules', '/css-past-papers', '/css-study-material',
   '/source-vault', '/css-past-papers/topic-wise', '/guardian-test-centre', '/key-documents', '/constitution-of-pakistan', '/guardian-news-desk', '/about-guardian-angel', '/privacy-policy', '/terms', '/delete-account', '/blogs', '/blog', '/signin',
-  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/notifications', '/suggestions', '/admin',
+  '/payment', '/dashboard', '/guardian-study-planner', '/guardian-conflict-atlas', '/guardian-portfolio', '/guardian-portfolio/edit', '/guardian-portfolio/browse', '/guardian-portfolio/example', '/guardian-resume-builder', '/profile', '/notifications', '/suggestions', '/interview-practice', '/admin',
 ])
 const KNOWN_ROUTE_PREFIXES = ['/blogs/', '/blog/', '/css-syllabus/', '/p/', '/guardian-english', '/knowledge-hub']
 
@@ -1768,6 +1772,7 @@ function App() {
             }
           />
           <Route path="/suggestions" element={<SuggestionsPage authUser={authUser} />} />
+          <Route path="/interview-practice" element={<InterviewPracticePage authUser={authUser} />} />
           <Route
             path="/admin"
             element={

@@ -456,3 +456,44 @@
     animation: none;
   }
 }
+
+/* Read aloud */
+.nd-story-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.nd-story-wrap > .nd-story {
+  flex: 1;
+}
+
+.nd-story-listen {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 18%);
+}
+
+.nd-listen-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.nd-listen-bar .ga-listen {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+.nd-story-wrap .nd-story-meta {
+  padding-right: 2.4rem;
+}
+
+.nd-story-wrap .nd-story.has-image .nd-story-meta {
+  padding-right: 0;
+}

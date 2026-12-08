@@ -3,6 +3,13 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { supabase } from '../utils/supabaseClient.js'
 import VoiceInputButton from './VoiceInputButton.jsx'
 import { appendSpoken, voiceSupport } from '../utils/voiceInput.js'
+import VoiceRecorder from '../voice/VoiceRecorder.jsx'
+import AudioPlayer from '../voice/AudioPlayer.jsx'
+import { recordingSupported } from '../voice/useRecorder.js'
+import { removeVoice, uploadVoice, voiceUrl } from '../voice/voiceStorage.js'
+
+const MAX_NOTES = 30
+const VOICE_NOTE_SECONDS = 5 * 60
 
 function getStickyNoteTitle(note) {
   if (note?.title?.trim()) return note.title.trim()
@@ -29,6 +36,10 @@ export default function StickyNotesWidget({ authUser }) {
   const [draftBody, setDraftBody] = useState('')
   const [activeNoteId, setActiveNoteId] = useState(null)
   const [isComposeOpen, setIsComposeOpen] = useState(false)
+  const [draftAudio, setDraftAudio] = useState(null)
+  const [recorderKey, setRecorderKey] = useState(0)
+  const [isSaving, setIsSaving] = useState(false)
+  const [saveError, setSaveError] = useState('')
   const [isStickyNotesHydrated, setIsStickyNotesHydrated] = useState(() => !(supabase && authUser?.id))
   const stickyNotesStorageKey = authUser?.id ? `ga-sticky-notes-${authUser.id}` : 'ga-sticky-notes'
   const stickyNotesLoadedUserRef = useRef(authUser?.id || 'guest')
@@ -162,25 +173,42 @@ export default function StickyNotesWidget({ authUser }) {
     }
   }
 
-  const handleSave = () => {
+  const handleSave = async () => {
     const body = draftBody.trim()
-    if (!body) return
-    const title = draftTitle.trim() || getStickyNoteTitle({ text: body })
+    if (!body && !draftAudio) return
+    setSaveError('')
+    let audio = null
+    if (draftAudio) {
+      setIsSaving(true)
+      try {
+        const path = await uploadVoice(authUser?.id, 'notes', draftAudio)
+        audio = { path, seconds: draftAudio.seconds }
+      } catch (error) {
+        setSaveError(error.message)
+        setIsSaving(false)
+        return
+      }
+      setIsSaving(false)
+    }
+    const title = draftTitle.trim() || (body ? getStickyNoteTitle({ text: body }) : 'Voice note')
     const note = {
       id: `${Date.now()}_${Math.random().toString(16).slice(2)}`,
       title,
       body,
-      text: `${title}\n${body}`,
+      text: body ? `${title}\n${body}` : title,
       createdAt: Date.now(),
+      ...(audio ? { audio } : {}),
     }
-    setNotes((current) => [note, ...current].slice(0, 30))
-    setDraftTitle('')
-    setDraftBody('')
-    setIsComposeOpen(false)
+    // Only the newest notes are kept; remove the recordings of any that fall off the end.
+    notes.slice(MAX_NOTES - 1).forEach((old) => old.audio?.path && removeVoice(old.audio.path).catch(() => {}))
+    setNotes((current) => [note, ...current].slice(0, MAX_NOTES))
+    resetCompose()
     setIsOpen(true)
   }
 
   const handleDelete = (id) => {
+    const target = notes.find((note) => note.id === id)
+    if (target?.audio?.path) removeVoice(target.audio.path).catch(() => {})
     setNotes((current) => current.filter((note) => note.id !== id))
     if (activeNoteId === id) setActiveNoteId(null)
   }
@@ -199,6 +227,9 @@ export default function StickyNotesWidget({ authUser }) {
   const resetCompose = () => {
     setDraftTitle('')
     setDraftBody('')
+    setDraftAudio(null)
+    setRecorderKey((k) => k + 1)
+    setSaveError('')
     setIsComposeOpen(false)
   }
 
@@ -262,7 +293,14 @@ export default function StickyNotesWidget({ authUser }) {
                       type="button"
                       onClick={() => setActiveNoteId(note.id)}
                     >
-                      <span className="sticky-note-row-title">{getStickyNoteTitle(note)}</span>
+                      <span className="sticky-note-row-title">
+                        {note.audio ? (
+                          <svg className="sticky-note-row-voice" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-label="Has a voice note">
+                            <path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7" />
+                          </svg>
+                        ) : null}
+                        {getStickyNoteTitle(note)}
+                      </span>
                       <span className="sticky-note-row-meta">{formatNewsTimestamp(note.createdAt)}</span>
                     </button>
                     <button
@@ -280,6 +318,7 @@ export default function StickyNotesWidget({ authUser }) {
 
             {isComposeOpen ? (
               <div className="sticky-notes-compose">
+                <div className="sticky-notes-compose-fields">
                 <input
                   className="sticky-notes-title-input"
                   type="text"
@@ -298,6 +337,15 @@ export default function StickyNotesWidget({ authUser }) {
                   />
                   <VoiceInputButton compact label="Speak your note" onText={(text) => setDraftBody((current) => appendSpoken(current, text))} />
                 </div>
+                {recordingSupported() ? (
+                  authUser?.id ? (
+                    <VoiceRecorder key={recorderKey} compact label="Record a voice recording" maxSeconds={VOICE_NOTE_SECONDS} onChange={setDraftAudio} />
+                  ) : (
+                    <p className="sticky-notes-voice-hint">Sign in to save voice recordings with your notes.</p>
+                  )
+                ) : null}
+                {saveError ? <p className="sticky-notes-voice-error" role="alert">{saveError}</p> : null}
+                </div>
                 <div className="sticky-notes-actions">
                   <button className="btn btn-secondary" type="button" onClick={resetCompose}>
                     Cancel
@@ -305,8 +353,8 @@ export default function StickyNotesWidget({ authUser }) {
                   <button className="btn btn-secondary" type="button" onClick={handlePaste}>
                     Paste
                   </button>
-                  <button className="btn btn-primary" type="button" onClick={handleSave} disabled={!draftBody.trim()}>
-                    Save
+                  <button className="btn btn-primary" type="button" onClick={handleSave} disabled={isSaving || (!draftBody.trim() && !draftAudio)}>
+                    {isSaving ? 'Saving…' : 'Save'}
                   </button>
                 </div>
               </div>
@@ -351,9 +399,20 @@ export default function StickyNotesWidget({ authUser }) {
                 ×
               </button>
             </div>
-            <div className="sticky-note-modal-body">
-              <pre>{getStickyNoteBody(activeNote)}</pre>
-            </div>
+            {activeNote.audio?.path ? (
+              <AudioPlayer
+                key={activeNote.audio.path}
+                className="sticky-note-player"
+                loadSrc={() => voiceUrl(activeNote.audio.path)}
+                seconds={activeNote.audio.seconds}
+                label="Voice note"
+              />
+            ) : null}
+            {getStickyNoteBody(activeNote) ? (
+              <div className="sticky-note-modal-body">
+                <pre>{getStickyNoteBody(activeNote)}</pre>
+              </div>
+            ) : null}
             <div className="sticky-note-modal-actions">
               <button className="btn btn-secondary" type="button" onClick={() => handleCopy(activeNote)}>
                 Copy

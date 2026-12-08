@@ -11,6 +11,9 @@ import {
   pastPunctuationItems,
   pastVocabularyItems,
 } from './pastPaperData.js'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
+import ListenButton from '../voice/ListenButton.jsx'
+import SayItButton from '../voice/SayItButton.jsx'
 
 /** Past paper vocabulary question: WORD (similar/opposite) with its four options. */
 function VocabQuestion({ item }) {
@@ -643,12 +646,11 @@ export function PairsModule({ store }) {
             ) : (
               <>
                 <div className="ge-filter-row">
-                  <input
+                  <VoiceSearch
                     className="ge-search"
-                    type="search"
                     placeholder="Search a word, e.g. principal"
                     value={query}
-                    onChange={(event) => setQuery(event.target.value)}
+                    onValue={setQuery}
                     aria-label="Search pairs of words"
                   />
                   <label className="ge-toggle">
@@ -688,6 +690,11 @@ export function PairsModule({ store }) {
                               <h3>
                                 {w.word} <span className="ge-pos">{w.pos}</span>
                               </h3>
+                              <div className="ga-voice-tools ge-word-voice">
+                                <ListenButton text={w.word} label="Hear it" rate={0.9} />
+                                <ListenButton text={w.example} label="Hear example" compact={false} />
+                                <SayItButton word={w.word} />
+                              </div>
                               <p>{w.meaning}</p>
                               <p className="ge-example">{w.example}</p>
                             </div>
@@ -1034,6 +1041,10 @@ function VocabularyReview({ queue, store, onDone }) {
       <div className={`ge-flash ${revealed ? 'is-revealed' : ''}`}>
         <p className="ge-flash-word">{word.word}</p>
         <p className="ge-pos">{word.pos}</p>
+        <div className="ga-voice-tools ge-word-voice">
+          <ListenButton key={`hear-${word.id || word.word}`} text={word.word} label="Hear it" rate={0.9} />
+          <SayItButton key={`say-${word.id || word.word}`} word={word.word} />
+        </div>
         {revealed ? (
           <div className="ge-flash-back">
             <p className="ge-flash-meaning">{word.meaning}</p>
@@ -1144,13 +1155,12 @@ export function VocabularyModule({ store }) {
               </button>
               <span className="ge-muted">Up to {NEW_WORDS_PER_DAY} new words a day, plus words due for review.</span>
             </div>
-            <input
+            <VoiceSearch
               className="ge-search"
-              type="search"
               placeholder="Search the word list"
               value={query}
-              onChange={(event) => {
-                setQuery(event.target.value)
+              onValue={(text) => {
+                setQuery(text)
                 setShown(VOCAB_PAGE)
               }}
               aria-label="Search vocabulary"
@@ -1197,6 +1207,10 @@ export function VocabularyModule({ store }) {
                     {w.word} <span className="ge-pos">{w.pos}</span>
                     {(cards[w.id]?.box || 0) >= MASTERED_BOX ? <span className="ge-tag ge-tag-good">Mastered</span> : null}
                   </h3>
+                  <div className="ga-voice-tools ge-word-voice">
+                    <ListenButton text={w.word} label="Hear it" rate={0.9} />
+                    <SayItButton word={w.word} />
+                  </div>
                   <p>{w.meaning}</p>
                   {w.urdu ? (
                     <p className="ge-urdu" lang="ur" dir="rtl">

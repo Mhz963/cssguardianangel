@@ -2,6 +2,7 @@ import VideoGuide from '../components/VideoGuide.jsx'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import '../styles/pptopics.css'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
 
 const cache = new Map()
 /** index.json is always revalidated; data files are cached by the version the index names. */
@@ -208,12 +209,11 @@ function SubjectView({ meta, version }) {
           <span className="ppt-muted">{list.length} questions</span>
         </div>
         <div className="ppt-filters">
-          <input
-            type="search"
+          <VoiceSearch
             className="ppt-search"
             placeholder="Search question text, e.g. Kashmir, CPEC, Seerah"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onValue={setQuery}
             aria-label="Search questions"
           />
           <select value={topic} onChange={(e) => setTopic(e.target.value)} aria-label="Topic">

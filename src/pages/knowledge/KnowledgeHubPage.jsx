@@ -280,7 +280,7 @@ export default function KnowledgeHubPage({ authUser }) {
               <span className="sr-only">Search the library</span>
               <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search notes, lectures, topics…" />
             </label>
-            <VoiceInputButton compact label="Search by voice" onText={(text) => setQ(text.trim().replace(/[.۔]$/, ''))} />
+            <VoiceInputButton compact fixedLang="en-US" label="Search by voice" onText={(text) => setQ(text.trim().replace(/[.۔]$/, ''))} />
           </span>
           <select className="kh-select" value={subject} onChange={(e) => setParam('subject', e.target.value)} aria-label="Subject">
             <option value="">All subjects</option>

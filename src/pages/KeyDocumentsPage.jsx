@@ -6,6 +6,7 @@ import { handlePdfAction } from '../pdfNativeBridge.js'
 import catalogue from '../data/keyDocuments.json'
 import { CATEGORIES, SCOPES, SUBJECT_GROUPS, SUBJECT_LABEL } from '../keydocs/cssSubjects.js'
 import { INTERNATIONAL_PORTALS, PAKISTAN_PORTALS } from '../keydocs/portals.js'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
 
 // Documents hosted on Guardian Angel (full text, view or download).
 const HOSTED_PDFS = {
@@ -288,12 +289,11 @@ export default function KeyDocumentsPage() {
           </div>
 
           <div className="kd-toolbar">
-            <input
+            <VoiceSearch
               className="kd-search"
-              type="search"
               placeholder="Search: e.g. UNCLOS, 18th Amendment, refugees, 1973"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onValue={setQuery}
               aria-label="Search documents"
             />
             <label className="kd-select">

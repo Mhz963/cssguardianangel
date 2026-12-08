@@ -3,6 +3,8 @@ import VideoGuide from '../components/VideoGuide.jsx'
 import { Link, useSearchParams } from 'react-router-dom'
 import '../styles/newsdesk.css'
 import { PAKISTAN_SOURCES, WORLD_SOURCES } from '../news/newsSources.js'
+import VoiceSearch from '../voice/VoiceSearch.jsx'
+import ListenButton from '../voice/ListenButton.jsx'
 
 const REGIONS = [
   { id: 'pakistan', label: 'Pakistan' },
@@ -37,7 +39,27 @@ function Thumb({ src }) {
   return <img src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
 }
 
+const storyText = (item) => [item.title, item.summary].filter(Boolean).join('. ')
+
+function headlinesText(items) {
+  const top = items.slice(0, 10)
+  return [
+    `Top ${top.length} headlines from the Guardian News Desk.`,
+    ...top.map((item, i) => `Headline ${i + 1}, from ${item.source}. ${storyText(item)}.`),
+    'That is all for now.',
+  ].join(' ')
+}
+
 function Story({ item, lead = false }) {
+  return (
+    <div className={`nd-story-wrap ${lead ? 'is-lead' : ''}`}>
+      <StoryLink item={item} lead={lead} />
+      <ListenButton className="nd-story-listen" compact text={storyText(item)} label="Listen to this story" stopLabel="Stop reading" />
+    </div>
+  )
+}
+
+function StoryLink({ item, lead }) {
   return (
     <a className={`nd-story ${lead ? 'is-lead' : ''} ${item.image ? 'has-image' : ''}`} href={item.url} target="_blank" rel="noopener noreferrer">
       {item.image ? (
@@ -152,13 +174,12 @@ export default function NewsDeskPage() {
               </button>
             ))}
           </div>
-          <input
+          <VoiceSearch
             className="nd-search"
-            type="search"
             placeholder={region === 'pakistan' ? 'Search Pakistan headlines: IMF, budget, CPEC…' : 'Search world headlines: Gaza, climate, UN…'}
             value={query}
-            onChange={(e) => {
-              setQuery(e.target.value)
+            onValue={(text) => {
+              setQuery(text)
               setShown(PAGE)
             }}
             aria-label="Search headlines"
@@ -213,6 +234,10 @@ export default function NewsDeskPage() {
         {data ? (
           filtered.length ? (
             <>
+              <div className="nd-listen-bar">
+                <ListenButton getText={() => headlinesText(filtered)} label={`Listen to the top ${Math.min(10, filtered.length)} headlines`} stopLabel="Stop listening" />
+                <span className="nd-muted">About {Math.max(1, Math.round(Math.min(10, filtered.length) * 0.4))} min · good for the commute</span>
+              </div>
               <div className="nd-front">
                 {lead ? <Story item={lead} lead /> : null}
                 <ol className="nd-latest" aria-label="Latest">
