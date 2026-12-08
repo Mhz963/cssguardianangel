@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import '../styles/notifications.css'
 import { SUBJECT_OPTIONS } from '../knowledge/knowledgeClient.js'
 import { NotificationRow, PushOffer } from '../notifications/NotificationBell.jsx'
@@ -11,8 +12,18 @@ import {
   markSeen,
   pushSupport,
   savePrefs,
+  subscribeToNew,
   webPushState,
 } from '../notifications/notificationsClient.js'
+
+const FILTERS = [
+  ['all', 'All', null],
+  ['videos', 'YouTube', ['youtube_new']],
+  ['social', 'Social media', ['social_post']],
+  ['blogs', 'Blogs', ['blog_new']],
+  ['docs', 'Documents', ['knowledge_new']],
+  ['updates', 'Updates', ['announcement', 'milestone', 'suggestion']],
+]
 
 const DOC_CHOICES = [
   ['all', 'Every new document'],
@@ -65,14 +76,32 @@ export default function NotificationSettingsPage({ authUser }) {
   const [prefs, setPrefs] = useState(DEFAULT_PREFS)
   const [feed, setFeed] = useState(null)
   const [status, setStatus] = useState('')
+  const [filter, setFilter] = useState('all')
+  const [params, setParams] = useSearchParams()
+  const tab = params.get('tab') === 'settings' ? 'settings' : 'all'
   const timer = useRef(0)
+
+  // New notifications appear in the list as they arrive.
+  useEffect(() => {
+    const stop = subscribeToNew(() => {
+      fetchFeed(200)
+        .then(setFeed)
+        .catch(() => {})
+    })
+    return stop
+  }, [])
+
+  const shown = useMemo(() => {
+    const kinds = FILTERS.find(([id]) => id === filter)?.[2]
+    return (feed || []).filter((n) => !kinds || kinds.includes(n.kind))
+  }, [feed, filter])
 
   useEffect(() => {
     let alive = true
     getPrefs(authUser.id)
       .then((p) => alive && setPrefs(p))
       .catch(() => {})
-    fetchFeed(60)
+    fetchFeed(200)
       .then((list) => {
         if (!alive) return
         setFeed(list)
@@ -113,6 +142,58 @@ export default function NotificationSettingsPage({ authUser }) {
           <h2>Notifications</h2>
         </div>
 
+        <div className="ga-np-tabs" role="tablist" aria-label="Notifications">
+          {[
+            ['all', 'All notifications'],
+            ['settings', 'Settings'],
+          ].map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={tab === id}
+              className={`ga-np-tab ${tab === id ? 'is-on' : ''}`}
+              onClick={() => setParams(id === 'settings' ? { tab: 'settings' } : {}, { replace: true })}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
+        {tab === 'all' ? (
+          <div className="ga-np-card">
+            <div className="ga-np-options ga-np-filters" role="radiogroup" aria-label="Show">
+              {FILTERS.map(([id, label]) => (
+                <button
+                  key={id}
+                  type="button"
+                  role="radio"
+                  aria-checked={filter === id}
+                  className={`ga-np-chip ${filter === id ? 'is-on' : ''}`}
+                  onClick={() => setFilter(id)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            {feed === null ? (
+              <p>Loading…</p>
+            ) : shown.length ? (
+              <div className="ga-np-feed">
+                {shown.map((n) => (
+                  <NotificationRow key={n.id} item={n} />
+                ))}
+              </div>
+            ) : (
+              <p className="ga-nt-empty">
+                {filter === 'all'
+                  ? 'Nothing yet. New YouTube videos, social media posts, blogs and documents will show up here.'
+                  : 'Nothing of this type yet.'}
+              </p>
+            )}
+          </div>
+        ) : (
+          <>
         <p className="ga-np-saved" aria-live="polite">{status}</p>
 
         <div className="ga-np-card">
@@ -204,20 +285,8 @@ export default function NotificationSettingsPage({ authUser }) {
           </div>
         </div>
 
-        <div className="ga-np-card">
-          <h3>All notifications</h3>
-          {feed === null ? (
-            <p>Loading…</p>
-          ) : feed.length ? (
-            <div className="ga-np-feed">
-              {feed.map((n) => (
-                <NotificationRow key={n.id} item={n} />
-              ))}
-            </div>
-          ) : (
-            <p>Nothing yet. New notes, lectures and YouTube videos will show up here.</p>
-          )}
-        </div>
+          </>
+        )}
       </section>
     </main>
   )

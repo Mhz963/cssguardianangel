@@ -199,3 +199,17 @@ export function appPushRemembered() {
     return false
   }
 }
+
+/** Admin only: send a notification to everyone (SQL: notification_broadcast). */
+export async function sendBroadcast({ kind, title, body, url }) {
+  if (!supabase) throw new Error('Notifications are not available right now.')
+  const { data, error } = await supabase.rpc('notification_broadcast', {
+    p_kind: kind,
+    p_title: title,
+    p_body: body,
+    p_url: url,
+    p_image: null,
+  })
+  if (error) throw new Error(/function|schema cache/i.test(error.message) ? 'Run the latest SQL file in Supabase first.' : error.message)
+  return data
+}

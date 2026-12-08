@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { adminUserAction, fetchAdminDashboard, isSuperAdminEmail } from './utils/adminClient.js'
+import BroadcastComposer from './notifications/BroadcastComposer.jsx'
 
 function formatDate(isoDate) {
   if (!isoDate) return '—'
@@ -246,6 +247,8 @@ function AdminDashboardPage({ authUser }) {
           ))}
         </section>
       ) : null}
+
+      <BroadcastComposer />
 
       <div className="admin-tabs" role="tablist" aria-label="Admin sections">
         <button

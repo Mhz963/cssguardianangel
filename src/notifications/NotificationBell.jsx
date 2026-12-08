@@ -19,6 +19,8 @@ const KIND_ICON = {
   youtube_new: 'M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5zM10.5 9.5l4 2.5-4 2.5z',
   milestone: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z',
   announcement: 'M4 10v4h3l6 4V6L7 10zM16 9a4 4 0 0 1 0 6',
+  blog_new: 'M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4',
+  social_post: 'M18 8a3 3 0 1 0-2.8-4M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4',
   suggestion: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z',
 }
 
@@ -202,17 +204,27 @@ export default function NotificationBell({ authUser }) {
         <div className="ga-nt-panel glass-panel" role="dialog" aria-label="Notifications">
           <div className="ga-nt-head">
             <strong>Notifications</strong>
-            <Link to="/notifications" onClick={() => setOpen(false)}>Settings</Link>
+            <span className="ga-nt-head-links">
+              <Link className="ga-nt-viewall" to="/notifications" onClick={() => setOpen(false)}>View all</Link>
+              <Link to="/notifications?tab=settings" onClick={() => setOpen(false)} aria-label="Notification settings" title="Notification settings">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" />
+                  <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
+                </svg>
+              </Link>
+            </span>
           </div>
           <PushOffer authUser={authUser} compact />
           <div className="ga-nt-list">
             {items.length ? (
               items.slice(0, 12).map((n) => <NotificationRow key={n.id} item={n} onClick={() => setOpen(false)} />)
             ) : (
-              <p className="ga-nt-empty">Nothing new yet. New notes, lectures and YouTube videos will show up here.</p>
+              <p className="ga-nt-empty">Nothing new yet. New YouTube videos, social media posts, blogs and documents will show up here.</p>
             )}
           </div>
-          <Link className="ga-nt-all" to="/notifications" onClick={() => setOpen(false)}>See all notifications</Link>
+          <Link className="ga-nt-all" to="/notifications" onClick={() => setOpen(false)}>
+            Show all notifications <span aria-hidden="true">→</span>
+          </Link>
         </div>
       ) : null}
 

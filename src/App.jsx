@@ -582,20 +582,6 @@ function Header({ theme, onToggleTheme, authUser, onLogout }) {
                   >
                     Dashboard
                   </NavLink>
-                  <NavLink
-                    to="/notifications"
-                    className={({ isActive }) => `nav-sub-link ${isActive ? 'nav-active' : ''}`}
-                    onClick={closeMobileMenu}
-                  >
-                    Notifications
-                  </NavLink>
-                  <NavLink
-                    to="/suggestions"
-                    className={({ isActive }) => `nav-sub-link ${isActive ? 'nav-active' : ''}`}
-                    onClick={closeMobileMenu}
-                  >
-                    Suggestion Box
-                  </NavLink>
                   {isSuperAdmin ? (
                     <NavLink
                       to="/admin"

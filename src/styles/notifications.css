@@ -419,3 +419,141 @@
   opacity: 0.6;
   cursor: default;
 }
+
+/* Bell header: "View all" and settings */
+.ga-nt-head-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.ga-nt-head-links a {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ga-nt-head .ga-nt-viewall {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f2d56b, #e8b84a);
+  color: #12121a;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+[data-theme='dark'] .ga-nt-head .ga-nt-viewall {
+  color: #12121a;
+}
+
+.ga-nt-all {
+  font-weight: 700;
+}
+
+.ga-nt-icon-blog_new {
+  background: rgb(58 157 93 / 15%);
+  color: #2f8a50;
+}
+
+.ga-nt-icon-social_post {
+  background: rgb(72 118 255 / 14%);
+  color: #3557c7;
+}
+
+[data-theme='dark'] .ga-nt-icon-blog_new { color: #7ddc9d; }
+[data-theme='dark'] .ga-nt-icon-social_post { color: #9db4ff; }
+
+/* /notifications tabs and filters */
+.ga-np-tabs {
+  display: inline-flex;
+  gap: 0.3rem;
+  padding: 0.3rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+}
+
+.ga-np-tab {
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 650;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.ga-np-tab.is-on {
+  background: #12121a;
+  color: #f2d56b;
+}
+
+[data-theme='dark'] .ga-np-tab.is-on {
+  background: #f2d56b;
+  color: #12121a;
+}
+
+.ga-np-filters {
+  margin-bottom: 1rem;
+}
+
+/* Admin: send a notification to everyone */
+.ga-bc {
+  margin: 1.2rem 0;
+  padding: 1.2rem 1.3rem;
+  border-radius: 18px;
+  border: 1px solid rgb(232 184 74 / 45%);
+  background: var(--glass-bg);
+  box-shadow: var(--glass-shadow);
+  color: var(--text-primary);
+}
+
+.ga-bc h3 {
+  margin: 0 0 0.3rem;
+}
+
+.ga-bc > p {
+  margin: 0 0 0.9rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.ga-bc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0.9rem 0;
+}
+
+.ga-bc-grid label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: var(--text-secondary);
+}
+
+.ga-bc-grid label.is-wide {
+  grid-column: 1 / -1;
+}
+
+.ga-bc-grid input,
+.ga-bc-grid select,
+.ga-bc-grid textarea {
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 400;
+  padding: 0.55rem 0.7rem;
+}
+
+.ga-bc-preview,
+.ga-bc-note {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
